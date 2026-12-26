@@ -1,0 +1,636 @@
+# Plan d'actions correctives proposé. debut / fin en jours après T0 (date d'approbation du plan).
+# Les pilotes sont des propositions. Seuls le responsable des infrastructures et le secrétaire général
+# figurent parmi les acteurs déclarés dans l'état d'avancement. Suivi étudiant : contrôle documentaire, pas exécution.
+# dependances : fin à début. Une action commence au plus tôt le jour où finit l'action dont elle dépend.
+# mesure : ce qui prouve que l'action est faite (compteur propre, ou indicateur cité). kpi : effet suivi dans la durée.
+# Textes : {s:CODE} score, {pos:CODE} position par rapport à la cible, {n:CODE} notes, {crit:Rxx} criticité (voir textes.py).
+
+- id: PAC-01
+  intitule: "Recenser les attestations des bâtiments et des laboratoires"
+  type: "Vérification"
+  champs: [I1, I2, I3, I4]
+  ecarts: [EC-01, EC-05]
+  risques: [R01, R05]
+  recommandation: REC-01
+  cause: "Aucun échéancier connu ; dossiers probablement dispersés."
+  resultat: "Une liste complète indique pour chaque local l’attestation, l’organisme, la date et l’échéance."
+  etapes:
+    - "Lister les bâtiments et les laboratoires soumis à attestation"
+    - "Réunir les originaux auprès des archives techniques"
+    - "Relever dates, échéances et réserves dans le registre"
+    - "Signaler au secrétariat général les attestations manquantes ou expirées"
+  pilote: "Responsable des infrastructures"
+  contributeurs: "Archives techniques ; directeurs de laboratoire"
+  suivi: "Bouba Yacine (I1) ; Bohoum Adlen (I3)"
+  priorite: P2
+  motif: "Validité de documents mise en cause"
+  ressources: "Temps du service ; registre des preuves"
+  dependances: []
+  debut: 0
+  fin: 30
+  delai: "T0 + 30 jours"
+  kpi: [K05]
+  mesure:
+    numerateur: "Locaux dont l’attestation, l’organisme, la date et l’échéance sont relevés, ou dont l’absence d’attestation est notée"
+    denominateur: "Locaux soumis à attestation, d’après la liste datée des bâtiments et des laboratoires"
+    cible: 1.0
+    source: "Tableau des attestations daté et visé"
+  cible: "100 % des locaux concernés recensés"
+  cloture: "Tableau des attestations daté et visé"
+  efficacite: "À T0 + 60 jours, comparer cinq lignes du tableau aux originaux"
+- id: PAC-02
+  intitule: "Renouveler les attestations expirées et suivre les échéances"
+  type: "Corrective"
+  champs: [I1, I3]
+  ecarts: [EC-01, EC-05]
+  risques: [R01, R05]
+  recommandation: REC-01
+  cause: "Renouvellements non planifiés (à confirmer par PAC-01)."
+  resultat: "Chaque local dispose d’une attestation valide ou d’une date de régularisation."
+  etapes:
+    - "Classer les attestations expirées par usage du local"
+    - "Demander les contrôles aux organismes compétents"
+    - "Lever les réserves et classer les rapports"
+    - "Programmer une alerte avant chaque échéance"
+  pilote: "Responsable des infrastructures"
+  contributeurs: "Secrétariat général ; organismes de contrôle"
+  suivi: "Bouba Yacine (I1) ; Bohoum Adlen (I3)"
+  priorite: P2
+  motif: "Exposition réglementaire et sécurité des occupants"
+  ressources: "Coût des contrôles à chiffrer après PAC-01"
+  dependances: [PAC-01]
+  debut: 30
+  fin: 180
+  delai: "T0 + 180 jours"
+  kpi: [K05]
+  mesure: {kpi: K05}
+  cible: "100 % d’attestations valides"
+  cloture: "Attestations renouvelées ; échéancier à jour"
+  efficacite: "Vérifier chaque trimestre qu’aucune échéance n’est dépassée"
+- id: PAC-03
+  intitule: "Retrouver l’enquête PATS ou constater son absence"
+  type: "Vérification"
+  champs: [I1]
+  ecarts: [EC-02]
+  risques: [R02]
+  recommandation: REC-02
+  cause: "Note reçue de 4/5 et constat du brouillon contradictoires."
+  resultat: "La note de I1122 repose sur une pièce ou fait l’objet d’une correction documentée."
+  etapes:
+    - "Demander le questionnaire, la période et les résultats"
+    - "Consulter la pièce et vérifier le taux de réponse"
+    - "À défaut, dresser un constat d’absence daté"
+    - "Proposer la note à retenir dans le journal des arbitrages"
+  pilote: "Secrétariat général"
+  contributeurs: "Service du personnel"
+  suivi: "Bouba Yacine (I1)"
+  priorite: P3
+  motif: "Recherche simple, utile au score de I1"
+  ressources: "Temps du service"
+  dependances: []
+  debut: 0
+  fin: 15
+  delai: "T0 + 15 jours"
+  kpi: [K03, K06]
+  mesure:
+    numerateur: "Preuves I1122 tranchées par une consultation documentée ou un constat d’absence daté"
+    denominateur: "Une preuve à trancher : I1122"
+    cible: 1.0
+    source: "Fiche de consultation ou constat d’absence, avec son auteur"
+  cible: "Un cas tranché sur un"
+  cloture: "Questionnaire et résultats, ou constat d’absence"
+  efficacite: "Recalculer le score de I112 avec la note arbitrée"
+- id: PAC-04
+  intitule: "Conduire une enquête annuelle de satisfaction sur les locaux"
+  type: "Corrective"
+  champs: [I1, I2, I4]
+  ecarts: [EC-02]
+  risques: [R02]
+  recommandation: REC-02
+  cause: "Aucun dispositif régulier d’écoute (à confirmer par PAC-03)."
+  resultat: "L’avis des personnels est connu, daté et examiné chaque année."
+  etapes:
+    - "Construire un questionnaire court et anonyme"
+    - "Le tester auprès de quelques agents"
+    - "Interroger les PATS, puis étendre aux enseignants et aux étudiants"
+    - "Publier les résultats et le taux de réponse"
+  pilote: "Secrétariat général"
+  contributeurs: "Service du personnel ; représentants des usagers"
+  suivi: "Bouba Yacine (I1)"
+  priorite: P3
+  motif: "Mesure de l’effet des actions sur les locaux"
+  ressources: "Outil de sondage existant ou papier"
+  dependances: [PAC-03]
+  debut: 30
+  fin: 90
+  delai: "T0 + 90 jours"
+  kpi: [K06]
+  mesure:
+    numerateur: "PATS ayant reçu le questionnaire"
+    denominateur: "PATS en poste à la date de l’enquête"
+    cible: 1.0
+    source: "Liste d’envoi sans nom et synthèse datée"
+  cible: "100 % des PATS en poste sollicités, synthèse publiée"
+  cloture: "Synthèse datée de l’enquête"
+  efficacite: "Comparer les résultats d’une année à l’autre"
+- id: PAC-05
+  intitule: "Mesurer l’occupation des locaux et les surfaces par usager"
+  type: "Vérification"
+  champs: [I1, I2]
+  ecarts: [EC-03]
+  risques: [R03]
+  recommandation: REC-02
+  cause: "Saturation évoquée sans mesure."
+  resultat: "Le taux d’occupation et la surface par étudiant sont connus par type de local."
+  etapes:
+    - "Mettre à jour l’inventaire et les surfaces des salles"
+    - "Rapprocher surfaces, effectifs et emploi du temps de même date"
+    - "Obtenir la norme applicable auprès du service compétent"
+    - "Identifier les salles et les créneaux saturés"
+  pilote: "Responsable des infrastructures"
+  contributeurs: "Direction des études ; secrétariat général"
+  suivi: "Bohoum Mohamed Anes (I2) ; Bouba Yacine (I1)"
+  priorite: P2
+  motif: "Critère I211 {pos:I211}"
+  ressources: "Plans, emploi du temps, relevés sur place"
+  dependances: []
+  debut: 15
+  fin: 60
+  delai: "T0 + 60 jours"
+  kpi: [K07, K08]
+  mesure:
+    numerateur: "Locaux dont la surface, la capacité et l’occupation sont relevées"
+    denominateur: "Locaux pédagogiques et administratifs de l’inventaire daté"
+    cible: 1.0
+    source: "Tableau des surfaces et des taux d’occupation"
+  cible: "100 % des locaux recensés mesurés"
+  cloture: "Tableau des surfaces et des taux d’occupation"
+  efficacite: "Refaire le calcul à la rentrée suivante"
+- id: PAC-06
+  intitule: "Réviser l’affectation des locaux et instruire les extensions"
+  type: "Projet structurel"
+  champs: [I1, I2, I3]
+  ecarts: [EC-03]
+  risques: [R03]
+  recommandation: REC-02
+  cause: "Affectation des salles non révisée (à confirmer par PAC-05)."
+  resultat: "Les salles saturées sont soulagées ; le besoin d’extension est tranché."
+  etapes:
+    - "Proposer des réaffectations sans travaux"
+    - "Tester un nouvel emploi du temps"
+    - "Chiffrer une extension si le besoin subsiste"
+    - "Soumettre le dossier à l’arbitrage budgétaire"
+  pilote: "Secrétariat général"
+  contributeurs: "Direction des études ; responsable des infrastructures"
+  suivi: "Bohoum Mohamed Anes (I2)"
+  priorite: P2
+  motif: "Conditions d’apprentissage"
+  ressources: "Budget à estimer après PAC-05"
+  dependances: [PAC-05]
+  debut: 60
+  fin: 365
+  delai: "T0 + 12 mois"
+  kpi: [K07, K08]
+  mesure:
+    numerateur: "Locaux saturés ayant une décision d’affectation appliquée ou un dossier d’extension arbitré"
+    denominateur: "Locaux saturés repérés par PAC-05"
+    cible: 1.0
+    source: "Décisions d’affectation datées"
+  cible: "100 % des locaux saturés traités par une décision appliquée"
+  cloture: "Décision d’affectation ; dossier d’extension instruit"
+  efficacite: "Mesurer à nouveau K07 et K08 après la rentrée"
+- id: PAC-07
+  intitule: "Vérifier l’onduleur et la climatisation de la salle serveurs"
+  type: "Mesure immédiate"
+  champs: [I2, I5]
+  ecarts: [EC-04]
+  risques: [R04]
+  recommandation: REC-03
+  cause: "Aucun essai daté transmis."
+  resultat: "L’état réel de l’alimentation de secours et du refroidissement est connu."
+  etapes:
+    - "Demander le journal d’essais et les contrats d’entretien"
+    - "Programmer un essai de l’onduleur hors période de cours"
+    - "Relever la température et l’état de la climatisation"
+    - "Corriger sans attendre toute anomalie dangereuse"
+  pilote: "Responsable du service informatique (à identifier)"
+  contributeurs: "Responsable des infrastructures ; prestataire éventuel"
+  suivi: "Bohoum Mohamed Anes (I2)"
+  priorite: P1
+  motif: "{crit:R04}"
+  ressources: "Équipe informatique ; intervention d’un prestataire si nécessaire"
+  dependances: []
+  debut: 0
+  fin: 15
+  delai: "T0 + 15 jours"
+  kpi: [K09]
+  mesure:
+    numerateur: "Onduleurs et climatiseurs de la salle serveurs essayés, avec un rapport daté"
+    denominateur: "Onduleurs et climatiseurs présents dans la salle serveurs"
+    cible: 1.0
+    source: "Rapports d’essai datés"
+  cible: "100 % des équipements essayés, avec un relevé de température"
+  cloture: "Rapport d’essai daté, avec anomalies et suites"
+  efficacite: "Refaire l’essai après correction"
+- id: PAC-08
+  intitule: "Suivre la continuité informatique et étudier la redondance"
+  type: "Corrective"
+  champs: [I2]
+  ecarts: [EC-04]
+  risques: [R04]
+  recommandation: REC-03
+  cause: "Responsabilités et périodicité des essais non écrites."
+  resultat: "Les essais suivent un calendrier ; la redondance est décidée ou écartée avec ses motifs."
+  etapes:
+    - "Répartir les rôles entre informatique et infrastructures"
+    - "Fixer la périodicité des essais et les seuils d’alerte"
+    - "Comparer le coût d’une redondance et celui d’un arrêt"
+    - "Présenter le choix au secrétariat général"
+  pilote: "Responsable du service informatique (à identifier)"
+  contributeurs: "Responsable des infrastructures ; secrétariat général"
+  suivi: "Bohoum Mohamed Anes (I2)"
+  priorite: P1
+  motif: "{crit:R04}"
+  ressources: "Étude à chiffrer après PAC-07"
+  dependances: [PAC-07]
+  debut: 15
+  fin: 90
+  delai: "T0 + 90 jours"
+  kpi: [K09, K10]
+  mesure: {kpi: K09}
+  cible: "100 % des essais réalisés à l’échéance"
+  cloture: "Calendrier d’essais ; note de décision sur la redondance"
+  efficacite: "Suivre la disponibilité pendant trois mois"
+- id: PAC-09
+  intitule: "Établir le statut réel des espaces d’incubation et de start-up"
+  type: "Vérification"
+  champs: [I3]
+  ecarts: [EC-06]
+  risques: [R06]
+  recommandation: REC-04
+  cause: "Espaces partagés et affectations formelles confondus."
+  resultat: "Chaque espace cité est localisé, mesuré et rattaché à une décision ou à un simple usage."
+  etapes:
+    - "Lister les espaces utilisés et leurs occupants"
+    - "Demander décisions d’affectation et conventions"
+    - "Relever surface et capacité sur place"
+    - "Proposer la note à retenir pour les dix preuves"
+  pilote: "Secrétariat général"
+  contributeurs: "Responsable de l’incubation, s’il existe ; départements"
+  suivi: "Bohoum Adlen (I3)"
+  priorite: P2
+  motif: "Traces contradictoires sur deux critères"
+  ressources: "Visite des locaux ; plans"
+  dependances: []
+  debut: 0
+  fin: 30
+  delai: "T0 + 30 jours"
+  kpi: [K11]
+  mesure:
+    numerateur: "Espaces dont le statut, la surface et la capacité sont relevés"
+    denominateur: "Espaces d’incubation et de start-up recensés"
+    cible: 1.0
+    source: "Liste des espaces, datée après la visite"
+  cible: "100 % des espaces recensés décrits"
+  cloture: "Liste des espaces avec statut, surface et capacité"
+  efficacite: "Recalculer le score de I32 avec les notes arbitrées"
+- id: PAC-10
+  intitule: "Décider d’une affectation, d’un partage ou d’un partenariat pour l’innovation"
+  type: "Projet structurel"
+  champs: [I3]
+  ecarts: [EC-06]
+  risques: [R06]
+  recommandation: REC-04
+  cause: "Aucune décision d’affectation connue (à confirmer par PAC-09)."
+  resultat: "Les porteurs de projet disposent d’un espace stable ou d’une convention."
+  etapes:
+    - "Recenser les projets et leurs besoins"
+    - "Comparer affectation, partage et convention"
+    - "Rédiger la décision ou la convention"
+    - "Publier les règles d’accès"
+  pilote: "Direction de l’établissement, sur proposition du secrétariat général"
+  contributeurs: "Départements ; laboratoires ; partenaires"
+  suivi: "Bohoum Adlen (I3)"
+  priorite: P2
+  motif: "Référence I32 {pos:I32}"
+  ressources: "Surfaces disponibles d’après PAC-05 ; budget à estimer"
+  dependances: [PAC-09, PAC-05]
+  debut: 60
+  fin: 180
+  delai: "T0 + 180 jours"
+  kpi: [K11]
+  mesure: {kpi: K11}
+  cible: "100 % des espaces avec décision et capacité"
+  cloture: "Décision d’affectation ou convention signée"
+  efficacite: "Contrôler l’occupation réelle après six mois"
+- id: PAC-11
+  intitule: "Instruire les besoins sociaux, de santé et de culture"
+  type: "Vérification"
+  champs: [I4]
+  ecarts: [EC-07, EC-08, EC-10]
+  risques: [R07]
+  recommandation: REC-05
+  cause: "Besoins non recensés ; existant mal décrit."
+  resultat: "Pour chaque service, l’existant, le besoin et les solutions possibles sont connus."
+  etapes:
+    - "Constater l’existence, l’affectation et la capacité des locaux"
+    - "Recenser les besoins par une enquête volontaire et sans nom"
+    - "Comparer création, partage de locaux et convention"
+    - "Présenter un dossier de faisabilité par service"
+  pilote: "Secrétariat général"
+  contributeurs: "Service social ; service de santé ; vie étudiante"
+  suivi: "Belloul Wassim (I4)"
+  priorite: P1
+  motif: "{part:I4}"
+  ressources: "Temps des services ; aucune dépense avant décision"
+  dependances: []
+  debut: 0
+  fin: 60
+  delai: "T0 + 60 jours"
+  kpi: [K12]
+  mesure: {kpi: K12}
+  cible: "Quatre services instruits sur quatre"
+  cloture: "Dossiers de faisabilité et décisions datées"
+  efficacite: "Vérifier que chaque décision fixe une date et un responsable"
+- id: PAC-12
+  intitule: "Mettre en œuvre les solutions retenues pour les services sociaux"
+  type: "Projet structurel"
+  champs: [I4]
+  ecarts: [EC-07, EC-08]
+  risques: [R07]
+  recommandation: REC-05
+  cause: "Services absents ou sans affectation (à confirmer par PAC-11)."
+  resultat: "Les services décidés sont ouverts ou couverts par une convention."
+  etapes:
+    - "Traiter d’abord les solutions par convention ou par partage"
+    - "Programmer les aménagements nécessaires"
+    - "Contrôler la conformité avant l’ouverture"
+    - "Informer la communauté des conditions d’accès"
+  pilote: "Secrétariat général"
+  contributeurs: "Responsable des infrastructures ; partenaires"
+  suivi: "Belloul Wassim (I4)"
+  priorite: P1
+  motif: "Référence I43 {pos:I43}"
+  ressources: "Budget à estimer après PAC-11"
+  dependances: [PAC-11]
+  debut: 60
+  fin: 365
+  delai: "T0 + 12 mois"
+  kpi: [K20]
+  mesure: {kpi: K20}
+  cible: "100 % des décisions échues exécutées à la date prévue"
+  cloture: "Convention signée ou procès-verbal de mise en service"
+  efficacite: "Mesurer la fréquentation et la satisfaction après six mois"
+- id: PAC-13
+  intitule: "Rendre les installations sportives accessibles"
+  type: "Corrective"
+  champs: [I4]
+  ecarts: [EC-09]
+  risques: [R08]
+  recommandation: REC-06
+  cause: "Accessibilité partielle signalée, sans diagnostic."
+  resultat: "Chaque installation est diagnostiquée, puis aménagée ou programmée."
+  etapes:
+    - "Lister et localiser les installations"
+    - "Parcourir les accès avec des usagers concernés"
+    - "Traiter les aménagements simples"
+    - "Programmer et contrôler les travaux restants"
+  pilote: "Service des sports"
+  contributeurs: "Responsable des infrastructures ; usagers concernés"
+  suivi: "Belloul Wassim (I4)"
+  priorite: P1
+  motif: "Accès partiel signalé ; critère I421 {pos:I421}"
+  ressources: "Diagnostic interne ; travaux à chiffrer"
+  dependances: []
+  debut: 15
+  fin: 270
+  delai: "Diagnostic à T0 + 60 jours ; travaux à T0 + 9 mois"
+  jalon: 60
+  kpi: [K13]
+  mesure: {kpi: K13}
+  cible: "100 % des installations accessibles"
+  cloture: "Diagnostic daté ; procès-verbal de réception des travaux"
+  efficacite: "Refaire le parcours avec les usagers"
+- id: PAC-14
+  intitule: "Ouvrir un registre unique des demandes d’intervention"
+  type: "Corrective"
+  champs: [I1, I2, I3, I4, I5]
+  ecarts: [EC-12]
+  risques: [R10, R09]
+  recommandation: REC-07
+  cause: "Suivi signalé informel, plusieurs canaux possibles."
+  resultat: "Toute demande est numérotée, priorisée et suivie jusqu’à sa clôture."
+  etapes:
+    - "Examiner un extrait anonymisé d’un mois du suivi actuel"
+    - "Fixer les champs obligatoires : date, lieu, priorité, résultat, visa"
+    - "Désigner le point d’entrée et informer les usagers"
+    - "Tester le registre un mois sur tableur avant de choisir un outil"
+  pilote: "Responsable des infrastructures"
+  contributeurs: "Service informatique ; services demandeurs"
+  suivi: "Belguenbour Mohamed Wassim (I5)"
+  priorite: P2
+  motif: "Cause commune aux cinq champs"
+  ressources: "Tableur partagé ; outil dédié à évaluer ensuite"
+  dependances: []
+  debut: 0
+  fin: 45
+  delai: "T0 + 45 jours"
+  kpi: [K15, K16]
+  mesure:
+    numerateur: "Demandes du mois d’essai inscrites au registre avec un numéro, une date, un lieu et une priorité"
+    denominateur: "Demandes reçues pendant le mois d’essai, tous canaux confondus"
+    cible: 1.0
+    source: "Registre et relevé des canaux de réception"
+  cible: "100 % des demandes du mois d’essai enregistrées"
+  cloture: "Registre ouvert ; extrait anonymisé d’un mois"
+  efficacite: "Contrôler dix demandes closes tirées au hasard"
+- id: PAC-15
+  intitule: "Établir le programme annuel de maintenance préventive"
+  type: "Corrective"
+  champs: [I1, I2, I3, I4, I5]
+  ecarts: [EC-11]
+  risques: [R09]
+  recommandation: REC-07
+  cause: "Programme signalé non formalisé."
+  resultat: "Les équipements critiques ont un calendrier d’entretien suivi chaque mois."
+  etapes:
+    - "Inventorier les équipements critiques, avec les premières demandes du registre (PAC-14)"
+    - "Fixer les périodicités d’après les notices et les textes applicables"
+    - "Répartir les interventions entre équipe interne et prestataires"
+    - "Suivre chaque mois le taux de réalisation"
+  pilote: "Responsable des infrastructures"
+  contributeurs: "Équipe d’entretien ; service informatique ; prestataires"
+  suivi: "Belguenbour Mohamed Wassim (I5)"
+  priorite: P2
+  motif: "Cause commune aux cinq champs"
+  ressources: "Temps d’inventaire ; notices ; contrats existants"
+  dependances: [PAC-14]
+  debut: 45
+  fin: 90
+  delai: "T0 + 90 jours"
+  kpi: [K14]
+  mesure:
+    numerateur: "Équipements critiques ayant une périodicité et une date au programme approuvé"
+    denominateur: "Équipements critiques de l’inventaire daté"
+    cible: 1.0
+    source: "Programme annuel approuvé"
+  cible: "100 % des équipements critiques programmés"
+  cloture: "Programme annuel approuvé ; premières fiches d’intervention"
+  efficacite: "Comparer pannes et entretiens réalisés après six mois"
+- id: PAC-16
+  intitule: "Contrôler les dispositifs d’évacuation et d’extinction"
+  type: "Mesure immédiate"
+  champs: [I5]
+  ecarts: [EC-14]
+  risques: [R12]
+  recommandation: REC-08
+  cause: "Contrôles rapportés sans pièce datée."
+  resultat: "L’état de chaque dispositif est établi, bâtiment par bâtiment."
+  etapes:
+    - "Réunir rapports, étiquettes de contrôle et rapport électrique"
+    - "Vérifier issues, portes coupe-feu et plans affichés"
+    - "Contrôler séparément les moyens d’extinction"
+    - "Traiter sans attendre toute anomalie relevée"
+  pilote: "Référent HSE (à désigner) ; à défaut, responsable des infrastructures"
+  contributeurs: "Service de sécurité ; prestataire de contrôle"
+  suivi: "Belguenbour Mohamed Wassim (I5)"
+  priorite: P1
+  motif: "{grav:R12}"
+  ressources: "Visite des bâtiments ; rapports existants"
+  dependances: []
+  debut: 0
+  fin: 15
+  delai: "T0 + 15 jours"
+  kpi: [K17]
+  mesure:
+    numerateur: "Bâtiments ayant une feuille de contrôle datée pour l’évacuation et pour l’extinction"
+    denominateur: "Bâtiments du campus à contrôler"
+    cible: 1.0
+    source: "Feuilles de contrôle par bâtiment"
+  cible: "100 % des bâtiments contrôlés"
+  cloture: "Feuille de contrôle par bâtiment ; réserves suivies"
+  efficacite: "Refaire le contrôle des points corrigés"
+- id: PAC-17
+  intitule: "Compter les sanitaires et calculer le ratio par bâtiment"
+  type: "Vérification"
+  champs: [I5]
+  ecarts: [EC-13]
+  risques: [R11]
+  recommandation: REC-08
+  cause: "Ratio jugé défavorable sans mesure."
+  resultat: "Le nombre de sanitaires en service et le ratio sont connus par bâtiment."
+  etapes:
+    - "Compter les équipements en service et hors service"
+    - "Relever l’effectif présent aux heures d’affluence"
+    - "Obtenir le texte de référence applicable"
+    - "Remettre en service, puis programmer les ajouts utiles"
+  pilote: "Responsable des infrastructures"
+  contributeurs: "Équipe d’entretien ; référent HSE"
+  suivi: "Belguenbour Mohamed Wassim (I5)"
+  priorite: P2
+  motif: "Critère I512 {pos:I512}"
+  ressources: "Relevé sur place"
+  dependances: []
+  debut: 15
+  fin: 30
+  delai: "T0 + 30 jours"
+  kpi: [K18]
+  mesure:
+    numerateur: "Bâtiments dont les sanitaires et l’effectif présent sont relevés"
+    denominateur: "Bâtiments du campus équipés de sanitaires"
+    cible: 1.0
+    source: "Relevés datés par bâtiment"
+  cible: "100 % des bâtiments relevés"
+  cloture: "Relevé daté par bâtiment"
+  efficacite: "Recalculer K18 après remise en service"
+- id: PAC-18
+  intitule: "Constituer le répertoire des preuves et désigner leurs détenteurs"
+  type: "Mesure immédiate"
+  champs: [I1, I2, I3, I4, I5]
+  ecarts: [EC-15]
+  risques: [R13]
+  recommandation: REC-09
+  cause: "Preuves citées sans copie ni lieu de conservation."
+  resultat: "Chaque code a une consultation documentée et un détenteur, ou un constat d’absence daté et signé."
+  etapes:
+    - "Désigner un correspondant par service sous 15 jours"
+    - "Demander d’abord les pièces des écarts P1"
+    - "Déposer ou localiser chaque pièce dans le registre"
+    - "Constater par écrit les absences"
+  pilote: "Secrétariat général"
+  contributeurs: "Tous les services détenteurs"
+  suivi: "Belguenbour Mohamed Wassim, avec les quatre membres de l’équipe"
+  priorite: P2
+  motif: "{crit:R13}"
+  ressources: "Registre des preuves ; espace de dépôt à accès limité"
+  dependances: []
+  debut: 0
+  fin: 30
+  delai: "T0 + 30 jours"
+  kpi: [K03]
+  mesure: {kpi: K03}
+  cible: "100 % des codes justifiés"
+  cloture: "Registre complété et daté"
+  efficacite: "Demander dix pièces au hasard et mesurer le temps d’accès"
+- id: PAC-19
+  intitule: "Organiser le magasin selon la méthode 5S"
+  type: "Corrective"
+  champs: [I5]
+  ecarts: [EC-11]
+  risques: [R09]
+  recommandation: REC-07
+  cause: "Tenue du stock inconnue (I5115)."
+  resultat: "Les pièces utiles sont triées, rangées, étiquetées et inventoriées."
+  etapes:
+    - "Constater l’état du magasin et dater l’inventaire"
+    - "Trier, ranger et étiqueter par famille"
+    - "Vérifier l’emplacement et le stock minimal de chaque pièce critique"
+    - "Contrôler la tenue chaque trimestre"
+  pilote: "Responsable du magasin (à identifier)"
+  contributeurs: "Équipe d’entretien"
+  suivi: "Belguenbour Mohamed Wassim (I5)"
+  priorite: P3
+  motif: "À engager si le constat le justifie"
+  ressources: "Étiquettes, rayonnages existants"
+  dependances: [PAC-15]
+  debut: 90
+  fin: 120
+  delai: "T0 + 120 jours"
+  kpi: [K19]
+  mesure: {kpi: K19}
+  cible: "100 % des pièces critiques localisées"
+  cloture: "Inventaire daté ; grille d’audit 5S"
+  efficacite: "Chronométrer la recherche de cinq pièces critiques"
+- id: PAC-20
+  intitule: "Tenir une revue trimestrielle du processus"
+  type: "Corrective"
+  champs: [I1, I2, I3, I4, I5]
+  ecarts: [EC-12]
+  risques: [R10, R13]
+  recommandation: REC-07
+  cause: "Aucune revue régulière connue."
+  resultat: "Les écarts sont suivis, les priorités révisées et les décisions datées."
+  etapes:
+    - "Réunir les indicateurs et les réclamations du trimestre"
+    - "Comparer prévu et réalisé, action par action"
+    - "Décider des ajustements et des moyens"
+    - "Diffuser un compte rendu d’une page"
+  pilote: "Responsable des infrastructures"
+  contributeurs: "Secrétariat général ; service informatique ; référent HSE"
+  suivi: "Belguenbour Mohamed Wassim"
+  priorite: P2
+  motif: "Condition de l’amélioration continue"
+  ressources: "Une réunion par trimestre"
+  dependances: [PAC-14]
+  debut: 75
+  fin: 90
+  delai: "Première revue à T0 + 90 jours, puis chaque trimestre"
+  kpi: [K01, K02, K04, K15, K16]
+  mesure:
+    numerateur: "Revues tenues, avec un compte rendu daté et des décisions"
+    denominateur: "Revues prévues au calendrier à la date de mesure"
+    cible: 1.0
+    source: "Comptes rendus de revue"
+  cible: "100 % des revues prévues tenues, soit quatre par an"
+  cloture: "Compte rendu daté avec décisions"
+  efficacite: "Mesurer la part des décisions exécutées à la revue suivante"

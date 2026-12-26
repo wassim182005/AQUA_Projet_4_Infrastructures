@@ -1,0 +1,531 @@
+{
+ "scoring": {
+  "Corrections": {
+   "cle": null,
+   "colonnes": [
+    "Code de preuve",
+    "Objet",
+    "Nouvelle valeur",
+    "Justification",
+    "Pièce ou source",
+    "Auteur",
+    "Date",
+    "Statut"
+   ],
+   "defauts": {}
+  }
+ },
+ "registre": {
+  "Pièces": {
+   "cle": null,
+   "colonnes": [
+    "Code de preuve",
+    "Type d’entrée",
+    "Intitulé de la pièce",
+    "Nature réelle",
+    "Support",
+    "Disponibilité",
+    "Niveau de vérification",
+    "Détenteur confirmé",
+    "Lieu réel de conservation",
+    "Date du document",
+    "Version ou échéance",
+    "Confidentialité",
+    "Conditions d’accès",
+    "Fichier déposé (chemin relatif)",
+    "Vérifié par",
+    "Date de vérification",
+    "Remarque",
+    "Référence de la trace",
+    "Authentification de la trace",
+    "Périmètre contrôlé",
+    "Validité contrôlée",
+    "Entrée retirée",
+    "Contrôle du fichier",
+    "Fiche contrôlée",
+    "Vérification contrôlée"
+   ],
+   "defauts": {}
+  },
+  "Registre": {
+   "cle": "Code de preuve",
+   "colonnes": [
+    "Relance faite le",
+    "Réponse reçue"
+   ],
+   "defauts": {}
+  }
+ },
+ "risques": {
+  "Registre_risques": {
+   "cle": "N°",
+   "colonnes": [
+    "Probabilité",
+    "Gravité",
+    "Probabilité résiduelle",
+    "Gravité résiduelle"
+   ],
+   "defauts": {
+    "R01": {
+     "Probabilité": 3,
+     "Gravité": 4,
+     "Probabilité résiduelle": 2,
+     "Gravité résiduelle": 4
+    },
+    "R02": {
+     "Probabilité": 3,
+     "Gravité": 2,
+     "Probabilité résiduelle": 2,
+     "Gravité résiduelle": 2
+    },
+    "R03": {
+     "Probabilité": 4,
+     "Gravité": 3,
+     "Probabilité résiduelle": 3,
+     "Gravité résiduelle": 3
+    },
+    "R04": {
+     "Probabilité": 4,
+     "Gravité": 4,
+     "Probabilité résiduelle": 2,
+     "Gravité résiduelle": 4
+    },
+    "R05": {
+     "Probabilité": 3,
+     "Gravité": 4,
+     "Probabilité résiduelle": 2,
+     "Gravité résiduelle": 4
+    },
+    "R06": {
+     "Probabilité": 3,
+     "Gravité": 3,
+     "Probabilité résiduelle": 2,
+     "Gravité résiduelle": 3
+    },
+    "R07": {
+     "Probabilité": 4,
+     "Gravité": 3,
+     "Probabilité résiduelle": 2,
+     "Gravité résiduelle": 3
+    },
+    "R08": {
+     "Probabilité": 4,
+     "Gravité": 3,
+     "Probabilité résiduelle": 2,
+     "Gravité résiduelle": 3
+    },
+    "R09": {
+     "Probabilité": 4,
+     "Gravité": 3,
+     "Probabilité résiduelle": 2,
+     "Gravité résiduelle": 3
+    },
+    "R10": {
+     "Probabilité": 4,
+     "Gravité": 2,
+     "Probabilité résiduelle": 2,
+     "Gravité résiduelle": 2
+    },
+    "R11": {
+     "Probabilité": 4,
+     "Gravité": 2,
+     "Probabilité résiduelle": 3,
+     "Gravité résiduelle": 2
+    },
+    "R12": {
+     "Probabilité": 2,
+     "Gravité": 5,
+     "Probabilité résiduelle": 1,
+     "Gravité résiduelle": 5
+    },
+    "R13": {
+     "Probabilité": 5,
+     "Gravité": 3,
+     "Probabilité résiduelle": 2,
+     "Gravité résiduelle": 3
+    }
+   }
+  },
+  "Journal_mesures": {
+   "cle": null,
+   "colonnes": [
+    "Indicateur",
+    "Période",
+    "Date de mesure",
+    "Numérateur",
+    "Dénominateur",
+    "Pièce source",
+    "Saisi par",
+    "Remarque"
+   ],
+   "defauts": {}
+  },
+  "Extrait_demandes": {
+   "cle": null,
+   "colonnes": [
+    "N° de demande",
+    "Date d’enregistrement",
+    "Lieu",
+    "Nature",
+    "Priorité",
+    "Date de clôture",
+    "Résultat noté",
+    "Visa de contrôle"
+   ],
+   "defauts": {}
+  }
+ },
+ "pac": {
+  "Paramètres": {
+   "cle": "Paramètre",
+   "colonnes": [
+    "Valeur"
+   ],
+   "defauts": {}
+  },
+  "Suivi_PDCA": {
+   "cle": "N°",
+   "colonnes": [
+    "Début réel",
+    "Fin réelle",
+    "Avancement",
+    "Valeur mesurée de l’indicateur",
+    "Raison de l’écart",
+    "Correctif décidé",
+    "Preuve de clôture reçue",
+    "Efficacité vérifiée le",
+    "Phase"
+   ],
+   "defauts": {}
+  },
+  "Mesures_de_réalisation": {
+   "cle": "N°",
+   "colonnes": [
+    "Numérateur mesuré",
+    "Dénominateur mesuré",
+    "Date de mesure",
+    "Pièce source"
+   ],
+   "defauts": {
+    "PAC-02": {
+     "Numérateur mesuré": null,
+     "Dénominateur mesuré": null,
+     "Date de mesure": null,
+     "Pièce source": null
+    },
+    "PAC-08": {
+     "Numérateur mesuré": null,
+     "Dénominateur mesuré": null,
+     "Date de mesure": null,
+     "Pièce source": null
+    },
+    "PAC-10": {
+     "Numérateur mesuré": null,
+     "Dénominateur mesuré": null,
+     "Date de mesure": null,
+     "Pièce source": null
+    },
+    "PAC-11": {
+     "Numérateur mesuré": null,
+     "Dénominateur mesuré": null,
+     "Date de mesure": null,
+     "Pièce source": null
+    },
+    "PAC-12": {
+     "Numérateur mesuré": null,
+     "Dénominateur mesuré": null,
+     "Date de mesure": null,
+     "Pièce source": null
+    },
+    "PAC-13": {
+     "Numérateur mesuré": null,
+     "Dénominateur mesuré": null,
+     "Date de mesure": null,
+     "Pièce source": null
+    },
+    "PAC-18": {
+     "Numérateur mesuré": 0,
+     "Dénominateur mesuré": 73,
+     "Date de mesure": null,
+     "Pièce source": null
+    },
+    "PAC-19": {
+     "Numérateur mesuré": null,
+     "Dénominateur mesuré": null,
+     "Date de mesure": null,
+     "Pièce source": null
+    }
+   }
+  }
+ },
+ "pac_global": {
+  "Paramètres": {
+   "cle": "Paramètre",
+   "colonnes": [
+    "Valeur"
+   ],
+   "defauts": {}
+  },
+  "PAC": {
+   "cle": "N°",
+   "colonnes": [
+    "Apport de l’équipe partenaire",
+    "Décision commune",
+    "Autorité et date de décision"
+   ],
+   "defauts": {}
+  },
+  "Suivi_PDCA": {
+   "cle": "N°",
+   "colonnes": [
+    "Début réel",
+    "Fin réelle",
+    "Avancement",
+    "Valeur mesurée de l’indicateur",
+    "Raison de l’écart",
+    "Correctif décidé",
+    "Preuve de clôture reçue",
+    "Efficacité vérifiée le",
+    "Phase"
+   ],
+   "defauts": {}
+  },
+  "Décisions_en_suspens": {
+   "cle": "N°",
+   "colonnes": [
+    "Décision prise",
+    "Prise par",
+    "Date"
+   ],
+   "defauts": {}
+  }
+ },
+ "confrontation": {
+  "Équipe_partenaire": {
+   "cle": "Rubrique",
+   "colonnes": [
+    "Valeur"
+   ],
+   "defauts": {}
+  },
+  "Confrontation": {
+   "cle": "Code de preuve",
+   "colonnes": [
+    "Note partenaire",
+    "Catégorie partenaire",
+    "Constat partenaire",
+    "Source partenaire",
+    "Décision motivée",
+    "Autorité",
+    "Date de décision",
+    "Note retenue",
+    "Catégorie retenue",
+    "Version partenaire",
+    "Note partenaire examinée",
+    "Ligne relue (script)",
+    "Relecture (script)",
+    "Base décidée (script)",
+    "Décision (script)"
+   ],
+   "defauts": {},
+   "cles": [
+    "I1111",
+    "I1112",
+    "I1121",
+    "I1122",
+    "I1211",
+    "I1212",
+    "I1213",
+    "I1221",
+    "I1222",
+    "I1223",
+    "I1231",
+    "I1232",
+    "I1233",
+    "I2111",
+    "I2112",
+    "I2113",
+    "I2121",
+    "I2122",
+    "I2211",
+    "I2212",
+    "I2213",
+    "I2214",
+    "I2215",
+    "I2311",
+    "I2312",
+    "I2321",
+    "I2322",
+    "I3111",
+    "I3112",
+    "I3121",
+    "I3211",
+    "I3212",
+    "I3213",
+    "I3214",
+    "I3215",
+    "I3216",
+    "I3221",
+    "I3222",
+    "I3223",
+    "I3224",
+    "I4111",
+    "I4112",
+    "I4113",
+    "I4114",
+    "I4211",
+    "I4212",
+    "I4221",
+    "I4222",
+    "I4311",
+    "I4312",
+    "I4313",
+    "I4321",
+    "I4322",
+    "I4323",
+    "I5111",
+    "I5112",
+    "I5113",
+    "I5114",
+    "I5115",
+    "I5121",
+    "I5122",
+    "I5123",
+    "I5124",
+    "I5125",
+    "I5126",
+    "I5221",
+    "I5222",
+    "I5223",
+    "I5224",
+    "I5225",
+    "I5226",
+    "I5227",
+    "I5228"
+   ]
+  },
+  "Matrice_globale": {
+   "cle": "Critère",
+   "colonnes": [
+    "Lecture partenaire",
+    "Lecture commune",
+    "Décidée par",
+    "Date",
+    "Base décidée (script)",
+    "Décision (script)"
+   ],
+   "defauts": {},
+   "cles": [
+    "I111",
+    "I112",
+    "I121",
+    "I122",
+    "I123",
+    "I211",
+    "I212",
+    "I221",
+    "I231",
+    "I232",
+    "I311",
+    "I312",
+    "I321",
+    "I322",
+    "I411",
+    "I421",
+    "I422",
+    "I431",
+    "I432",
+    "I511",
+    "I512",
+    "I522"
+   ]
+  },
+  "Processus_partenaire": {
+   "cle": "Étape",
+   "colonnes": [
+    "Observation partenaire",
+    "Correction proposée",
+    "Réponse commune",
+    "Décidée par",
+    "Date",
+    "Base décidée (script)",
+    "Décision (script)"
+   ],
+   "defauts": {},
+   "cles": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7"
+   ]
+  },
+  "Risques_majeurs": {
+   "cle": "N°",
+   "colonnes": [
+    "Avis de l’équipe partenaire",
+    "Cotation commune",
+    "Date"
+   ],
+   "defauts": {}
+  },
+  "Points_à_arbitrer": {
+   "cle": "N°",
+   "colonnes": [
+    "Décision commune",
+    "Décidée par",
+    "Date"
+   ],
+   "defauts": {}
+  }
+ },
+ "guide": {
+  "Par_preuve": {
+   "cle": "Code",
+   "colonnes": [
+    "Réponse obtenue",
+    "Pièce vue",
+    "Interlocuteur",
+    "Date"
+   ],
+   "defauts": {}
+  },
+  "Par_activité": {
+   "cle": "N°",
+   "colonnes": [
+    "Réponse et exemple"
+   ],
+   "defauts": {}
+  },
+  "Suivi_acteurs": {
+   "cle": "Preuve",
+   "colonnes": [
+    "Date de l’échange",
+    "Réponse",
+    "Pièce obtenue"
+   ],
+   "defauts": {}
+  },
+  "Journal_entretiens": {
+   "cle": null,
+   "colonnes": [
+    "N° d’entretien",
+    "Date",
+    "Lieu ou canal",
+    "Interlocuteur",
+    "Fonction",
+    "Enquêteurs",
+    "Critères abordés",
+    "Ce que la personne déclare",
+    "Ce que l’enquêteur a vu",
+    "Pièces remises ou localisées",
+    "Suite à donner",
+    "Compte rendu relu par la personne"
+   ],
+   "defauts": {}
+  }
+ },
+ "pilotage": {}
+}

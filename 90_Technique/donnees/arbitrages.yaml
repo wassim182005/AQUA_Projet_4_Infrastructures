@@ -1,0 +1,325 @@
+# Journal des arbitrages. statut : Tranché | En attente de pièce | À poser à l'enseignant
+# suivi, relance, a_decider : membre de l'équipe chargé du suivi, date de relance proposée, question à trancher
+# simulation : effet d'une note ramenée à 0 sur les codes cités (calcul, sans valeur de décision)
+
+- id: ARB-01
+  sujet: "Rattachement du critère I512"
+  codes: [I512, I5121, I5122, I5123, I5124, I5125, I5126]
+  sources: "DetailInfrastructure.xlsx, projet4, ligne 60 ; P6.xlsx, lignes 20 à 25"
+  constat: "La grille actuelle place I512 sous la référence I52. Le code laisse croire à I51 ; l’ancien P6 utilise I521 pour l’hygiène."
+  verification: "Aucune : les colonnes de la grille sont explicites."
+  qui: "Équipe"
+  incidence_score: "Avec les notes de départ, un rattachement à I51 ferait passer le champ I5 de 64,19 % à 68,39 %."
+  incidence_pac: "Aucune."
+  decision: "Suivre les colonnes de la grille actuelle : I512 dépend de I52."
+  statut: "Tranché"
+- id: ARB-02
+  sujet: "73 ou 74 preuves ; libellé double de I1112"
+  codes: [I1112]
+  sources: "DetailInfrastructure.xlsx, projet4!A1:J73 ; Seance4_30_10_2025.pptx, diapositive 6 ; Etat_Avancement_N1_rempli.pdf, § 1 et 5"
+  constat: "La grille actuelle contient 73 codes uniques ; la séance 4 en annonce 74. Le libellé de I1112 réunit l’espace dédié et le ratio de surface."
+  verification: "Demander à l’enseignant si une 74e preuve est prévue."
+  qui: "Enseignant"
+  incidence_score: "Aucune sur la version reçue."
+  incidence_pac: "Aucune."
+  decision: "Conserver 73 codes. I1112 reste unique et se vérifie par deux sous-questions, sans double comptage."
+  statut: "Tranché"
+- id: ARB-03
+  sujet: "Scores d’octobre et recalcul"
+  codes: []
+  sources: "Livrable1_Rapport_Diagnostic_Ecarts (1) (1).docx, § 2 ; DetailInfrastructure_Finalise (1).xlsx, Synthese_Scores!E3:E11 ; Etat_Avancement_N1_rempli.pdf, § 5"
+  constat: "Le rapport d’octobre donne d’autres scores pour le domaine et pour I1, I3, I4 et I5. Ils figurent dans la seule feuille Rapprochement_scores. Le classeur, l’état d’avancement et le recalcul donnent 57,86 %."
+  verification: "Second calcul indépendant : concordance à 10⁻⁸ près."
+  qui: "Équipe"
+  incidence_score: "Les anciennes valeurs sont remplacées dans tous les livrables."
+  incidence_pac: "Aucune : l’ordre des champs prioritaires reste le même."
+  decision: "Retenir 57,86 % pour la version de départ : c’est le seul résultat reproductible à partir des 73 notes et des poids."
+  statut: "Tranché"
+- id: ARB-04
+  sujet: "Enquête de satisfaction des PATS (I1122)"
+  codes: [I1122]
+  sources: "Classeur de l’équipe, projet4, ligne 5 (note 4/5) ; brouillon L1, § 3 (I1) et § 4"
+  constat: "La note suppose une enquête ; le brouillon affirme qu’aucune enquête formalisée n’est conduite."
+  verification: "Obtenir le questionnaire, la période, les résultats et le nom du service détenteur. Ne rien déduire de I1121."
+  qui: "Secrétariat général ; service du personnel"
+  incidence_score: ""
+  simulation: [I1122]
+  incidence_pac: "PAC-03 tranche ; PAC-04 devient prioritaire si l’enquête n’existe pas."
+  decision: "Conserver 4/5 dans la version de départ et signaler la contradiction."
+  statut: "En attente de pièce"
+  suivi: "Bouba Yacine"
+  relance: "2027-01-05"
+  a_decider: "La note de I1122 est-elle maintenue, corrigée ou ramenée à 0 ?"
+- id: ARB-05
+  sujet: "Espaces d’incubation et de start-up (I321, I322)"
+  codes: [I3211, I3212, I3213, I3214, I3215, I3216, I3221, I3222, I3223, I3224]
+  sources: "Classeur de l’équipe, projet4, lignes 32 à 41 (notes 3/5) ; brouillon L1, § 3 (I3)"
+  constat: "Les notes décrivent des espaces moyens ; le brouillon indique qu’aucune structure formelle dédiée n’existe."
+  verification: "Distinguer espaces partagés et affectations formelles : décision, surface, capacité, occupants."
+  qui: "Secrétariat général"
+  incidence_score: ""
+  simulation: [I3211, I3212, I3213, I3214, I3215, I3216, I3221, I3222, I3223, I3224]
+  incidence_pac: "PAC-09 tranche avant PAC-10."
+  decision: "Conserver les notes reçues. Un rapport d’une autre promotion (p. 10 et 11) cite des espaces « insuffisants » : il ne prouve rien pour la campagne actuelle."
+  statut: "En attente de pièce"
+  suivi: "Bohoum Adlen"
+  relance: "2027-01-07"
+  a_decider: "Ces espaces ont-ils une affectation écrite, et quelle note chaque preuve mérite-t-elle ?"
+- id: ARB-06
+  sujet: "Garderie et lieu de culte (I431, I432)"
+  codes: [I4311, I4312, I4313, I4321, I4322, I4323]
+  sources: "Classeur de l’équipe, projet4, lignes 50 à 55 (notes 2/5) ; brouillon L1, § 3 (I4)"
+  constat: "Des notes de 2/5 sont attribuées à des équipements signalés absents ou non dédiés."
+  verification: "Constater sur place l’existence, l’affectation et la capacité ; rechercher une convention éventuelle."
+  qui: "Secrétariat général ; service social"
+  incidence_score: ""
+  simulation: [I4311, I4312, I4313, I4321, I4322, I4323]
+  incidence_pac: "PAC-11 fonde la décision de créer, de partager ou de conventionner."
+  decision: "Conserver les notes reçues. Le rapport d’une autre promotion (p. 13) décrit deux espaces de prière exigus et aucune garderie : cette description ne tranche pas la situation actuelle."
+  statut: "En attente de pièce"
+  suivi: "Belloul Wassim"
+  relance: "2027-01-07"
+  a_decider: "Une note de 2/5 est-elle possible pour un équipement absent ?"
+- id: ARB-07
+  sujet: "Programme préventif et suivi des pannes (I5113, I5114)"
+  codes: [I5113, I5114]
+  sources: "Classeur de l’équipe, projet4, lignes 58 et 59 (notes 3/5) ; brouillon L1, § 3 (I5)"
+  constat: "Programme dit non formalisé et suivi dit informel, pour deux notes moyennes. L’existence d’un outil n’est ni établie ni exclue."
+  verification: "Demander le programme, un extrait daté du suivi, les canaux de demande et une trace de clôture."
+  qui: "Responsable des infrastructures"
+  incidence_score: ""
+  simulation: [I5113, I5114]
+  incidence_pac: "PAC-14 et PAC-15 commencent par l’examen de l’existant."
+  decision: "Conserver 3/5. Un rapport d’une autre promotion (p. 14) évoque un suivi automatisé : cette pratique n’est pas reprise."
+  statut: "En attente de pièce"
+  suivi: "Belguenbour Mohamed Wassim"
+  relance: "2027-01-05"
+  a_decider: "Les notes de I5113 et I5114 sont-elles maintenues au vu du programme et d’un extrait du suivi ?"
+- id: ARB-08
+  sujet: "Validité des attestations de bâtiment (I1111)"
+  codes: [I1111]
+  sources: "Classeur de l’équipe, projet4, ligne 2 (note 3/5) ; brouillon L1, § 3 (I1) ; état d’avancement, § 4"
+  constat: "Des attestations « périmées ou à actualiser » sont signalées. Bâtiment, date et échéance ne sont pas précisés."
+  verification: "Lire les originaux, relever date de validité et bâtiment couvert."
+  qui: "Responsable des infrastructures"
+  incidence_score: ""
+  simulation: [I1111]
+  incidence_pac: "PAC-01 précède tout renouvellement (PAC-02)."
+  decision: "Conserver 3/5. Aucun diagnostic réglementaire n’est posé."
+  statut: "En attente de pièce"
+  suivi: "Bouba Yacine"
+  relance: "2027-01-07"
+  a_decider: "Quels bâtiments ont une attestation valide ?"
+- id: ARB-09
+  sujet: "Certificats des laboratoires (I3121)"
+  codes: [I3121]
+  sources: "Classeur de l’équipe, projet4, ligne 31 (note 3/5) ; brouillon L1, § 3 (I3) ; état d’avancement, § 4"
+  constat: "Des certificats « à renouveler » sont signalés, sans indication de local ni de date. Cette preuve porte seule le critère I312."
+  verification: "Obtenir les certificats, la demande de renouvellement et la liste des laboratoires concernés."
+  qui: "Responsable des infrastructures ; directeurs de laboratoire"
+  incidence_score: ""
+  simulation: [I3121]
+  incidence_pac: "PAC-01, puis PAC-02."
+  decision: "Conserver 3/5."
+  statut: "En attente de pièce"
+  suivi: "Bohoum Adlen"
+  relance: "2027-01-07"
+  a_decider: "Quels laboratoires ont un certificat valide ?"
+- id: ARB-10
+  sujet: "Continuité de la salle serveurs (I2312)"
+  codes: [I2312]
+  sources: "Classeur de l’équipe, projet4, ligne 26 (note 3/5) ; brouillon L1, § 3 (I2)"
+  constat: "Deux lacunes sont signalées, onduleur et climatisation, sans relevé ni incident documenté."
+  verification: "Obtenir le journal d’essais, le contrat d’entretien et un relevé de température."
+  qui: "Service informatique ; responsable des infrastructures"
+  incidence_score: ""
+  simulation: [I2312]
+  incidence_pac: "PAC-07 est engagée en premier, avant toute étude de redondance."
+  decision: "Conserver 3/5. Aucun diagnostic technique n’est posé sans relevé."
+  statut: "En attente de pièce"
+  suivi: "Bohoum Mohamed Anes"
+  relance: "2027-01-05"
+  a_decider: "Le rapport de conformité existe-t-il, et que montrent les essais ?"
+- id: ARB-11
+  sujet: "Saturation des salles (I2112)"
+  codes: [I2112]
+  sources: "Classeur de l’équipe, projet4, ligne 16 (note 3/5) ; brouillon L1, § 3 (I2) ; état d’avancement, § 4"
+  constat: "Une saturation est évoquée sans surface, sans effectif et sans seuil."
+  verification: "Rapprocher surfaces, effectifs et emploi du temps de même date ; identifier la norme applicable."
+  qui: "Secrétariat général ; direction des études"
+  incidence_score: ""
+  simulation: [I2112]
+  incidence_pac: "PAC-05 mesure avant toute extension (PAC-06)."
+  decision: "Conserver 3/5."
+  statut: "En attente de pièce"
+  suivi: "Bohoum Mohamed Anes"
+  relance: "2027-01-07"
+  a_decider: "La saturation est-elle mesurée, et par rapport à quelle norme ?"
+- id: ARB-12
+  sujet: "Ratio de personnes par sanitaire (I5126)"
+  codes: [I5126]
+  sources: "Classeur de l’équipe, projet4, ligne 66 (note 3/5) ; brouillon L1, § 3 (I5)"
+  constat: "Le ratio est dit « défavorable », sans valeur ni texte de référence."
+  verification: "Compter les sanitaires en service et l’effectif présent, par bâtiment."
+  qui: "Responsable des infrastructures"
+  incidence_score: ""
+  simulation: [I5126]
+  incidence_pac: "PAC-17 fournit la première mesure."
+  decision: "Conserver 3/5."
+  statut: "En attente de pièce"
+  suivi: "Belguenbour Mohamed Wassim"
+  relance: "2027-01-07"
+  a_decider: "Quel est le ratio réel, bâtiment par bâtiment ?"
+- id: ARB-13
+  sujet: "Issues balisées (I5222) et moyens d’extinction (I5227)"
+  codes: [I5222, I5227]
+  sources: "Classeur de l’équipe, projet4, lignes 68 et 73 ; brouillon L1, § 3 (I5) ; état d’avancement, § 4"
+  constat: "Le brouillon regroupe I5222 à I5227 dans un même jugement favorable. L’état d’avancement ne cite que I5222 (4/5)."
+  verification: "Contrôler séparément le balisage, le dégagement des issues et l’état des moyens d’extinction."
+  qui: "Référent HSE ; responsable des infrastructures"
+  incidence_score: ""
+  simulation: [I5227]
+  incidence_pac: "PAC-16 prévoit deux contrôles distincts."
+  decision: "Une appréciation favorable sur I5222 ne vaut pas preuve pour I5227."
+  statut: "En attente de pièce"
+  suivi: "Belguenbour Mohamed Wassim"
+  relance: "2027-01-05"
+  a_decider: "Chaque code de I5222 à I5227 a-t-il sa propre preuve ?"
+- id: ARB-14
+  sujet: "Exemple du modèle : 66,14 % ou 66,15 %"
+  codes: []
+  sources: "ModeleScoring.pdf, p. 1 et 2"
+  constat: "Le PDF tronque les résultats intermédiaires et affiche 66,14 %. À pleine précision, la même formule donne 66,1538… %."
+  verification: "Exemple recalculé dans la feuille Contrôles du classeur de scoring."
+  qui: "Équipe"
+  incidence_score: "Aucune : les classeurs calculent sans arrondi intermédiaire."
+  incidence_pac: "Aucune."
+  decision: "Garder la formule exacte et afficher deux décimales."
+  statut: "Tranché"
+- id: ARB-15
+  sujet: "« 73 preuves instruites » et pièces primaires"
+  codes: []
+  sources: "Etat_Avancement_N1_rempli.pdf, § 5 ; classeur de l’équipe, Synthese_Scores"
+  constat: "Les 73 lignes sont notées. Les supports cités sont le classeur et le rapport, deux documents de travail."
+  verification: "Demander chaque pièce à son détenteur supposé."
+  qui: "Tous les services détenteurs"
+  incidence_score: "Le score n’est pas modifié ; sa solidité est qualifiée de faible."
+  incidence_pac: "PAC-18."
+  decision: "Compter séparément les codes attendus, notés et signalés, les existences attestées et les consultations documentées. Ne pas affirmer que rien n’a été consulté : le dossier ne le dit pas."
+  statut: "Tranché"
+- id: ARB-16
+  sujet: "Échelle des notes : 0 à 5 ou 1 à 5"
+  codes: []
+  sources: "ModeleScoring.pdf, p. 1 ; Etat_Avancement_N1_rempli.pdf, § 5"
+  constat: "Le modèle prévoit 0 à 5 ; l’état d’avancement parle de 1 à 5."
+  verification: "Aucune."
+  qui: "Équipe"
+  incidence_score: "Aucune : les notes reçues vont de 2 à 4."
+  incidence_pac: "Aucune."
+  decision: "Appliquer l’échelle de 0 à 5. Un zéro explicite est une note valide ; une case vide reste inconnue."
+  statut: "Tranché"
+- id: ARB-17
+  sujet: "Anciennes étiquettes de qualité"
+  codes: []
+  sources: "Brouillon L1, § 1.1 et 2 ; Seuils de maturité .docx"
+  constat: "Le brouillon classe les champs en « Conforme », « Acceptable » ou « Critique ». L’enseignant a ensuite transmis cinq niveaux de maturité."
+  verification: "Aucune."
+  qui: "Équipe"
+  incidence_score: "Aucune."
+  incidence_pac: "La priorité P1 à P3 suit une règle distincte du score."
+  decision: "Écarter ces étiquettes et appliquer les cinq intervalles au score non arrondi."
+  statut: "Tranché"
+- id: ARB-18
+  sujet: "Intitulés des catégories de preuve"
+  codes: []
+  sources: "ModeleScoring.pdf, p. 3 ; classeur de l’équipe, projet4!K2:K74 et Synthese_Scores"
+  constat: "Le classeur abrège certains intitulés (Contrat, Enquête, Autre) et omet « Procès-verbal / Délibération » et « Correspondance »."
+  verification: "Table de correspondance de 12 catégories dans la feuille Paramètres."
+  qui: "Équipe"
+  incidence_score: "Aucune : les poids sont identiques."
+  incidence_pac: "Aucune."
+  decision: "Associer chaque variante à son intitulé complet ; refuser toute catégorie inconnue."
+  statut: "Tranché"
+- id: ARB-19
+  sujet: "Double sens de « livrable 3 »"
+  codes: []
+  sources: "projetInfrastructure.pdf, p. 1 ; instructions_by_Teacher.md, second message"
+  constat: "Le PDF désigne ainsi les fiches SIPOC de l’équipe ; le message désigne le rapport et le PowerPoint communs."
+  verification: "Aucune : les messages priment pour le format de remise."
+  qui: "Équipe"
+  incidence_score: "Aucune."
+  incidence_pac: "Aucune."
+  decision: "Conserver les cinq livrables d’équipe et remettre en plus les deux documents communs."
+  statut: "Tranché"
+- id: ARB-20
+  sujet: "Sigles et libellés"
+  codes: []
+  sources: "Seance4_30_10_2025.pptx, diapositives 2 et 3 ; DetailInfrastructure.xlsx, projet4!D55"
+  constat: "L’enseignant écrit RNAQES ; la couverture du référentiel de 2023 porte RNAQ-ESRS. Le champ I5 est intitulé « ENTRETIEN ET HS »."
+  verification: "Aucune."
+  qui: "Équipe"
+  incidence_score: "Aucune."
+  incidence_pac: "Aucune."
+  decision: "Employer RNAQES. Lire le champ I5 comme « Entretien, hygiène et sécurité (HSE) »."
+  statut: "Tranché"
+- id: ARB-21
+  sujet: "Établissement et mandat"
+  codes: []
+  sources: "Lettre de Mission AQUA.pdf ; P1 à P8.xlsx ; supports de cours"
+  constat: "Les supports situent le projet à l’École nationale supérieure d’informatique (ESI). La lettre signée date de la campagne précédente."
+  verification: "Demander à l’enseignant si une lettre de mission est prévue pour la campagne actuelle."
+  qui: "Enseignant"
+  incidence_score: "Aucune."
+  incidence_pac: "L’accès aux pièces peut dépendre d’un mandat écrit."
+  decision: "Citer l’ESI comme contexte. Ne reprendre ni la lettre, ni sa signature, ni son périmètre."
+  statut: "À poser à l’enseignant"
+  suivi: "Belguenbour Mohamed Wassim"
+  relance: "2027-01-04"
+  a_decider: "Une lettre de mission est-elle nécessaire pour accéder aux pièces ?"
+- id: ARB-22
+  sujet: "Accessibilité des terrains de sport"
+  codes: [I4211, I4212]
+  sources: "Brouillon L1, § 3 (I4) ; grille, critères I411 et I421"
+  constat: "Le brouillon signale une accessibilité partielle. Dans la grille, seul I4114 cite l’accessibilité, pour les locaux de santé."
+  verification: "Diagnostiquer les accès ; demander si le critère I421 doit couvrir ce point."
+  qui: "Service des sports ; enseignant"
+  incidence_score: "Aucune : aucun code n’est créé."
+  incidence_pac: "PAC-13."
+  decision: "Rattacher l’écart au critère I421 (EC-09) et signaler l’absence de code dédié."
+  statut: "À poser à l’enseignant"
+  suivi: "Belloul Wassim"
+  relance: "2027-01-04"
+  a_decider: "Le critère I421 couvre-t-il l’accessibilité des terrains ?"
+- id: ARB-23
+  sujet: "Intitulés des niveaux de maturité"
+  codes: []
+  sources: "Seance4_30_10_2025.pptx, diapositive 21 ; Seuils de maturité .docx"
+  constat: "La séance 4 nomme les niveaux de Débutant à Exemplaire ; le document de décembre les nomme d’Initial à Optimisé et fixe des intervalles."
+  verification: "Aucune."
+  qui: "Équipe"
+  incidence_score: "Aucune."
+  incidence_pac: "Aucune."
+  decision: "Appliquer le document transmis avec les consignes, plus récent et chiffré."
+  statut: "Tranché"
+- id: ARB-24
+  sujet: "Rattachements de l’ancien questionnaire"
+  codes: []
+  sources: "Questionnaire_Infrastructures (1).xlsx, Sheet1 ; grille actuelle"
+  constat: "Plusieurs questions sont rattachées à un critère qui ne correspond pas à leur objet ou à un code absent de la grille (I5.1.2, I5.2.1, I5.3.1)."
+  verification: "Recodage question par question dans le guide d’entretien."
+  qui: "Équipe"
+  incidence_score: "Aucune."
+  incidence_pac: "Aucune."
+  decision: "Réutiliser les questions utiles avec les codes actuels. Écarter leur pondération."
+  statut: "Tranché"
+- id: ARB-25
+  sujet: "Traces indirectes prises pour des preuves signalées"
+  codes: [I2312, I4212, I5223, I5224, I5225]
+  sources: "Brouillon L1, § 3 (I2, I4, I5) ; grille, libellés des cinq codes"
+  constat: "La version du 25 décembre classait ces cinq codes en « existence signalée ». Le brouillon parle pourtant d’autre chose : suivi de l’onduleur, accès aux terrains, visibilité générale de la signalétique."
+  verification: "Relecture du brouillon et des libellés, code par code, le 26 décembre 2026."
+  qui: "Équipe"
+  incidence_score: "Aucune : les notes ne changent pas."
+  incidence_pac: "Aucune."
+  decision: "Classer ces codes en « information indirecte ». I5222 (signalétique) et I5227 (extincteurs) gardent chacun leur propre trace."
+  statut: "Tranché"

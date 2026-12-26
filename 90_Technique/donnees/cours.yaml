@@ -1,0 +1,11 @@
+# Outils du cours effectivement mobilisés, avec leur emplacement et leur usage.
+- {outil: "Besoin, exigence, satisfaction", source: "Seance1_09_10_2025.pptx", diapos: "11 à 13, 18", usage: "Séparer ce que la grille exige, ce que l’établissement fait et ce que les usagers perçoivent (I1122)."}
+- {outil: "Prévention, détection, défaillance", source: "Seance2_16_10_2025.pptx", diapos: "6 à 9", usage: "Classer les actions : programme préventif, contrôle, reprise d’une panne."}
+- {outil: "Cycle PDCA", source: "Seance3_23_10_2025.pptx", diapos: "11 et 12", usage: "Structurer l’étape E7 et le suivi trimestriel du plan."}
+- {outil: "Structure RNAQES et approche par processus", source: "Seance4_30_10_2025.pptx", diapos: "4, 6, 8, 9, 16, 21", usage: "Relier le domaine I à un processus unique et à ses interactions."}
+- {outil: "Diagramme d’Ishikawa (5M)", source: "Seance5_06112025.pptx", diapos: "15 et 16", usage: "Classer les causes possibles de l’écart de maintenance (I511)."}
+- {outil: "Cadre logique et hypothèses", source: "Seance5_06112025.pptx ; Seance6_13112025.pptx", diapos: "20 à 22 ; 7 à 11", usage: "Relier objectif, résultat, action, indicateur, vérification et hypothèse."}
+- {outil: "Diagramme de Gantt et suivi", source: "Seance6_13112025.pptx", diapos: "16 et 17", usage: "Construire le calendrier et la feuille de suivi du plan. Le chemin critique n’est pas calculé, car les durées sont proposées."}
+- {outil: "Pareto", source: "Seance8_04122025.pptx", diapos: "1 à 3, 6", usage: "Écarté à ce stade : aucune fréquence d’incident n’est disponible."}
+- {outil: "Méthode 5S", source: "Seance9_08012026.pptx", diapos: "10 à 16, 20", usage: "Proposer une organisation du magasin, à engager après un constat (PAC-19)."}
+- {outil: "Qualité du système d’information", source: "Seance10_15012026.pptx", diapos: "4 et 8", usage: "Exiger fiabilité, rapidité et sécurité du registre des demandes (PAC-14)."}

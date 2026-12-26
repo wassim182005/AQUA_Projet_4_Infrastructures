@@ -1,0 +1,40 @@
+# Recodage des 37 questions de Questionnaire_Infrastructures (1).xlsx, Sheet1 (document d'une autre promotion).
+# l : ligne du fichier ; ancien : critère indiqué ; crit : critère actuel ; preuve : code(s) actuel(s)
+# decision : Conservée | Rattachement corrigé | Écartée
+- {l: 3, ancien: "I1.1.1", crit: I111, preuve: "I1111", decision: "Conservée", motif: "Porte sur la conformité du bâti"}
+- {l: 4, ancien: "I1.1.1", crit: I111, preuve: "I1112", decision: "Conservée", motif: "Reformulée avec un ratio de surface"}
+- {l: 5, ancien: "I1.1.1", crit: I111, preuve: "I1112", decision: "Conservée", motif: "Porte sur l’espace dédié"}
+- {l: 6, ancien: "I1.1.2", crit: I112, preuve: "I1121", decision: "Conservée", motif: "Reformulée avec un taux d’occupation"}
+- {l: 7, ancien: "I1.1.2", crit: I111, preuve: "I1112", decision: "Rattachement corrigé", motif: "Une salle de réunion est un espace dédié, non un taux d’occupation"}
+- {l: 8, ancien: "I1.1.2", crit: I511, preuve: "I5114", decision: "Rattachement corrigé", motif: "L’état des équipements relève de la maintenance"}
+- {l: 12, ancien: "I2.1.1", crit: I211, preuve: "I2112, I2113", decision: "Conservée", motif: "Reformulée avec des surfaces et des effectifs"}
+- {l: 13, ancien: "I2.1.1", crit: I211, preuve: "I2112", decision: "Conservée", motif: "Complétée par l’emploi du temps"}
+- {l: 14, ancien: "I2.1.1", crit: I211, preuve: "I2113", decision: "Conservée", motif: "Équipement décrit avec la nature du local"}
+- {l: 15, ancien: "I2.1.2", crit: I511, preuve: "I5113", decision: "Rattachement corrigé", motif: "La maintenance relève de I511, non des bureaux d’enseignants"}
+- {l: 16, ancien: "I2.1.2", crit: I212, preuve: "I2121", decision: "Conservée", motif: "Reformulée avec un taux"}
+- {l: 17, ancien: "I2.2.1", crit: I212, preuve: "I2121, I2122", decision: "Rattachement corrigé", motif: "I221 porte sur la bibliothèque"}
+- {l: 18, ancien: "I2.2.1", crit: "—", preuve: "Aucun code direct", decision: "Rattachement corrigé", motif: "L’accessibilité n’a pas de code en I2 ; point repris avec I421 et I4114"}
+- {l: 19, ancien: "I2.2.1", crit: I232, preuve: "I2321", decision: "Rattachement corrigé", motif: "Le téléenseignement relève de I232"}
+- {l: 20, ancien: "I2.2.1", crit: I221, preuve: "I2214", decision: "Conservée", motif: "Porte sur la conservation des documents"}
+- {l: 21, ancien: "I2.2.1", crit: I221, preuve: "I2213", decision: "Conservée", motif: "Porte sur les places de la bibliothèque"}
+- {l: 22, ancien: "I2.2.1", crit: "—", preuve: "Hors du domaine I", decision: "Écartée", motif: "Le contenu des collections n’est pas une infrastructure"}
+- {l: 27, ancien: "I3.1.1", crit: I312, preuve: "I3121", decision: "Rattachement corrigé", motif: "L’équipement des laboratoires relève de I312"}
+- {l: 28, ancien: "I3.1.1", crit: I311, preuve: "I3112", decision: "Conservée", motif: "Porte sur les surfaces et les capacités"}
+- {l: 29, ancien: "I3.1.1", crit: I522, preuve: "I5226, I5227", decision: "Rattachement corrigé", motif: "Électricité et incendie relèvent de I522 ; I3111 pour la conformité du bâti"}
+- {l: 30, ancien: "I3.2.1", crit: "I321, I322", preuve: "I3213, I3222", decision: "Conservée", motif: "Distinguer espace partagé et affectation formelle"}
+- {l: 31, ancien: "I3.2.1", crit: I321, preuve: "I3214, I3216", decision: "Conservée", motif: "Reformulée avec des capacités"}
+- {l: 35, ancien: "I4.1.1", crit: I411, preuve: "I4111", decision: "Conservée", motif: "Porte sur les locaux et les services de santé"}
+- {l: 36, ancien: "I4.1.1", crit: I411, preuve: "I4111, I4113", decision: "Conservée", motif: "Limitée aux locaux et à la capacité"}
+- {l: 37, ancien: "I4.1.1", crit: I411, preuve: "I4114", decision: "Conservée", motif: "Les horaires complètent l’accessibilité"}
+- {l: 38, ancien: "I4.1.1", crit: I411, preuve: "I4111, I4114", decision: "Conservée", motif: "Limitée aux premiers secours sur le campus"}
+- {l: 39, ancien: "I4.1.1", crit: "—", preuve: "Hors de la grille", decision: "Écartée", motif: "Prestations de soins non demandées par la grille"}
+- {l: 40, ancien: "Aucun", crit: I421, preuve: "I4212", decision: "Rattachement corrigé", motif: "Question sans critère dans le fichier d’origine"}
+- {l: 41, ancien: "I4.2.1", crit: I421, preuve: "I4211", decision: "Conservée", motif: "Porte sur la conformité des installations"}
+- {l: 42, ancien: "I4.3.1", crit: I431, preuve: "I4312", decision: "Conservée", motif: "Étendue à une convention éventuelle"}
+- {l: 46, ancien: "I5.1.1", crit: I511, preuve: "I5113", decision: "Conservée", motif: "Porte sur le programme d’entretien"}
+- {l: 47, ancien: "I5.1.2", crit: I511, preuve: "I5113, I5114", decision: "Rattachement corrigé", motif: "I512 porte sur l’hygiène dans la grille actuelle"}
+- {l: 48, ancien: "I5.2.1", crit: I512, preuve: "I5124", decision: "Rattachement corrigé", motif: "Le code I521 n’existe pas dans la grille actuelle"}
+- {l: 49, ancien: "I5.2.2", crit: I512, preuve: "I5124", decision: "Rattachement corrigé", motif: "I522 porte sur la sécurité, non sur l’hygiène"}
+- {l: 50, ancien: "I5.3.1", crit: I522, preuve: "I5222", decision: "Rattachement corrigé", motif: "Le code I531 n’existe pas dans la grille actuelle"}
+- {l: 51, ancien: "I5.3.2", crit: I522, preuve: "I5227", decision: "Rattachement corrigé", motif: "Le code I532 n’existe pas ; question séparée de I5222"}
+- {l: 52, ancien: "I5.3.3", crit: I522, preuve: "I5221, I5227", decision: "Rattachement corrigé", motif: "Le code I533 n’existe pas dans la grille actuelle"}

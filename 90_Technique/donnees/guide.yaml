@@ -1,0 +1,53 @@
+# Données du guide d'entretien : acteurs déclarés, questions d'ouverture par critère, questions par activité.
+
+acteurs_declares:
+  # Etat_Avancement_N1_rempli.pdf, § 4. Date, lieu et propos des échanges : non transmis.
+  - {acteur: "Chalal Rachid", fonction: "Responsable des infrastructures", critere: I111, preuve: I1111, note: 3, score: "60,00", suivi: "Quelles attestations existent aujourd’hui, pour quels bâtiments et jusqu’à quelle date ?", piece: "Attestations de conformité, par bâtiment"}
+  - {acteur: "Lotamani", fonction: "Secrétaire général", critere: I112, preuve: I1121, note: 3, score: "67,27", suivi: "Sur quels effectifs et quelles surfaces le taux d’occupation est-il calculé ?", piece: "État d’affectation des locaux, daté"}
+  - {acteur: "Lotamani", fonction: "Secrétaire général", critere: I211, preuve: I2112, note: 3, score: "60,00", suivi: "Quelles salles sont saturées, et à quels créneaux ?", piece: "Surfaces par salle, effectifs et emploi du temps"}
+  - {acteur: "Chalal Rachid", fonction: "Responsable des infrastructures", critere: I312, preuve: I3121, note: 3, score: "60,00", suivi: "Quels certificats sont à renouveler, et qui en fait la demande ?", piece: "Certificats des laboratoires"}
+  - {acteur: "Lotamani", fonction: "Secrétaire général", critere: I431, preuve: I4311, note: 2, score: "40,00", suivi: "Existe-t-il une garderie, un projet ou une convention avec une structure extérieure ?", piece: "Convention ou constat d’absence daté"}
+  - {acteur: "Chalal Rachid", fonction: "Responsable des infrastructures", critere: I511, preuve: I5113, note: 3, score: "60,00", suivi: "Quel document fixe aujourd’hui les entretiens à réaliser ?", piece: "Programme d’entretien et dernières fiches d’intervention"}
+  - {acteur: "Chalal Rachid", fonction: "Responsable des infrastructures", critere: I522, preuve: I5222, note: 4, score: "76,77", suivi: "Quand les issues ont-elles été vérifiées, et par qui ?", piece: "Feuille de vérification des issues"}
+
+ouvertures:
+  I111: {acteur: "Responsable des infrastructures", question: "Comment les locaux sont-ils attribués aux services, et comment leur conformité est-elle suivie ?"}
+  I112: {acteur: "Secrétaire général", question: "Les locaux administratifs suffisent-ils aujourd’hui ? Sur quelles mesures vous appuyez-vous ?"}
+  I121: {acteur: "Responsable des infrastructures", question: "Combien de places chaque parking offre-t-il, par type de véhicule et par type d’usager ?"}
+  I122: {acteur: "Service de sécurité", question: "Comment les parkings sont-ils surveillés, de jour comme de nuit ?"}
+  I123: {acteur: "Moyens généraux", question: "Où les véhicules de service sont-ils garés et entretenus ?"}
+  I211: {acteur: "Direction des études", question: "Quelles salles manquent le plus souvent, et à quels moments ?"}
+  I212: {acteur: "Chefs de département", question: "Combien d’enseignants disposent d’un bureau, seul ou partagé ?"}
+  I221: {acteur: "Responsable de la bibliothèque", question: "Les salles de lecture et la réserve suffisent-elles aux heures d’affluence ?"}
+  I231: {acteur: "Service informatique", question: "Que se passe-t-il dans la salle serveurs lors d’une coupure de courant ou d’une panne de climatisation ?"}
+  I232: {acteur: "Service informatique", question: "Quelles salles permettent un cours à distance, et combien de personnes accueillent-elles ?"}
+  I311: {acteur: "Directeurs de laboratoire", question: "Les surfaces et les équipements correspondent-ils à l’effectif réel du laboratoire ?"}
+  I312: {acteur: "Directeurs de laboratoire", question: "Quels aménagements doivent être certifiés, et quand l’ont-ils été ?"}
+  I321: {acteur: "Secrétaire général", question: "Où les projets en incubation travaillent-ils aujourd’hui, et sur quelle décision ?"}
+  I322: {acteur: "Secrétaire général", question: "Une start-up occupe-t-elle un local de l’établissement, et selon quelle convention ?"}
+  I411: {acteur: "Service de santé", question: "Quels locaux de santé sont ouverts, à qui et à quels horaires ?"}
+  I421: {acteur: "Service des sports", question: "Quelles installations existent, et lesquelles sont accessibles à une personne à mobilité réduite ?"}
+  I422: {acteur: "Vie étudiante", question: "Quels espaces les clubs et les activités culturelles utilisent-ils, et avec quelle affectation ?"}
+  I431: {acteur: "Secrétaire général", question: "Une solution de garde existe-t-elle pour les enfants de la communauté, sur place ou par convention ?"}
+  I432: {acteur: "Secrétaire général", question: "Un espace est-il utilisé comme lieu de culte ? Est-il affecté officiellement, et quelle est sa capacité ?"}
+  I511: {acteur: "Responsable des infrastructures", question: "Racontez le parcours de la dernière panne signalée, de l’appel à la clôture."}
+  I512: {acteur: "Référent HSE ou équipe d’entretien", question: "Comment vérifiez-vous la propreté, l’aération et l’éclairage des locaux ?"}
+  I522: {acteur: "Référent HSE ou service de sécurité", question: "Quels contrôles de sécurité sont faits chaque année, par qui, et où sont les rapports ?"}
+
+activites:
+  - {etape: E1, acteur: "Usagers ; secrétariats de département", question: "À qui signalez-vous une panne aujourd’hui, et comment ?", piece: "Message, formulaire ou cahier utilisé", reponse: "Canal, destinataire, délai de réponse", verif: "Suivre un signalement récent, sans nom"}
+  - {etape: E1, acteur: "Responsable des infrastructures", question: "Une échéance d’entretien déclenche-t-elle une demande, ou attend-on la panne ?", piece: "Calendrier d’entretien", reponse: "Oui ou non, avec un exemple", verif: "Comparer le calendrier à une intervention réalisée"}
+  - {etape: E2, acteur: "Responsable des infrastructures", question: "Qui décide qu’une demande est urgente, et selon quels critères ?", piece: "Consigne ou règle de priorité", reponse: "Rôle et critères", verif: "Classer trois demandes récentes avec la règle décrite"}
+  - {etape: E2, acteur: "Référent HSE ou service de sécurité", question: "Que faites-vous en premier face à un danger immédiat ?", piece: "Consigne d’urgence", reponse: "Suite d’actions", verif: "Comparer à la consigne affichée"}
+  - {etape: E3, acteur: "Secrétaire général", question: "À partir de quel montant ou de quel type de travaux devez-vous arbitrer ?", piece: "Délégation ou note interne", reponse: "Seuil et délai", verif: "Retrouver un arbitrage récent"}
+  - {etape: E3, acteur: "Responsable des infrastructures", question: "Quand faites-vous appel à un prestataire, et sur la base de quel contrat ?", piece: "Conventions en cours", reponse: "Liste des prestations", verif: "Lire l’objet et l’échéance des conventions"}
+  - {etape: E3, acteur: "Secrétaire général", question: "Comment un besoin structurel, comme une garderie, est-il étudié avant d’être décidé ?", piece: "Dossier d’étude ou compte rendu", reponse: "Étapes et décideurs", verif: "Suivre un dossier déjà instruit"}
+  - {etape: E4, acteur: "Équipe d’entretien", question: "Quel document recevez-vous avant d’intervenir ?", piece: "Ordre ou fiche d’intervention", reponse: "Document et contenu", verif: "Lire une fiche récente"}
+  - {etape: E4, acteur: "Magasinier ou moyens généraux", question: "Comment savez-vous qu’une pièce de rechange est disponible ?", piece: "Fiche de stock", reponse: "Mode de suivi", verif: "Rechercher une pièce critique sur place"}
+  - {etape: E4, acteur: "Service informatique", question: "Quelle est votre part dans l’entretien de la salle serveurs, et quelle est celle des infrastructures ?", piece: "Répartition des tâches", reponse: "Tâches par service", verif: "Croiser les réponses des deux services"}
+  - {etape: E5, acteur: "Responsable des infrastructures", question: "Qui contrôle le travail terminé, et où cela est-il écrit ?", piece: "Fiche visée", reponse: "Rôle et document", verif: "Vérifier trois fiches closes"}
+  - {etape: E5, acteur: "Service informatique", question: "Quand l’onduleur a-t-il été testé pour la dernière fois ?", piece: "Journal d’essais", reponse: "Date et résultat", verif: "Lire le journal ; assister au prochain essai"}
+  - {etape: E6, acteur: "Usagers ; secrétariats de département", question: "Comment apprenez-vous que votre demande est traitée ?", piece: "Message de clôture", reponse: "Canal et délai", verif: "Demander l’avis du demandeur sur le résultat"}
+  - {etape: E6, acteur: "Responsable des infrastructures", question: "Où conservez-vous les rapports et les fiches, et pendant combien de temps ?", piece: "Plan de classement", reponse: "Lieu et durée", verif: "Retrouver une fiche de l’année précédente"}
+  - {etape: E7, acteur: "Secrétaire général", question: "Quel bilan de la maintenance recevez-vous, et à quelle fréquence ?", piece: "Dernier bilan", reponse: "Contenu et fréquence", verif: "Lire le bilan et ses décisions"}
+  - {etape: E7, acteur: "Responsable des infrastructures", question: "Quelle panne revient le plus souvent, et qu’a-t-on changé pour l’éviter ?", piece: "Historique des demandes", reponse: "Exemple et mesure prise", verif: "Compter les répétitions dans l’extrait"}

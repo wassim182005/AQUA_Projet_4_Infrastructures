@@ -1,0 +1,335 @@
+# Registre des risques. Échelles 5 x 5 proposées par l'équipe : aucune méthode n'est imposée par les consignes.
+# p, g : exposition actuelle (provisoire). p_res, g_res : projection après mesures (hypothèse).
+
+echelle_probabilite:
+  - {n: 1, nom: "Très faible", sens: "Aucun facteur signalé et barrière vérifiée par une pièce."}
+  - {n: 2, nom: "Faible", sens: "Aucun facteur signalé, mais barrière non vérifiée."}
+  - {n: 3, nom: "Moyenne", sens: "Un facteur favorable à l’événement est signalé."}
+  - {n: 4, nom: "Forte", sens: "Plusieurs facteurs signalés, ou situation décrite comme présente."}
+  - {n: 5, nom: "Très forte", sens: "Situation constatée par une pièce ou directement dans le dossier."}
+echelle_gravite:
+  - {n: 1, nom: "Négligeable", sens: "Gêne sans effet sur l’activité."}
+  - {n: 2, nom: "Limitée", sens: "Gêne localisée, vite corrigée."}
+  - {n: 3, nom: "Sérieuse", sens: "Service dégradé durablement ou usagers exclus."}
+  - {n: 4, nom: "Majeure", sens: "Arrêt d’un service essentiel, atteinte possible aux personnes ou exposition réglementaire."}
+  - {n: 5, nom: "Extrême", sens: "Atteinte grave aux personnes ou arrêt prolongé de l’établissement."}
+seuils:
+  - {nom: "Faible", min: 1, max: 4, traitement: "Surveiller lors de la revue trimestrielle."}
+  - {nom: "Modéré", min: 5, max: 9, traitement: "Planifier une mesure dans l’année."}
+  - {nom: "Élevé", min: 10, max: 14, traitement: "Engager une première mesure sous 60 jours."}
+  - {nom: "Critique", min: 15, max: 25, traitement: "Engager une première mesure sous 15 jours."}
+regle_gravite5: "Un risque de gravité 5 fait l’objet d’une vérification sous 15 jours, quel que soit son score."
+echelle_solidite:
+  Faible: "Note seule ou trace secondaire unique."
+  Contradictoire: "Deux traces secondaires qui se contredisent."
+  Moyenne: "Plusieurs traces secondaires concordantes."
+  Forte: "Consultation documentée d’une pièce, ou constat direct dans le dossier reçu."
+
+risques:
+  - id: R01
+    court: "Attestations des bâtiments"
+    intitule: "Locaux administratifs occupés sans attestation valide"
+    champ: I1
+    codes: [I1111]
+    ecarts: [EC-01]
+    etape: E5
+    cause: "Attestations signalées périmées ou à actualiser ; aucun échéancier connu."
+    evenement: "Un contrôle ou un sinistre révèle un défaut de conformité non suivi."
+    impacts: "Sécurité des occupants, responsabilité de l’établissement, restriction d’usage."
+    controles: "Aucun contrôle daté transmis."
+    solidite: "Faible"
+    proprietaire: "Responsable des infrastructures"
+    mesure: "Recenser les attestations, renouveler celles qui ont expiré, suivre les échéances."
+    kpi: [K05]
+    actions: [PAC-01, PAC-02]
+    p: 3
+    g: 4
+    just_p: "Un facteur signalé : validité mise en cause."
+    just_g: "Atteinte possible aux personnes et exposition réglementaire à vérifier."
+    p_res: 2
+    g_res: 4
+    hypothese: "Attestations renouvelées et échéancier tenu. La gravité d’un défaut de structure ne change pas."
+  - id: R02
+    court: "Avis des personnels"
+    intitule: "Insatisfaction des personnels non détectée"
+    champ: I1
+    codes: [I1122]
+    ecarts: [EC-02]
+    etape: E7
+    cause: "Enquête PATS signalée comme absente par le brouillon."
+    evenement: "Un besoin ou une gêne des personnels n’est pas remonté."
+    impacts: "Locaux mal adaptés, tensions, décisions prises sans retour des usagers."
+    controles: "Note reçue de 4/5 sans questionnaire ni résultats transmis."
+    solidite: "Contradictoire"
+    proprietaire: "Secrétariat général"
+    mesure: "Retrouver l’enquête ou constater son absence, puis instaurer une enquête annuelle."
+    kpi: [K06]
+    actions: [PAC-03, PAC-04]
+    p: 3
+    g: 2
+    just_p: "Un facteur signalé, contredit par la note."
+    just_g: "Gêne localisée, corrigible rapidement."
+    p_res: 2
+    g_res: 2
+    hypothese: "Enquête annuelle conduite et résultats examinés en revue."
+  - id: R03
+    court: "Salles saturées"
+    intitule: "Enseignements tenus dans des locaux saturés"
+    champ: I2
+    codes: [I2112]
+    ecarts: [EC-03]
+    etape: E2
+    cause: "Saturation évoquée par le brouillon, sans mesure de surface ni d’effectif."
+    evenement: "Une séance se tient au-delà de la capacité de la salle ou ne trouve pas de salle."
+    impacts: "Conditions d’apprentissage dégradées, évacuation plus difficile."
+    controles: "Inventaire des salles signalé, non transmis."
+    solidite: "Faible"
+    proprietaire: "Secrétariat général"
+    mesure: "Mesurer l’occupation, réviser l’affectation, instruire une extension si nécessaire."
+    kpi: [K07, K08]
+    actions: [PAC-05, PAC-06]
+    p: 4
+    g: 3
+    just_p: "Situation décrite comme présente."
+    just_g: "Service dégradé durablement."
+    p_res: 3
+    g_res: 3
+    hypothese: "Salles réaffectées. Une extension dépend d’un arbitrage budgétaire."
+  - id: R04
+    court: "Arrêt de la salle serveurs"
+    intitule: "Interruption de la salle serveurs"
+    champ: I2
+    codes: [I2312]
+    ecarts: [EC-04]
+    etape: E5
+    cause: "Onduleur sans suivi et climatisation sans secours, selon le brouillon."
+    evenement: "Une coupure électrique ou une surchauffe arrête les serveurs."
+    impacts: "Arrêt des services numériques, perte de données possible, reprise non planifiée."
+    controles: "Aucun essai daté transmis."
+    solidite: "Faible"
+    proprietaire: "Responsable du service informatique (à identifier)"
+    mesure: "Essai immédiat, suivi périodique, étude de redondance."
+    kpi: [K09, K10]
+    actions: [PAC-07, PAC-08]
+    p: 4
+    g: 4
+    just_p: "Deux facteurs signalés : onduleur et climatisation."
+    just_g: "Arrêt d’un service essentiel."
+    p_res: 2
+    g_res: 4
+    hypothese: "Essais tenus et anomalies corrigées. Sans redondance, la gravité reste majeure."
+  - id: R05
+    court: "Certificats des laboratoires"
+    intitule: "Laboratoires utilisés sans certificat à jour"
+    champ: I3
+    codes: [I3121, I3111]
+    ecarts: [EC-05]
+    etape: E5
+    cause: "Certificats d’aménagement signalés à renouveler."
+    evenement: "Un incident de laboratoire révèle un aménagement non conforme."
+    impacts: "Sécurité des chercheurs et des étudiants, suspension d’activités."
+    controles: "Aucun certificat transmis."
+    solidite: "Faible"
+    proprietaire: "Responsable des infrastructures"
+    mesure: "Identifier les certificats concernés, demander leur renouvellement, suivre les réserves."
+    kpi: [K05]
+    actions: [PAC-01, PAC-02]
+    p: 3
+    g: 4
+    just_p: "Un facteur signalé : validité mise en cause."
+    just_g: "Atteinte possible aux personnes."
+    p_res: 2
+    g_res: 4
+    hypothese: "Certificats renouvelés et réserves levées."
+  - id: R06
+    court: "Espaces d’innovation"
+    intitule: "Projets innovants sans espace affecté"
+    champ: I3
+    codes: [I3211, I3212, I3213, I3214, I3215, I3216, I3221, I3222, I3223, I3224]
+    ecarts: [EC-06]
+    etape: E3
+    cause: "Aucune structure formelle signalée pour l’incubation et les start-up."
+    evenement: "Un porteur de projet perd son local ou n’en trouve pas."
+    impacts: "Projets ralentis, partenariats fragilisés, score de I32 contestable."
+    controles: "Notes de {n:I32} sans local identifié."
+    solidite: "Contradictoire"
+    proprietaire: "Secrétariat général"
+    mesure: "Établir le statut réel des espaces, puis décider d’une affectation ou d’un partenariat."
+    kpi: [K11]
+    actions: [PAC-09, PAC-10]
+    p: 3
+    g: 3
+    just_p: "Un facteur signalé, contredit par les notes."
+    just_g: "Service dégradé durablement."
+    p_res: 2
+    g_res: 3
+    hypothese: "Affectations écrites. La capacité reste limitée par les surfaces disponibles."
+  - id: R07
+    court: "Services sociaux"
+    intitule: "Besoins sociaux de la communauté non couverts"
+    champ: I4
+    codes: [I4311, I4312, I4313, I4321, I4322, I4323, I4111, I4113, I4222]
+    ecarts: [EC-07, EC-08, EC-10]
+    etape: E3
+    cause: "Garderie et lieu de culte signalés absents ; besoins non recensés."
+    evenement: "Des usagers renoncent à une activité ou utilisent des locaux non prévus."
+    impacts: "Inégalités d’accès, tensions, usage de locaux inadaptés."
+    controles: "Unité de médecine préventive signalée opérationnelle ; rien pour les autres services."
+    solidite: "Faible"
+    proprietaire: "Secrétariat général"
+    mesure: "Constater l’existant, recenser les besoins sans donnée nominative, instruire les solutions."
+    kpi: [K12, K20]
+    actions: [PAC-11, PAC-12]
+    p: 4
+    g: 3
+    just_p: "Absences décrites comme présentes."
+    just_g: "Service durablement indisponible pour une partie des usagers."
+    p_res: 2
+    g_res: 3
+    hypothese: "Solutions décidées et ouvertes, y compris par convention."
+  - id: R08
+    court: "Accès aux terrains"
+    intitule: "Accès inégal aux installations sportives"
+    champ: I4
+    codes: [I4211, I4212]
+    ecarts: [EC-09]
+    etape: E3
+    cause: "Accessibilité partielle signalée pour les personnes à mobilité réduite."
+    evenement: "Un usager ne peut pas accéder à une installation ou s’y blesse."
+    impacts: "Exclusion d’usagers, responsabilité de l’établissement."
+    controles: "Aucun diagnostic d’accessibilité transmis."
+    solidite: "Faible"
+    proprietaire: "Service des sports"
+    mesure: "Diagnostiquer chaque installation, traiter les aménagements simples, programmer les travaux."
+    kpi: [K13]
+    actions: [PAC-13]
+    p: 4
+    g: 3
+    just_p: "Situation décrite comme présente."
+    just_g: "Usagers exclus d’un service."
+    p_res: 2
+    g_res: 3
+    hypothese: "Cheminements traités ; certains travaux restent à programmer."
+  - id: R09
+    court: "Pannes évitables"
+    intitule: "Pannes évitables faute de maintenance préventive"
+    champ: I5
+    codes: [I5113, I5111, I5115]
+    ecarts: [EC-11]
+    etape: E1
+    cause: "Programme préventif signalé non formalisé ; suivi informel des pannes."
+    evenement: "Un équipement tombe en panne alors qu’un entretien l’aurait évité."
+    impacts: "Interruption d’activités, surcoût de réparation, locaux indisponibles."
+    controles: "Aucun programme ni fiche d’intervention transmis."
+    solidite: "Faible"
+    proprietaire: "Responsable des infrastructures"
+    mesure: "Inventorier les équipements critiques et tenir un programme annuel."
+    kpi: [K14, K19]
+    actions: [PAC-15, PAC-19]
+    p: 4
+    g: 3
+    just_p: "Deux facteurs signalés : programme et suivi."
+    just_g: "Service dégradé durablement."
+    p_res: 2
+    g_res: 3
+    hypothese: "Programme tenu à 90 % au moins pour les équipements critiques."
+  - id: R10
+    court: "Demandes perdues"
+    intitule: "Demandes perdues ou closes sans contrôle"
+    champ: I5
+    codes: [I5114]
+    ecarts: [EC-12]
+    etape: E6
+    cause: "Suivi signalé informel, sans outil ni règle de clôture connue."
+    evenement: "Une demande n’est pas traitée, ou l’est sans vérification du résultat."
+    impacts: "Répétition des pannes, perte de confiance, priorités injustifiables."
+    controles: "Suivi informel signalé, extrait non transmis."
+    solidite: "Faible"
+    proprietaire: "Responsable des infrastructures"
+    mesure: "Ouvrir un registre unique avec date, priorité, résultat et visa."
+    kpi: [K15, K16]
+    actions: [PAC-14, PAC-20]
+    p: 4
+    g: 2
+    just_p: "Situation décrite comme présente."
+    just_g: "Gêne localisée, tant qu’aucune demande de sécurité n’est concernée."
+    p_res: 2
+    g_res: 2
+    hypothese: "Registre utilisé par tous les services et contrôlé chaque mois."
+  - id: R11
+    court: "Sanitaires"
+    intitule: "Sanitaires insuffisants aux heures d’affluence"
+    champ: I5
+    codes: [I5125, I5126, I5124]
+    ecarts: [EC-13]
+    etape: E2
+    cause: "Ratio de personnes par sanitaire signalé défavorable, sans mesure."
+    evenement: "Les sanitaires en service ne suffisent pas à l’effectif présent."
+    impacts: "Inconfort, hygiène dégradée, plaintes."
+    controles: "Aucun relevé ni plan de nettoyage transmis."
+    solidite: "Faible"
+    proprietaire: "Responsable des infrastructures"
+    mesure: "Compter les équipements en service par bâtiment, remettre en état, puis dimensionner."
+    kpi: [K18]
+    actions: [PAC-17]
+    p: 4
+    g: 2
+    just_p: "Situation décrite comme présente."
+    just_g: "Gêne localisée, corrigible par bâtiment."
+    p_res: 3
+    g_res: 2
+    hypothese: "Équipements remis en service. Un ajout dépend des travaux."
+  - id: R12
+    court: "Incendie et évacuation"
+    intitule: "Dispositif d’incendie ou d’évacuation défaillant"
+    champ: I5
+    codes: [I5222, I5223, I5224, I5225, I5227]
+    ecarts: [EC-14]
+    etape: E5
+    cause: "Contrôle des extincteurs rapporté sans date ni périmètre ; portes coupe-feu et plans non décrits."
+    evenement: "Un dispositif ne fonctionne pas, ou une issue est encombrée, lors d’un sinistre."
+    impacts: "Atteinte grave aux personnes, dommages étendus."
+    controles: "Issues et signalétique signalées visibles, extincteurs signalés contrôlés ; aucun rapport transmis."
+    solidite: "Faible"
+    proprietaire: "Référent HSE (à désigner)"
+    mesure: "Contrôler issues et moyens d’extinction séparément, dater et archiver les rapports."
+    kpi: [K17]
+    actions: [PAC-16]
+    p: 2
+    g: 5
+    just_p: "Aucun facteur défavorable signalé, mais barrière non vérifiée."
+    just_g: "Atteinte grave aux personnes."
+    p_res: 1
+    g_res: 5
+    hypothese: "Contrôles datés et réserves levées. La gravité d’un incendie ne change pas."
+  - id: R13
+    court: "Preuves introuvables"
+    intitule: "Résultats de l’audit impossibles à justifier"
+    champ: Tous
+    codes: []
+    ecarts: [EC-15]
+    etape: E6
+    cause: "{pieces:cause}"
+    evenement: "Un évaluateur demande une pièce que personne ne peut produire."
+    impacts: "Score contesté, priorités fragiles, travail à refaire."
+    controles: "{pieces:controle}"
+    solidite: "Forte"
+    proprietaire: "Secrétariat général"
+    mesure: "Désigner un détenteur par preuve, déposer les pièces ou constater leur absence."
+    kpi: [K03]
+    actions: [PAC-18]
+    p: 5
+    g: 3
+    just_p: "Situation constatée dans le dossier."
+    just_g: "Démarche d’évaluation durablement fragilisée."
+    p_res: 2
+    g_res: 3
+    hypothese: "Répertoire rempli et tenu à jour par un correspondant."
+
+a_instruire:
+  - {id: RI-01, champ: I5, codes: [I5112], intitule: "Prestations externalisées sans suivi contractuel", manque: "Objet, échéance et bilan des conventions", demande: "Conventions en cours et derniers comptes rendus de prestation", interlocuteur: "Secrétariat général"}
+  - {id: RI-02, champ: I5, codes: [I5226], intitule: "Défaut des installations électriques", manque: "Date et réserves du dernier rapport de vérification", demande: "Rapport de vérification et preuve de levée des réserves", interlocuteur: "Responsable des infrastructures"}
+  - {id: RI-03, champ: I5, codes: [I5115], intitule: "Rupture de pièces ou perte de matériel au magasin", manque: "État du stock et mode de tenue de l’inventaire", demande: "Fiche de stock et dernier inventaire", interlocuteur: "Magasinier ou moyens généraux"}
+  - {id: RI-04, champ: I4, codes: [I4113, I4114, I4222], intitule: "Capacité insuffisante des locaux de santé ou de culture", manque: "Capacité, fréquentation agrégée et liste des espaces", demande: "Plan, capacité d’accueil, statistiques sans donnée nominative", interlocuteur: "Service de santé ; vie étudiante"}
+  - {id: RI-05, champ: Tous, codes: [], intitule: "Arbitrage budgétaire trop tardif", manque: "Règles et délais d’arbitrage actuels", demande: "Circuit de décision et calendrier budgétaire", interlocuteur: "Secrétariat général"}
+  - {id: RI-06, champ: I1, codes: [I1213, I1222, I1223], intitule: "Incident dans un parking", manque: "Description des accès visiteurs, des parkings couverts et des consignes", demande: "Consignes affichées, registre des visiteurs, plan des parkings", interlocuteur: "Service de sécurité"}

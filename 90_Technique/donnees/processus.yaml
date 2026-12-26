@@ -1,0 +1,311 @@
+# Processus unique du domaine I. États : O = observé ; R = rapporté par une trace secondaire ; "?" = à vérifier ; P = proposé.
+
+identite:
+  id: PROC-INF
+  version: "V2 — 26 décembre 2026"
+  revisions:
+    - {version: "V1", date: "25 décembre 2026", objet: "Première description du processus à partir du dossier d’audit."}
+    - {version: "V2", date: "26 décembre 2026", objet: "E1 : suivi informel rapporté, séparé de la demande numérotée proposée. E5 : le contrôle des extincteurs ne vaut pas réception d’une réparation ; étape à vérifier. Statut « observé » ajouté, sans étape concernée à ce jour."}
+  nom: "Assurer la disponibilité, l’entretien et la sécurité des infrastructures de l’établissement"
+  finalite: "Offrir des locaux et des équipements disponibles, entretenus et sûrs, et pouvoir le démontrer."
+  debut: "Un besoin, un signalement, un constat de contrôle ou une échéance préventive est reçu."
+  fin: "Le résultat est vérifié, l’usager est informé et la trace est conservée."
+  pilote: "Responsable des infrastructures (rôle proposé, à confirmer)"
+  perimetre: "Les cinq champs du domaine I : locaux administratifs, pédagogiques, scientifiques, sociaux et sportifs, entretien et HSE."
+  hors_perimetre: "Les achats, le budget et les ressources humaines sont des interfaces. Leurs règles propres ne sont pas décrites ici."
+
+etats:
+  O: {nom: "Observé", sens: "Pratique constatée sur place ou lue dans une pièce, avec date et auteur. Aucune étape n’a ce statut dans le dossier reçu."}
+  R: {nom: "Rapporté", sens: "Pratique signalée par le brouillon du 27 octobre 2026, sans constat ni pièce joints."}
+  "?": {nom: "À vérifier", sens: "Étape nécessaire au parcours ; la pratique actuelle n’est pas connue."}
+  P: {nom: "Proposé", sens: "Amélioration conçue par l’équipe ; elle n’est pas une pratique observée."}
+
+roles:
+  - {id: DEM, nom: "Usagers et services demandeurs", statut: "Rôle déduit du périmètre", mission: "Signalent un besoin ou une anomalie, confirment le service rendu."}
+  - {id: ENT, nom: "Point d’entrée", statut: "À désigner", mission: "Enregistre la demande, informe le demandeur et clôt le dossier."}
+  - {id: INF, nom: "Responsable des infrastructures", statut: "Acteur déclaré ; responsabilité par étape à confirmer", mission: "Qualifie, planifie, contrôle et pilote le processus."}
+  - {id: SG, nom: "Secrétariat général", statut: "Acteur déclaré ; rôle d’arbitrage à confirmer", mission: "Arbitre les dépenses et les besoins structurels."}
+  - {id: INT, nom: "Intervenants : entretien, service informatique, prestataires", statut: "À confirmer", mission: "Réalisent l’intervention et rendent compte."}
+  - {id: HSE, nom: "Référent HSE", statut: "À désigner", mission: "Met en sécurité et vérifie les points d’hygiène et de sécurité."}
+
+sipoc:
+  fournisseurs:
+    - "Usagers : étudiants, enseignants, PATS, visiteurs"
+    - "Services, départements et laboratoires"
+    - "Service informatique"
+    - "Organismes de contrôle"
+    - "Prestataires et fournisseurs"
+    - "Direction et secrétariat général"
+  entrees:
+    - "Signalement d’une anomalie (I5114)"
+    - "Échéance préventive (I5113)"
+    - "Rapport de contrôle ou attestation (I1111, I3121, I5226, I5227)"
+    - "Besoin de locaux ou de services (I2112, I32, I43)"
+    - "Conventions et budget (I5112)"
+    - "Normes et consignes HSE (I5121, I5221)"
+  sorties:
+    - "Local ou équipement remis en service"
+    - "Demande close : date, résultat, visa"
+    - "Rapport de contrôle classé"
+    - "Dossier de projet ou de convention"
+    - "Programme préventif ajusté"
+    - "Indicateurs et compte rendu de revue"
+  clients:
+    - "Usagers et services demandeurs"
+    - "Direction et secrétariat général"
+    - "Service informatique"
+    - "Laboratoires et porteurs de projet"
+    - "Démarche qualité RNAQES"
+
+sipoc_court:                     # version lisible à l'écran ; la fiche SIPOC garde le détail
+  fournisseurs: ["Usagers", "Services et laboratoires", "Prestataires, organismes de contrôle", "Direction"]
+  entrees: ["Signalement", "Échéance préventive", "Rapport de contrôle", "Besoin de locaux"]
+  sorties: ["Local ou équipement rétabli", "Demande close et visée", "Rapport classé", "Projet ou convention"]
+  clients: ["Usagers", "Services demandeurs", "Direction", "Démarche qualité"]
+
+etapes:
+  - id: E1
+    nom: "Recevoir et enregistrer"
+    court: "Enregistrer la demande"
+    objectif: "Donner à chaque besoin un numéro, une date et un lieu."
+    declencheur: "Besoin d’un usager, anomalie, constat de contrôle ou échéance du programme"
+    responsable: "Point d’entrée"
+    responsable_statut: "À désigner"
+    contributeurs: "Usagers ; services demandeurs"
+    recu: "Signalement, fiche de besoin, programme préventif, rapport de contrôle"
+    decision: "La demande est-elle complète et relève-t-elle du processus ?"
+    sortie: "Aujourd’hui (rapporté) : signalement consigné de manière informelle. Proposé : demande numérotée et datée"
+    etat_detail: "Rapporté : suivi informel. Proposé : numéro et date"
+    destinataire: "Responsable des infrastructures"
+    traces: [I5114, I5113, I2113, I2211, I4111]
+    etat: "R"
+    connu: "Le brouillon signale des dysfonctionnements consignés de manière informelle, sans outil de ticketing (I5114)."
+    incertain: "Les canaux utilisés, la personne qui consigne et l’existence d’un numéro ou d’une date ne sont pas connus."
+    propose: "Un registre unique où chaque demande reçoit un numéro, une date et un lieu, quel que soit le canal."
+    question: "Par quels canaux les demandes arrivent-elles, et qui les enregistre ?"
+    kpi: [K15]
+    risques: [R09, R10]
+    actions: [PAC-14, PAC-15]
+  - id: E2
+    nom: "Qualifier et prioriser"
+    court: "Qualifier et prioriser"
+    objectif: "Orienter la demande selon son enjeu pour les personnes et pour l’activité."
+    declencheur: "Demande enregistrée"
+    responsable: "Responsable des infrastructures"
+    responsable_statut: "À confirmer"
+    contributeurs: "Référent HSE ; service informatique"
+    recu: "Demande, constat sur place, surfaces et effectifs, consignes HSE"
+    decision: "Voie U, urgence ? Voie C, maintenance courante ? Voie S, besoin structurel ?"
+    sortie: "Voie, priorité et délai visé"
+    destinataire: "Intervenants ou secrétariat général"
+    traces: [I2112, I5126, I5121, I5221, I1121]
+    etat: "?"
+    connu: "Aucune règle de priorité n’a été transmise."
+    incertain: "La personne qui décide de l’urgence et ses critères ne sont pas connus."
+    propose: "Une grille courte : sécurité des personnes, continuité, confort."
+    question: "Qui décide de l’urgence, et selon quels critères écrits ?"
+    kpi: [K07, K08, K18]
+    risques: [R03, R11]
+    actions: [PAC-05, PAC-14, PAC-17]
+  - id: E3
+    nom: "Choisir les moyens et planifier"
+    court: "Choisir les moyens"
+    objectif: "Décider qui intervient, quand et avec quel budget."
+    declencheur: "Demande qualifiée ou résultat non conforme (retour de E5)"
+    responsable: "Responsable des infrastructures"
+    responsable_statut: "À confirmer"
+    contributeurs: "Secrétariat général pour l’arbitrage ; prestataires pour les devis"
+    recu: "Demande qualifiée, devis, conventions, programme annuel"
+    decision: "Équipe interne ou prestataire ? Dépense courante ou arbitrage ? Étude préalable ?"
+    sortie: "Ordre d’intervention, commande ou dossier de projet"
+    destinataire: "Intervenants ; direction pour un projet"
+    traces: [I5112, I3211, I3221, I4311, I4321, I1222]
+    etat: "?"
+    connu: "Des conventions d’externalisation sont notées 3/5, sans être transmises (I5112)."
+    incertain: "Le seuil de dépense qui déclenche un arbitrage n’est pas connu."
+    propose: "Un circuit distinct pour les besoins structurels : étude, arbitrage, projet, réception."
+    question: "À partir de quel montant ou de quelle nature de travaux le secrétariat général intervient-il ?"
+    kpi: [K11, K12, K20]
+    risques: [R06, R07, R08]
+    actions: [PAC-06, PAC-10, PAC-11, PAC-12, PAC-13]
+  - id: E4
+    nom: "Réaliser l’intervention"
+    court: "Réaliser l’intervention"
+    objectif: "Exécuter les travaux sans créer de nouveau danger."
+    declencheur: "Ordre d’intervention, commande ou urgence"
+    responsable: "Équipe d’entretien, service informatique ou prestataire"
+    responsable_statut: "À confirmer"
+    contributeurs: "Magasin ; référent HSE en cas d’urgence"
+    recu: "Ordre d’intervention, pièces de rechange, consignes de sécurité"
+    decision: "L’intervention peut-elle se faire sans danger ni coupure imprévue ?"
+    sortie: "Intervention terminée et compte rendu"
+    destinataire: "Responsable des infrastructures"
+    traces: [I5111, I5115, I1212, I1233]
+    etat: "?"
+    connu: "Une structure et un magasin sont notés 3/5, sans pièce transmise (I5111, I5115)."
+    incertain: "Le compte rendu rempli après une intervention n’est pas connu."
+    propose: "Un compte rendu bref : travaux faits, pièces utilisées, heure de fin."
+    question: "Quel compte rendu remplissez-vous après une intervention ?"
+    kpi: [K14, K19]
+    risques: [R09]
+    actions: [PAC-15, PAC-19]
+  - id: E5
+    nom: "Contrôler le résultat"
+    court: "Contrôler le résultat"
+    objectif: "Vérifier que le local ou l’équipement est utilisable et sûr."
+    declencheur: "Compte rendu d’intervention ou date de contrôle périodique"
+    responsable: "Responsable des infrastructures"
+    responsable_statut: "À confirmer"
+    contributeurs: "Référent HSE ; organismes de contrôle"
+    recu: "Compte rendu, rapport de contrôle, exigences applicables"
+    decision: "Résultat conforme ? Si non, retour à l’étape E3."
+    sortie: "Résultat visé ou reprise demandée"
+    destinataire: "Point d’entrée ; intervenant en cas de reprise"
+    traces: [I1111, I2312, I3121, I5222, I5226, I5227]
+    etat: "?"
+    connu: "Seul un contrôle des extincteurs est rapporté (I5227). C’est un contrôle périodique, pas la réception d’une réparation."
+    incertain: "Le dossier ne dit pas qui vérifie une réparation, ni sur quel document."
+    propose: "Un visa après chaque intervention et, à part, un rapport daté pour chaque contrôle périodique."
+    question: "Qui signe la fin d’une intervention, et sur quel document ?"
+    kpi: [K05, K09, K17]
+    risques: [R01, R04, R05, R12]
+    actions: [PAC-01, PAC-07, PAC-16]
+  - id: E6
+    nom: "Informer, clôturer et archiver"
+    court: "Clôturer et archiver"
+    objectif: "Fermer la demande avec l’usager et conserver la trace."
+    declencheur: "Résultat conforme"
+    responsable: "Point d’entrée"
+    responsable_statut: "À désigner"
+    contributeurs: "Demandeur ; détenteur de la preuve"
+    recu: "Résultat visé, compte rendu, rapport"
+    decision: "Le demandeur confirme-t-il le service rendu ?"
+    sortie: "Demande close et pièce classée"
+    destinataire: "Demandeur ; répertoire des preuves"
+    traces: [I5114]
+    etat: "P"
+    connu: "Aucune règle de clôture n’a été transmise."
+    incertain: "Le retour à l’usager et le lieu d’archivage ne sont pas connus."
+    propose: "Une clôture en trois mentions : date, résultat, visa."
+    question: "Comment le demandeur sait-il que sa demande est traitée ?"
+    kpi: [K16, K03]
+    risques: [R10, R13]
+    actions: [PAC-14, PAC-18]
+  - id: E7
+    nom: "Analyser et ajuster"
+    court: "Analyser et ajuster"
+    objectif: "Tirer parti des demandes closes pour prévenir les suivantes."
+    declencheur: "Fin de trimestre ou incident important"
+    responsable: "Responsable des infrastructures"
+    responsable_statut: "À confirmer"
+    contributeurs: "Secrétariat général ; référent HSE ; service informatique"
+    recu: "Registre, indicateurs, enquêtes, rapports de contrôle"
+    decision: "Faut-il modifier le programme, les priorités ou les moyens ?"
+    sortie: "Compte rendu de revue et programme ajusté"
+    destinataire: "Direction ; étapes E1 et E3"
+    traces: [I1122, I5113, I5221]
+    etat: "P"
+    connu: "Aucune revue régulière n’est signalée."
+    incertain: "L’existence d’un bilan annuel de la maintenance n’est pas connue."
+    propose: "Une revue trimestrielle fondée sur les indicateurs."
+    question: "Quel bilan des interventions est présenté à la direction, et à quelle fréquence ?"
+    kpi: [K01, K02, K04, K06]
+    risques: [R02]
+    actions: [PAC-04, PAC-20]
+
+voies:
+  - id: U
+    nom: "Urgence"
+    quand: "Danger pour les personnes ou arrêt d’un service essentiel"
+    parcours: "Mise en sécurité immédiate, puis intervention ; la planification et l’arbitrage suivent."
+    exemple: "Salle serveurs en surchauffe, issue de secours bloquée"
+    regle: "Enregistrer la demande au plus tard après la mise en sécurité."
+    etat: "P"
+  - id: C
+    nom: "Maintenance courante"
+    quand: "Panne sans danger ou échéance du programme préventif"
+    parcours: "E1 à E6 sans arbitrage, dans les limites du budget courant."
+    exemple: "Entretien d’un climatiseur, éclairage à remplacer"
+    regle: "Annoncer un délai au demandeur dès la planification."
+    etat: "P"
+  - id: S
+    nom: "Besoin structurel"
+    quand: "Une réparation ne suffit pas : surface, accessibilité, nouveau service"
+    parcours: "Étude du besoin, arbitrage, projet ou convention, réception, puis retour à E5."
+    exemple: "Garderie, extension de salles, redondance de la climatisation"
+    regle: "Fonder l’étude sur un besoin chiffré avant toute dépense."
+    etat: "P"
+
+champs_parcours:
+  - {champ: I1, declencheur: "Attestation expirée, local suroccupé", voie: "C ou S", etapes: "E2, E5", codes: [I1111, I1121], exemple: "Une attestation expirée ouvre une demande de contrôle (E1), visée en E5."}
+  - {champ: I2, declencheur: "Salle saturée, onduleur sans suivi", voie: "S ou U", etapes: "E2, E5", codes: [I2112, I2312], exemple: "La salle serveurs relève de l’urgence ; la saturation relève d’une étude."}
+  - {champ: I3, declencheur: "Certificat à renouveler, projet sans local", voie: "C ou S", etapes: "E3, E5", codes: [I3121, I3211, I3221], exemple: "Un projet sans local passe par l’arbitrage (E3), puis par une convention."}
+  - {champ: I4, declencheur: "Service absent, accès partiel", voie: "S", etapes: "E3", codes: [I4311, I4321, I4212], exemple: "Une garderie ne se répare pas : elle se décide après une étude du besoin."}
+  - {champ: I5, declencheur: "Échéance préventive, contrôle HSE", voie: "C ou U", etapes: "E1 à E7", codes: [I5113, I5114, I5227], exemple: "Le programme préventif et le registre font fonctionner tout le parcours."}
+
+cas_tests:
+  - id: A
+    titre: "Continuité de la salle serveurs (I2312)"
+    avertissement: "Cas de discussion : aucun incident n’est documenté dans le dossier."
+    voie: "U, puis S"
+    parcours:
+      - ["E1", "Une alarme de température est enregistrée avec son heure."]
+      - ["E2", "Le service informatique et les infrastructures confirment la voie U."]
+      - ["E3", "Le prestataire de climatisation est appelé ; la dépense est régularisée ensuite."]
+      - ["E4", "Le refroidissement est rétabli et l’onduleur est testé."]
+      - ["E5", "Le relevé de température et l’essai sont comparés aux seuils fixés."]
+      - ["E6", "Le rapport est classé sous I2312 ; les services sont informés."]
+      - ["E7", "La revue ouvre une étude de redondance : passage en voie S."]
+    revele: "Deux responsabilités restent à écrire, informatique et infrastructures. Le modèle doit permettre le passage de U à S."
+  - id: B
+    titre: "Échéance de maintenance préventive (I5113)"
+    avertissement: "Cas de discussion : aucun programme n’est disponible dans le dossier."
+    voie: "C"
+    parcours:
+      - ["E1", "L’échéance du programme annuel ouvre une demande."]
+      - ["E2", "La demande est classée en voie C, avec une date visée."]
+      - ["E3", "L’intervention est planifiée hors des heures de cours."]
+      - ["E4", "L’équipe d’entretien intervient et remplit le compte rendu."]
+      - ["E5", "Le responsable vise le résultat ou demande une reprise."]
+      - ["E6", "La fiche est classée sous I5113 et la demande est close."]
+      - ["E7", "La périodicité est ajustée selon les pannes constatées."]
+    revele: "Sans programme écrit, l’étape E1 n’a pas de déclencheur préventif : tout repose alors sur les signalements."
+
+interfaces:
+  - {type: "Pilotage", nom: "Gouvernance et budget", apport: "Priorités, arbitrage, moyens", retour: "Indicateurs, demandes d’arbitrage"}
+  - {type: "Pilotage", nom: "Démarche qualité RNAQES", apport: "Exigences, critères, calendrier d’évaluation", retour: "Preuves classées, scores mis à jour"}
+  - {type: "Réalisation", nom: "Formation et recherche", apport: "Besoins de salles et de laboratoires", retour: "Locaux disponibles et conformes"}
+  - {type: "Réalisation", nom: "Vie étudiante et services sociaux", apport: "Besoins de santé, sport, culture, garderie, culte", retour: "Services ouverts ou conventions"}
+  - {type: "Support", nom: "Système d’information", apport: "Outil de suivi, supervision", retour: "Demandes, priorités, historique"}
+  - {type: "Support", nom: "Achats et conventions", apport: "Prestataires, pièces, contrats", retour: "Besoins chiffrés, réception du service"}
+  - {type: "Support", nom: "Ressources humaines", apport: "Compétences, formation, relève", retour: "Charge et besoins de formation"}
+
+interactions_domaines:
+  - {id: INT-01, code: G, domaine: "Gouvernance", recoit: "Arbitrage budgétaire, inventaire du patrimoine", fournit: "Priorités chiffrées, état des locaux", piste: "G421, G423, G112", question: "Qui tient l’inventaire du patrimoine et le budget de maintenance ?"}
+  - {id: INT-02, code: F, domaine: "Formation", recoit: "Effectifs, emploi du temps, besoins de salles", fournit: "Salles disponibles et conformes", piste: "Aucune dans P6", question: "Comment une salle indisponible est-elle signalée et remplacée ?"}
+  - {id: INT-03, code: R, domaine: "Recherche", recoit: "Besoins d’aménagement des laboratoires", fournit: "Laboratoires conformes, certificats à jour", piste: "Aucune dans P6", question: "Qui demande le renouvellement des certificats de laboratoire ?"}
+  - {id: INT-04, code: V, domaine: "Vie estudiantine", recoit: "Besoins de santé, de sport et de culture", fournit: "Locaux ouverts et accessibles", piste: "V231", question: "Qui recense les besoins des étudiants et des personnels ?"}
+  - {id: INT-05, code: S, domaine: "Relations socio-économiques", recoit: "Projets d’incubation, demandes de partenaires", fournit: "Espaces affectés ou conventions", piste: "S223, G251", question: "Quelle structure décide de l’accueil d’une start-up ?"}
+  - {id: INT-06, code: D, domaine: "Développement durable", recoit: "Objectifs d’énergie et d’environnement", fournit: "Relevés de consommation, travaux d’économie", piste: "D341 à D343, D361 à D363", question: "Les consommations d’énergie sont-elles suivies par bâtiment ?"}
+  - {id: INT-07, code: C, domaine: "Coopération", recoit: "Aucune interaction identifiée à ce stade", fournit: "—", piste: "Aucune dans P6", question: "L’accueil de partenaires étrangers crée-t-il des besoins de locaux ?"}
+
+raci:
+  roles: ["DEM", "ENT", "INF", "SG", "INT", "HSE"]
+  lignes:
+    E1: ["C", "R", "A", "I", "", ""]
+    E2: ["C", "I", "R/A", "I", "C", "C"]
+    E3: ["I", "I", "R/A", "C", "C", "C"]
+    E4: ["I", "I", "A", "I", "R", "C"]
+    E5: ["C", "I", "R/A", "I", "C", "C"]
+    E6: ["C", "R", "A", "I", "I", "I"]
+    E7: ["C", "C", "R/A", "C", "C", "C"]
+  legende: "R : réalise. A : rend compte du résultat. C : est consulté. I : est informé. Répartition proposée, à valider avec les acteurs."
+
+decisions_en_suspens:
+  - {id: DS-01, etape: E1, sujet: "Désigner le point d’entrée des demandes", proposition: "Un service unique, quel que soit le canal", qui: "Secrétariat général"}
+  - {id: DS-02, etape: E2, sujet: "Adopter une règle de priorité", proposition: "Sécurité des personnes, puis continuité, puis confort", qui: "Responsable des infrastructures"}
+  - {id: DS-03, etape: E3, sujet: "Fixer le seuil d’arbitrage budgétaire", proposition: "Seuil à définir par le secrétariat général", qui: "Secrétariat général"}
+  - {id: DS-04, etape: E4, sujet: "Répartir les rôles sur la salle serveurs", proposition: "Énergie et climatisation : infrastructures ; serveurs : informatique", qui: "Responsable des infrastructures ; service informatique"}
+  - {id: DS-05, etape: E5, sujet: "Désigner un référent HSE", proposition: "Un référent chargé des contrôles et des rapports", qui: "Secrétariat général"}
+  - {id: DS-06, etape: E6, sujet: "Choisir le lieu d’archivage des preuves", proposition: "Dossier à accès limité, un détenteur par preuve", qui: "Secrétariat général"}
+  - {id: DS-07, etape: E7, sujet: "Fixer le calendrier des revues", proposition: "Une revue par trimestre après approbation du plan", qui: "Responsable des infrastructures"}

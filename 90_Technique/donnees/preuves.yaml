@@ -1,0 +1,892 @@
+# Fiche qualitative des 73 codes de preuve.
+# existence : S = existence signalée par une trace secondaire ; A = absence signalée, à confirmer ; N = non transmis (seule la note est connue)
+#             I = information indirecte : la trace parle d'un autre objet que la preuve attendue, ou ne cite pas ce code en particulier
+#             Relecture du 26 décembre 2026 : I2312, I4212, I5223, I5224 et I5225 passent de S à I (voir la réserve de chaque fiche). Les notes ne changent pas.
+# trace     : trace secondaire descriptive (les références de cellule du classeur sont ajoutées par le code)
+# ou        : service à interroger (proposition) ; seuls le responsable des infrastructures et le secrétaire général sont déclarés comme acteurs questionnés
+
+# ------------------------------------------------------------------ I1
+- code: I1111
+  titre: "Conformité du bâti administratif"
+  existence: S
+  trace: "Brouillon L1, § 3, I1, écarts constatés, et § 4 : attestations civile et parasismique « périmées ou à actualiser »"
+  reserve: "La trace met en cause la validité des attestations. La note de 3/5 ne dit rien de leur date."
+  question: "Quelles attestations (génie civil, parasismique, électricité) existent pour chaque bâtiment administratif et jusqu’à quand sont-elles valables ?"
+  piece: "Attestations ou procès-verbaux de contrôle datés, par bâtiment"
+  ou: "Responsable des infrastructures ; archives techniques"
+  format: "Bâtiment / organisme / date / échéance"
+  verif: "Lire l’original, vérifier la date de validité et le bâtiment couvert"
+  etape: E5
+  kpi: K05
+- code: I1112
+  titre: "Espaces dédiés et ratio de surface"
+  existence: N
+  trace: ""
+  reserve: "Le libellé réunit deux aspects, l’espace dédié et le ratio surface/personnes. Le code reste unique : aucun double comptage."
+  question: "a) Chaque activité administrative dispose-t-elle d’un espace affecté ? b) Quelle surface utile par personne, service par service ?"
+  piece: "Plan d’affectation des locaux ; effectifs par service"
+  ou: "Secrétariat général ; responsable des infrastructures"
+  format: "a) oui/non par activité ; b) m² par personne"
+  verif: "Recalculer le ratio à partir des plans et des effectifs de même date"
+  etape: E2
+  kpi: K07
+- code: I1121
+  titre: "Occupation des locaux administratifs"
+  existence: N
+  trace: ""
+  reserve: "Ni la valeur du taux ni son mode de calcul ne sont communiqués."
+  question: "Quel est le taux d’occupation des locaux administratifs, à quelle date et pour quelle capacité de référence ?"
+  piece: "État d’affectation des postes, daté"
+  ou: "Secrétariat général"
+  format: "Postes occupés / postes disponibles"
+  verif: "Rapprocher l’état d’un échantillon de bureaux visités"
+  etape: E2
+  kpi: K07
+- code: I1122
+  titre: "Enquête de satisfaction du PATS"
+  existence: A
+  trace: "Brouillon L1, § 3, I1, écarts constatés : « aucune enquête de satisfaction formalisée auprès des PATS n’est conduite »"
+  reserve: "La note de 4/5 contredit le brouillon. Une consultation informelle reste possible : le brouillon n’exclut que l’enquête formalisée."
+  question: "Une enquête a-t-elle été menée auprès des PATS ? Sur quelle période, avec quel questionnaire et quels résultats ?"
+  piece: "Questionnaire, période de collecte, taux de réponse, synthèse des résultats"
+  ou: "Secrétariat général ; service du personnel"
+  format: "Oui/non ; période ; personnes sollicitées ; réponses reçues"
+  verif: "Consulter le questionnaire et les résultats ; à défaut, faire constater l’absence par le service détenteur"
+  etape: E7
+  kpi: K06
+- code: I1211
+  titre: "Capacité et zonage des parkings"
+  existence: S
+  trace: "Brouillon L1, § 3, I1, points forts : « zonage des parkings »"
+  reserve: "Le zonage est cité ; les capacités par site et par type de véhicule ne sont pas transmises."
+  question: "Combien de places compte chaque site et comment sont-elles réparties par type de véhicule ?"
+  piece: "Plan des parkings et relevé des places"
+  ou: "Responsable des infrastructures"
+  format: "Places par site et par catégorie"
+  verif: "Comptage sur place, comparé au plan"
+  etape: E2
+  kpi: ""
+- code: I1212
+  titre: "Traçage et signalisation des parkings"
+  existence: N
+  trace: ""
+  reserve: "Note reçue de 4/5 sans description du marquage ni de la signalisation."
+  question: "Le marquage au sol et la signalisation sont-ils lisibles sur l’ensemble des parkings ? Quand ont-ils été repris ?"
+  piece: "Photographies autorisées et datées ; bon de travaux de marquage"
+  ou: "Responsable des infrastructures"
+  format: "État par parking ; date de la dernière reprise"
+  verif: "Constat visuel, un parking après l’autre"
+  etape: E4
+  kpi: ""
+- code: I1213
+  titre: "Badges visiteurs"
+  existence: N
+  trace: ""
+  reserve: "Le dispositif de badges n’est pas décrit."
+  question: "Des badges sont-ils remis aux visiteurs ? Combien sont disponibles et comment leur retour est-il suivi ?"
+  piece: "Modèle de badge ; registre des visiteurs"
+  ou: "Poste de garde ; service de sécurité"
+  format: "Nombre de badges ; registre oui/non"
+  verif: "Observer une remise de badge ; consulter une page récente du registre, noms masqués"
+  etape: E5
+  kpi: ""
+- code: I1221
+  titre: "Clôture, éclairage et gardiennage"
+  existence: S
+  trace: "Brouillon L1, § 3, I1, points forts : loge de gardiennage, sécurisation des portails, éclairage des espaces extérieurs"
+  reserve: "Les caméras et la continuité de la clôture ne sont pas mentionnées."
+  question: "Quels dispositifs protègent chaque site : clôture, éclairage, poste de garde, caméras ? Lesquels sont hors service ?"
+  piece: "Plan de sûreté ; contrat ou planning de gardiennage"
+  ou: "Service de sécurité ; responsable des infrastructures"
+  format: "Présence et état par site"
+  verif: "Visite de jour et à la tombée de la nuit"
+  etape: E5
+  kpi: ""
+- code: I1222
+  titre: "Parkings couverts"
+  existence: N
+  trace: ""
+  reserve: "Ni le nombre ni la capacité ne sont communiqués."
+  question: "Existe-t-il des parkings couverts ? Combien et pour combien de véhicules ?"
+  piece: "Plan de masse ; relevé des places couvertes"
+  ou: "Responsable des infrastructures"
+  format: "Nombre ; places ; ou absence constatée"
+  verif: "Constat sur place"
+  etape: E3
+  kpi: ""
+- code: I1223
+  titre: "Consignes de sécurité des parkings"
+  existence: N
+  trace: ""
+  reserve: "Note reçue de 4/5 sans emplacement ni date d’affichage."
+  question: "Où les consignes de sécurité des parkings sont-elles affichées et depuis quand ?"
+  piece: "Consigne affichée, avec sa date de mise à jour"
+  ou: "Service de sécurité"
+  format: "Emplacements ; date"
+  verif: "Constat visuel, photographie autorisée et datée"
+  etape: E5
+  kpi: ""
+- code: I1231
+  titre: "Surface du parc par véhicule"
+  existence: N
+  trace: ""
+  reserve: "Ratio noté sans numérateur ni dénominateur."
+  question: "Combien de véhicules de service compte le parc roulant et quelle surface leur est réservée ?"
+  piece: "Inventaire des véhicules ; plan coté"
+  ou: "Moyens généraux"
+  format: "m² par véhicule"
+  verif: "Recalculer le ratio"
+  etape: E2
+  kpi: ""
+- code: I1232
+  titre: "Surface de l’espace du parc roulant"
+  existence: N
+  trace: ""
+  reserve: "Note reçue de 4/5 sans superficie indiquée."
+  question: "Quelle superficie est affectée au parc roulant, d’après quel relevé ?"
+  piece: "Plan coté ou relevé de surface"
+  ou: "Moyens généraux"
+  format: "m² ; date du relevé"
+  verif: "Contrôler la cohérence avec I1231"
+  etape: E2
+  kpi: ""
+- code: I1233
+  titre: "Espace d’entretien des véhicules"
+  existence: N
+  trace: ""
+  reserve: "L’affectation de l’espace n’est pas documentée."
+  question: "Un espace est-il réservé à l’entretien des véhicules ? Quels travaux y sont faits ?"
+  piece: "Décision d’affectation ; photographie autorisée"
+  ou: "Moyens généraux"
+  format: "Oui/non ; localisation ; travaux réalisés"
+  verif: "Visite du local"
+  etape: E4
+  kpi: ""
+
+# ------------------------------------------------------------------ I2
+- code: I2111
+  titre: "Conformité des locaux pédagogiques"
+  existence: N
+  trace: ""
+  reserve: "Aucune attestation n’est décrite pour les bâtiments d’enseignement."
+  question: "Quelles attestations de conformité couvrent les amphithéâtres, salles de cours et salles de travaux pratiques ?"
+  piece: "Attestations ou rapports de contrôle, par bâtiment"
+  ou: "Responsable des infrastructures"
+  format: "Bâtiment / date / échéance"
+  verif: "Lire l’original et vérifier sa validité"
+  etape: E5
+  kpi: K05
+- code: I2112
+  titre: "Surface pédagogique par étudiant"
+  existence: S
+  trace: "Brouillon L1, § 3, I2, écarts constatés : « le ratio étudiants/surface traduit une saturation des espaces d’enseignement »"
+  reserve: "La saturation est évoquée sans surface, sans effectif et sans seuil de comparaison."
+  question: "Quelles surfaces et quels effectifs ont conduit à conclure à une saturation, et à quelle date ?"
+  piece: "État des surfaces par type de salle ; effectifs inscrits ; emploi du temps"
+  ou: "Secrétariat général ; direction des études"
+  format: "m² par étudiant et par type de local"
+  verif: "Recalculer le ratio et examiner les créneaux de pointe"
+  etape: E2
+  kpi: K08
+- code: I2113
+  titre: "Nature des locaux pédagogiques"
+  existence: S
+  trace: "Brouillon L1, § 3, I2, points forts : « L’inventaire des salles de cours est tenu »"
+  reserve: "L’inventaire est cité. Son contenu, sa date et son détenteur ne sont pas transmis."
+  question: "L’inventaire des salles précise-t-il le type, la capacité et l’équipement de chaque local ?"
+  piece: "Inventaire des salles à jour"
+  ou: "Direction des études"
+  format: "Fichier ou registre daté"
+  verif: "Pointer dix salles choisies au hasard"
+  etape: E1
+  kpi: K08
+- code: I2121
+  titre: "Enseignants disposant d’un espace de travail"
+  existence: N
+  trace: ""
+  reserve: "Taux noté sans effectif de référence."
+  question: "Combien d’enseignants disposent d’un bureau ou d’un poste affecté, sur quel effectif ?"
+  piece: "Liste d’affectation des bureaux ; effectif enseignant"
+  ou: "Départements ; secrétariat général"
+  format: "Enseignants dotés / enseignants en poste"
+  verif: "Recouper avec la liste des enseignants en poste"
+  etape: E2
+  kpi: ""
+- code: I2122
+  titre: "Surface de bureau par enseignant"
+  existence: N
+  trace: ""
+  reserve: "Aucune superficie n’est communiquée."
+  question: "Quelle est la surface de bureau par enseignant, bureaux partagés compris ?"
+  piece: "Plan coté des bureaux ; affectations"
+  ou: "Départements ; responsable des infrastructures"
+  format: "m² par enseignant"
+  verif: "Recalculer sur un étage choisi avec le département"
+  etape: E2
+  kpi: ""
+- code: I2211
+  titre: "Locaux de la bibliothèque"
+  existence: S
+  trace: "Brouillon L1, § 3, I2, points forts : « les espaces de bibliothèque sont fonctionnels »"
+  reserve: "Le caractère fonctionnel est affirmé sans description ni date."
+  question: "Quels locaux sont affectés à la bibliothèque et sont-ils tous en service ?"
+  piece: "Plan ; décision d’affectation"
+  ou: "Bibliothèque"
+  format: "Liste des locaux ; état"
+  verif: "Visite accompagnée"
+  etape: E1
+  kpi: ""
+- code: I2212
+  titre: "Salles de lecture"
+  existence: N
+  trace: ""
+  reserve: "Nombre et surface non communiqués."
+  question: "Combien de salles de lecture sont ouvertes et quelle est leur surface ?"
+  piece: "Plan coté"
+  ou: "Bibliothèque"
+  format: "Nombre ; m² par salle"
+  verif: "Contrôle sur plan et sur place"
+  etape: E2
+  kpi: ""
+- code: I2213
+  titre: "Places de la bibliothèque"
+  existence: N
+  trace: ""
+  reserve: "Nombre de places non communiqué."
+  question: "Combien de places assises sont ouvertes et combien sont occupées aux heures de pointe ?"
+  piece: "Relevé des places ; comptages de fréquentation"
+  ou: "Bibliothèque"
+  format: "Places ; étudiants inscrits ; pointe observée"
+  verif: "Comptage pendant une semaine ordinaire"
+  etape: E2
+  kpi: ""
+- code: I2214
+  titre: "Conservation des documents"
+  existence: N
+  trace: ""
+  reserve: "Conditions de conservation non décrites."
+  question: "Quel espace est réservé à la conservation et dans quelles conditions de température, d’humidité et de sécurité ?"
+  piece: "Plan ; relevés d’ambiance ; consignes"
+  ou: "Bibliothèque"
+  format: "Description ; relevés datés"
+  verif: "Constat sur place"
+  etape: E5
+  kpi: ""
+- code: I2215
+  titre: "Conformité des locaux documentaires"
+  existence: N
+  trace: ""
+  reserve: "Un rapport officiel est attendu ; aucun n’est référencé."
+  question: "Un rapport de conformité couvre-t-il les locaux documentaires ? Ses réserves ont-elles été levées ?"
+  piece: "Rapport de contrôle"
+  ou: "Responsable des infrastructures ; bibliothèque"
+  format: "Référence ; date ; réserves"
+  verif: "Lire les réserves et la trace de leur levée"
+  etape: E5
+  kpi: ""
+- code: I2311
+  titre: "Locaux du matériel et du réseau informatiques"
+  existence: S
+  trace: "Brouillon L1, § 3, I2, écarts constatés : salle serveurs mentionnée"
+  reserve: "La salle serveurs est citée ; les autres locaux techniques ne sont pas décrits."
+  question: "Quels locaux abritent les serveurs et les baies du réseau ? Qui peut y entrer ?"
+  piece: "Plan des locaux techniques ; liste des accès autorisés"
+  ou: "Service informatique"
+  format: "Liste des locaux ; habilitations"
+  verif: "Visite accompagnée"
+  etape: E1
+  kpi: K10
+- code: I2312
+  titre: "Climatisation, aération et alimentation des locaux informatiques"
+  existence: I
+  trace: "Brouillon L1, § 3, I2, écarts constatés : la salle serveurs « ne dispose pas d’un suivi de l’onduleur (UPS) ni d’une redondance de la climatisation »"
+  reserve: "La trace porte sur le suivi de l’onduleur et sur la redondance. Elle ne dit pas si le rapport de conformité attendu existe, ni si l’onduleur fonctionne."
+  question: "Quels équipements assurent la continuité électrique et climatique, et quand ont-ils été essayés pour la dernière fois ?"
+  piece: "Journal d’essai de l’onduleur ; contrat d’entretien de la climatisation ; rapport de visite"
+  ou: "Service informatique ; responsable des infrastructures"
+  format: "Équipement / date d’essai / résultat"
+  verif: "Assister à un essai ou lire le dernier relevé signé"
+  etape: E5
+  kpi: K09
+- code: I2321
+  titre: "Salles de téléenseignement"
+  existence: N
+  trace: ""
+  reserve: "Nombre et capacité non communiqués."
+  question: "Combien de salles permettent le téléenseignement et quelle est leur capacité ?"
+  piece: "Inventaire des salles équipées"
+  ou: "Service informatique ; direction des études"
+  format: "Nombre ; places ; équipement"
+  verif: "Essai de fonctionnement dans une salle"
+  etape: E2
+  kpi: ""
+- code: I2322
+  titre: "Salles multimédia"
+  existence: N
+  trace: ""
+  reserve: "Nombre et capacité non communiqués."
+  question: "Combien de salles multimédia sont ouvertes aux étudiants et combien de postes sont en état ?"
+  piece: "Inventaire des salles et des postes"
+  ou: "Service informatique"
+  format: "Nombre ; postes ; postes hors service"
+  verif: "Comptage dans une salle"
+  etape: E2
+  kpi: ""
+
+# ------------------------------------------------------------------ I3
+- code: I3111
+  titre: "Conformité des laboratoires"
+  existence: N
+  trace: ""
+  reserve: "Aucune attestation n’est décrite pour les bâtiments de recherche."
+  question: "Quelles attestations de conformité couvrent les laboratoires et les services communs ?"
+  piece: "Attestations ou rapports de contrôle, par local"
+  ou: "Responsable des infrastructures ; directeurs de laboratoire"
+  format: "Local / date / échéance"
+  verif: "Lire l’original et vérifier sa validité"
+  etape: E5
+  kpi: K05
+- code: I3112
+  titre: "Nombre, surface et capacité des laboratoires"
+  existence: S
+  trace: "Brouillon L1, § 3, I3, points forts : « espaces départementaux dédiés aux laboratoires » en place"
+  reserve: "L’existence des espaces est citée ; surfaces et capacités ne sont pas transmises."
+  question: "Combien de laboratoires, quelle surface et combien de postes par laboratoire ?"
+  piece: "État des surfaces ; effectif des laboratoires"
+  ou: "Directeurs de laboratoire"
+  format: "Laboratoire / m² / postes / chercheurs"
+  verif: "Recouper le nombre de postes avec l’effectif déclaré"
+  etape: E2
+  kpi: K11
+- code: I3121
+  titre: "Conformité de l’aménagement des laboratoires"
+  existence: S
+  trace: "Brouillon L1, § 3, I3, écarts constatés, et § 4 : certificats relatifs à l’aménagement des laboratoires « à renouveler »"
+  reserve: "La trace met en cause la validité des certificats, sans préciser lesquels ni depuis quand."
+  question: "Quels certificats d’aménagement sont échus, pour quels laboratoires, et un renouvellement est-il demandé ?"
+  piece: "Certificats ; demande de renouvellement"
+  ou: "Responsable des infrastructures ; directeurs de laboratoire"
+  format: "Laboratoire / certificat / échéance / demande"
+  verif: "Lire le dernier certificat et la date de la demande"
+  etape: E5
+  kpi: K05
+- code: I3211
+  titre: "Conformité de l’espace incubateur"
+  existence: A
+  trace: "Brouillon L1, § 3, I3, écarts constatés, critère I321 : « aucune structure formelle dédiée n’existe pour l’incubation »"
+  reserve: "Note reçue de 3/5 alors qu’aucune structure formelle n’est signalée : espace partagé et affectation formelle restent à distinguer."
+  question: "Un espace est-il affecté par décision à l’incubation ? Dispose-t-il d’une attestation de conformité ?"
+  piece: "Décision d’affectation ; attestation"
+  ou: "Secrétariat général ; responsable de l’incubation, s’il existe"
+  format: "Décision oui/non ; date ; local"
+  verif: "Lire la décision ; à défaut, constater l’usage réel du local"
+  etape: E3
+  kpi: K05
+- code: I3212
+  titre: "Surface des structures hébergées (incubateur)"
+  existence: A
+  trace: "Brouillon L1, § 3, I3, écarts constatés, critère I321 : « aucune structure formelle dédiée n’existe pour l’incubation »"
+  reserve: "Superficie notée 3/5 sans local identifié."
+  question: "Quelle surface est réellement utilisée par les projets hébergés ?"
+  piece: "Plan ; liste des projets hébergés"
+  ou: "Responsable de l’incubation, s’il existe"
+  format: "m² ; nombre de projets"
+  verif: "Rapprocher le plan et la visite"
+  etape: E3
+  kpi: K11
+- code: I3213
+  titre: "Postes de travail individuels (incubateur)"
+  existence: A
+  trace: "Brouillon L1, § 3, I3, écarts constatés, critère I321 : « aucune structure formelle dédiée n’existe pour l’incubation »"
+  reserve: "Postes notés 3/5 sans affectation connue."
+  question: "Combien de postes individuels sont réservés aux porteurs de projet ?"
+  piece: "Plan d’occupation"
+  ou: "Responsable de l’incubation, s’il existe"
+  format: "Postes réservés / postes partagés"
+  verif: "Comptage sur place"
+  etape: E3
+  kpi: K11
+- code: I3214
+  titre: "Salles de réunion (incubateur)"
+  existence: A
+  trace: "Brouillon L1, § 3, I3, écarts constatés, critère I321 : « aucune structure formelle dédiée n’existe pour l’incubation »"
+  reserve: "L’usage éventuel de salles communes n’est pas précisé."
+  question: "Quelles salles de réunion les projets peuvent-ils réserver et pour combien de personnes ?"
+  piece: "Planning de réservation"
+  ou: "Responsable de l’incubation ; direction des études"
+  format: "Salle / places / règle de réservation"
+  verif: "Consulter un mois de réservations"
+  etape: E3
+  kpi: K11
+- code: I3215
+  titre: "Salles de formation (incubateur)"
+  existence: A
+  trace: "Brouillon L1, § 3, I3, écarts constatés, critère I321 : « aucune structure formelle dédiée n’existe pour l’incubation »"
+  reserve: "Une salle de cours partagée ne vaut pas affectation à l’incubation."
+  question: "Quelles salles servent à former les porteurs de projet et sont-elles réservées à cet usage ?"
+  piece: "Planning ; programme des formations"
+  ou: "Responsable de l’incubation ; direction des études"
+  format: "Salle / places / usage partagé oui-non"
+  verif: "Rapprocher le planning et la capacité de la salle"
+  etape: E3
+  kpi: K11
+- code: I3216
+  titre: "Espace de détente (incubateur)"
+  existence: A
+  trace: "Brouillon L1, § 3, I3, écarts constatés, critère I321 : « aucune structure formelle dédiée n’existe pour l’incubation »"
+  reserve: "Aucun espace n’est localisé."
+  question: "Un espace de détente est-il accessible aux porteurs de projet ? Pour combien de personnes ?"
+  piece: "Plan ; photographie autorisée"
+  ou: "Responsable de l’incubation, s’il existe"
+  format: "Localisation ; places"
+  verif: "Visite du local"
+  etape: E3
+  kpi: K11
+- code: I3221
+  titre: "Conformité des locaux de start-up"
+  existence: A
+  trace: "Brouillon L1, § 3, I3, écarts constatés, critère I322 : aucune structure formelle dédiée « pour l’accueil de start-ups »"
+  reserve: "Note reçue de 3/5 alors qu’aucune structure formelle n’est signalée."
+  question: "Des locaux sont-ils mis à la disposition de start-up par convention ? Sont-ils couverts par une attestation ?"
+  piece: "Convention d’hébergement ; attestation"
+  ou: "Secrétariat général"
+  format: "Convention oui/non ; date ; local"
+  verif: "Lire la convention"
+  etape: E3
+  kpi: K05
+- code: I3222
+  titre: "Nombre de locaux pour start-up"
+  existence: A
+  trace: "Brouillon L1, § 3, I3, écarts constatés, critère I322 : aucune structure formelle dédiée « pour l’accueil de start-ups »"
+  reserve: "Un nombre est noté sans être communiqué."
+  question: "Combien de locaux sont effectivement attribués à des start-up ?"
+  piece: "Liste des attributions"
+  ou: "Secrétariat général"
+  format: "Nombre ; ou absence constatée"
+  verif: "Rapprocher la liste et la visite"
+  etape: E3
+  kpi: K11
+- code: I3223
+  titre: "Surface des locaux pour start-up"
+  existence: A
+  trace: "Brouillon L1, § 3, I3, écarts constatés, critère I322 : aucune structure formelle dédiée « pour l’accueil de start-ups »"
+  reserve: "Aucune superficie n’est communiquée."
+  question: "Quelle est la surface attribuée à chaque start-up ?"
+  piece: "Plan coté ; convention"
+  ou: "Secrétariat général"
+  format: "m² par start-up"
+  verif: "Contrôle sur plan"
+  etape: E3
+  kpi: K11
+- code: I3224
+  titre: "Espace de détente (start-up)"
+  existence: A
+  trace: "Brouillon L1, § 3, I3, écarts constatés, critère I322 : aucune structure formelle dédiée « pour l’accueil de start-ups »"
+  reserve: "Capacité notée sans espace localisé."
+  question: "Les start-up ont-elles accès à un espace de détente ? De quelle capacité ?"
+  piece: "Plan ; photographie autorisée"
+  ou: "Secrétariat général"
+  format: "Localisation ; places"
+  verif: "Visite du local"
+  etape: E3
+  kpi: K11
+
+# ------------------------------------------------------------------ I4
+- code: I4111
+  titre: "Locaux de santé"
+  existence: S
+  trace: "Brouillon L1, § 3, I4, points forts : « L’unité de médecine préventive est opérationnelle »"
+  reserve: "Un service est signalé ; la note de 2/5 n’est pas expliquée."
+  question: "Combien de locaux sont affectés à la santé et quels publics y sont reçus ?"
+  piece: "Décision d’affectation ; plan"
+  ou: "Service de santé"
+  format: "Nombre ; publics ; horaires"
+  verif: "Visite du local en dehors des consultations"
+  etape: E1
+  kpi: K12
+- code: I4112
+  titre: "Conformité des locaux de santé"
+  existence: N
+  trace: ""
+  reserve: "Aucune attestation n’est décrite."
+  question: "Quelles attestations de conformité couvrent les locaux de santé ?"
+  piece: "Attestation ou rapport de contrôle"
+  ou: "Responsable des infrastructures ; service de santé"
+  format: "Local / date / échéance"
+  verif: "Lire l’original et vérifier sa validité"
+  etape: E5
+  kpi: K05
+- code: I4113
+  titre: "Capacité d’accueil des locaux de santé"
+  existence: N
+  trace: ""
+  reserve: "Capacité non communiquée."
+  question: "Combien de personnes peuvent être reçues en même temps et combien le sont en moyenne ?"
+  piece: "Plan ; statistiques de fréquentation agrégées"
+  ou: "Service de santé"
+  format: "Places ; passages par mois, sans donnée nominative"
+  verif: "Rapprocher les statistiques agrégées et la capacité"
+  etape: E2
+  kpi: K12
+- code: I4114
+  titre: "Proximité et accessibilité des locaux de santé"
+  existence: N
+  trace: ""
+  reserve: "Ni le trajet ni l’accès des personnes à mobilité réduite ne sont décrits."
+  question: "Le local de santé est-il signalé et accessible à une personne à mobilité réduite ?"
+  piece: "Plan d’accès ; constat de parcours"
+  ou: "Service de santé ; responsable des infrastructures"
+  format: "Oui/non par obstacle relevé"
+  verif: "Parcours d’accès effectué et décrit"
+  etape: E2
+  kpi: K12
+- code: I4211
+  titre: "Conformité des installations sportives"
+  existence: N
+  trace: ""
+  reserve: "Le brouillon signale une accessibilité partielle des terrains aux personnes à mobilité réduite, sans document de conformité."
+  question: "Quelles attestations couvrent les terrains et les salles de sport ? L’accessibilité y est-elle traitée ?"
+  piece: "Attestation ou rapport de contrôle ; diagnostic d’accessibilité"
+  ou: "Service des sports ; responsable des infrastructures"
+  format: "Installation / date / échéance / réserve"
+  verif: "Lire l’original et relever les réserves"
+  etape: E5
+  kpi: K05
+- code: I4212
+  titre: "Liste et localisation des installations sportives"
+  existence: I
+  trace: "Brouillon L1, § 3, I4, écarts constatés : « accessibilité PMR seulement partielle sur les terrains de sport »"
+  reserve: "La trace porte sur l’accès aux terrains. Elle ne dit pas si la liste des installations, seule preuve attendue ici, existe. Aucun code ne porte sur l’accessibilité des terrains."
+  question: "Quelles installations sportives existent, où se trouvent-elles et lesquelles sont accessibles aux personnes à mobilité réduite ?"
+  piece: "Liste datée ; plan de situation"
+  ou: "Service des sports"
+  format: "Installation / type / lieu / accès PMR"
+  verif: "Pointage sur place"
+  etape: E2
+  kpi: K13
+- code: I4221
+  titre: "Conformité des espaces culturels"
+  existence: N
+  trace: ""
+  reserve: "Aucune attestation n’est décrite."
+  question: "Quelles attestations couvrent les espaces culturels et les locaux des clubs ?"
+  piece: "Attestation ou rapport de contrôle"
+  ou: "Responsable des infrastructures ; vie étudiante"
+  format: "Local / date / échéance"
+  verif: "Lire l’original et vérifier sa validité"
+  etape: E5
+  kpi: K05
+- code: I4222
+  titre: "Liste et localisation des espaces culturels"
+  existence: N
+  trace: ""
+  reserve: "Aucune liste n’est transmise."
+  question: "Quels espaces culturels existent, où se trouvent-ils et qui les utilise ?"
+  piece: "Liste datée ; plan de situation ; attributions"
+  ou: "Vie étudiante"
+  format: "Espace / type / lieu / utilisateur"
+  verif: "Pointage sur place"
+  etape: E2
+  kpi: K12
+- code: I4311
+  titre: "Conformité de l’aménagement de la garderie"
+  existence: A
+  trace: "Brouillon L1, § 3, I4, écarts constatés, critère I431 : « absence totale de garderie sur le campus »"
+  reserve: "Note reçue de 2/5 alors qu’une absence totale est signalée ; une convention avec une structure extérieure n’est pas exclue."
+  question: "Une garderie existe-t-elle, sur le campus ou par convention ? Si oui, quel document en atteste la conformité ?"
+  piece: "Décision, convention ou attestation ; à défaut, constat d’absence daté"
+  ou: "Secrétariat général ; service social"
+  format: "Sur site / par convention / absente"
+  verif: "Lire le document ou faire signer le constat d’absence"
+  etape: E3
+  kpi: K12
+- code: I4312
+  titre: "Nombre de garderies"
+  existence: A
+  trace: "Brouillon L1, § 3, I4, écarts constatés, critère I431 : « absence totale de garderie sur le campus »"
+  reserve: "Un nombre est noté 2/5 sans être communiqué."
+  question: "Combien de structures d’accueil sont ouvertes aux enfants de la communauté ?"
+  piece: "Liste des structures ; conventions"
+  ou: "Service social"
+  format: "Nombre ; zéro si l’absence est constatée"
+  verif: "Rapprocher la liste et les conventions"
+  etape: E3
+  kpi: K12
+- code: I4313
+  titre: "Surface et capacité de la garderie"
+  existence: A
+  trace: "Brouillon L1, § 3, I4, écarts constatés, critère I431 : « absence totale de garderie sur le campus »"
+  reserve: "Surface et capacité notées sans structure identifiée."
+  question: "Quelle capacité est offerte, et combien de familles expriment un besoin ?"
+  piece: "Plan ou convention ; recensement des besoins"
+  ou: "Service social"
+  format: "Places ; familles demandeuses"
+  verif: "Rapprocher capacité et besoins recensés"
+  etape: E2
+  kpi: K12
+- code: I4321
+  titre: "Conformité de l’aménagement du lieu de culte"
+  existence: A
+  trace: "Brouillon L1, § 3, I4, écarts constatés, critère I432 : « absence de lieu de culte dédié »"
+  reserve: "« Dédié » laisse ouverte l’existence d’un espace utilisé sans affectation formelle."
+  question: "Un espace est-il affecté par décision au culte ? Un autre local est-il utilisé à cette fin ?"
+  piece: "Décision d’affectation ; attestation ; à défaut, constat daté"
+  ou: "Secrétariat général"
+  format: "Affecté / utilisé sans affectation / absent"
+  verif: "Lire la décision ou constater l’usage du local"
+  etape: E3
+  kpi: K12
+- code: I4322
+  titre: "Nombre de lieux de culte"
+  existence: A
+  trace: "Brouillon L1, § 3, I4, écarts constatés, critère I432 : « absence de lieu de culte dédié »"
+  reserve: "Un nombre est noté 2/5 sans être communiqué."
+  question: "Combien d’espaces sont utilisés pour le culte, avec ou sans affectation ?"
+  piece: "Plan ; liste des locaux"
+  ou: "Secrétariat général"
+  format: "Affectés ; utilisés sans affectation"
+  verif: "Visite des locaux signalés"
+  etape: E3
+  kpi: K12
+- code: I4323
+  titre: "Surface et capacité du lieu de culte"
+  existence: A
+  trace: "Brouillon L1, § 3, I4, écarts constatés, critère I432 : « absence de lieu de culte dédié »"
+  reserve: "Surface et capacité notées sans local identifié."
+  question: "Quelle est la surface disponible et combien de personnes se présentent aux heures d’affluence ?"
+  piece: "Plan coté ; estimation de fréquentation"
+  ou: "Secrétariat général"
+  format: "m² ; places ; affluence estimée"
+  verif: "Comparer la capacité et l’affluence"
+  etape: E2
+  kpi: K12
+
+# ------------------------------------------------------------------ I5
+- code: I5111
+  titre: "Structure chargée de la maintenance"
+  existence: N
+  trace: ""
+  reserve: "Un acte officiel est attendu ; aucun n’est référencé."
+  question: "Quel acte crée la structure de maintenance ? Quel est son effectif et que prend-elle en charge ?"
+  piece: "Décision ou organigramme ; fiches de poste"
+  ou: "Responsable des infrastructures"
+  format: "Référence de l’acte ; effectif ; périmètre"
+  verif: "Lire l’acte et le rapprocher de l’organigramme"
+  etape: E4
+  kpi: K14
+- code: I5112
+  titre: "Conventions des tâches externalisées"
+  existence: N
+  trace: ""
+  reserve: "Des conventions sont notées 3/5 ; ni leur objet ni leur échéance ne sont connus."
+  question: "Quelles tâches sont confiées à des prestataires, par quelles conventions et jusqu’à quand ?"
+  piece: "Conventions ou contrats en cours ; comptes rendus de prestation"
+  ou: "Secrétariat général ; responsable des infrastructures"
+  format: "Objet / prestataire / échéance"
+  verif: "Lire l’objet, l’échéance et les clauses de contrôle"
+  etape: E3
+  kpi: ""
+- code: I5113
+  titre: "Programme d’entretien et de maintenance"
+  existence: A
+  trace: "Brouillon L1, § 3, I5, écarts constatés : « Le plan de maintenance préventive n’est pas formalisé »"
+  reserve: "Note reçue de 3/5 pour un programme signalé comme non formalisé."
+  question: "Existe-t-il un calendrier d’entretien, même partiel ? Pour quels équipements et avec quelles échéances ?"
+  piece: "Programme ou calendrier ; dernières fiches d’intervention"
+  ou: "Responsable des infrastructures"
+  format: "Équipement / périodicité / dernière date"
+  verif: "Suivre trois échéances jusqu’à la fiche d’intervention"
+  etape: E1
+  kpi: K14
+- code: I5114
+  titre: "Suivi des dysfonctionnements"
+  existence: S
+  trace: "Brouillon L1, § 3, I5, écarts constatés : « les dysfonctionnements sont consignés de manière informelle, sans outil de ticketing »"
+  reserve: "Un suivi informel est signalé ; ses supports et ses modalités de clôture ne sont pas décrits."
+  question: "Par quels canaux un dysfonctionnement est-il signalé, où est-il noté et qui décide qu’il est résolu ?"
+  piece: "Extrait daté et anonymisé du suivi, sur un mois"
+  ou: "Responsable des infrastructures"
+  format: "Date / lieu / nature / clôture"
+  verif: "Reconstituer dix demandes, du signalement à la clôture"
+  etape: E6
+  kpi: K16
+- code: I5115
+  titre: "Magasin de stockage"
+  existence: N
+  trace: ""
+  reserve: "L’état du magasin et la tenue du stock ne sont pas décrits."
+  question: "Le magasin tient-il un inventaire ? Quelles pièces ont manqué récemment ?"
+  piece: "Fiche de stock ; inventaire"
+  ou: "Magasinier ; moyens généraux"
+  format: "Inventaire oui/non ; date ; ruptures"
+  verif: "Pointer dix articles entre la fiche et le rayon"
+  etape: E4
+  kpi: K19
+- code: I5121
+  titre: "Normes HSE utilisées"
+  existence: N
+  trace: ""
+  reserve: "Un acte officiel est attendu ; les textes appliqués ne sont pas nommés."
+  question: "Quels textes ou normes HSE l’établissement applique-t-il et qui en assure la mise à jour ?"
+  piece: "Liste des textes applicables ; note de diffusion"
+  ou: "Référent HSE ; secrétariat général"
+  format: "Référence / objet / date"
+  verif: "Contrôler que la liste est datée et diffusée"
+  etape: E2
+  kpi: K17
+- code: I5122
+  titre: "Aération des locaux"
+  existence: N
+  trace: ""
+  reserve: "Un rapport officiel est attendu ; aucune mesure n’est transmise."
+  question: "L’aération a-t-elle été mesurée ? Dans quels locaux et avec quel résultat ?"
+  piece: "Rapport de mesure"
+  ou: "Référent HSE"
+  format: "Local / valeur / date"
+  verif: "Lire le rapport et la liste des locaux mesurés"
+  etape: E5
+  kpi: K17
+- code: I5123
+  titre: "Éclairage des locaux"
+  existence: N
+  trace: ""
+  reserve: "Un rapport officiel est attendu ; aucune mesure n’est transmise."
+  question: "L’éclairage a-t-il été mesuré ? Dans quels locaux et avec quel résultat ?"
+  piece: "Rapport de mesure"
+  ou: "Référent HSE"
+  format: "Local / valeur / date"
+  verif: "Lire le rapport et la liste des locaux mesurés"
+  etape: E5
+  kpi: K17
+- code: I5124
+  titre: "Plan de nettoyage"
+  existence: N
+  trace: ""
+  reserve: "Fréquences et zones non communiquées."
+  question: "Le plan de nettoyage précise-t-il les zones, les fréquences et le contrôle ? Les espaces communs y figurent-ils ?"
+  piece: "Plan de nettoyage ; feuilles de passage"
+  ou: "Équipe d’entretien ; moyens généraux"
+  format: "Zone / fréquence / contrôle"
+  verif: "Comparer une semaine de feuilles de passage au plan"
+  etape: E1
+  kpi: K14
+- code: I5125
+  titre: "Nombre de sanitaires"
+  existence: N
+  trace: ""
+  reserve: "Nombre non communiqué ; la répartition par bâtiment est inconnue."
+  question: "Combien de sanitaires sont en service, par bâtiment, y compris ceux accessibles aux personnes à mobilité réduite ?"
+  piece: "Relevé des sanitaires en service"
+  ou: "Responsable des infrastructures"
+  format: "Bâtiment / en service / hors service"
+  verif: "Comptage sur place"
+  etape: E2
+  kpi: K18
+- code: I5126
+  titre: "Personnes par sanitaire"
+  existence: S
+  trace: "Brouillon L1, § 3, I5, écarts constatés : « Le ratio sanitaires/usagers est défavorable »"
+  reserve: "Le ratio est qualifié de défavorable sans valeur ni norme de comparaison."
+  question: "Quels effectifs et quel nombre de sanitaires donnent ce ratio, et à quelle norme est-il comparé ?"
+  piece: "Relevé des sanitaires ; effectifs présents ; texte de référence"
+  ou: "Responsable des infrastructures ; référent HSE"
+  format: "Personnes / sanitaires ; valeur de référence"
+  verif: "Recalculer le ratio avec I5125"
+  etape: E2
+  kpi: K18
+- code: I5221
+  titre: "Stratégie et procédures HSE"
+  existence: N
+  trace: ""
+  reserve: "Aucune procédure n’est nommée."
+  question: "Quelles procédures HSE sont écrites, diffusées et connues des personnels ?"
+  piece: "Procédures datées ; preuve de diffusion ou de formation"
+  ou: "Référent HSE ; secrétariat général"
+  format: "Procédure / date / diffusion"
+  verif: "Interroger deux agents sur la conduite à tenir"
+  etape: E2
+  kpi: K17
+- code: I5222
+  titre: "Issues de secours balisées"
+  existence: S
+  trace: "Brouillon L1, § 3, I5, points forts : « les issues d’évacuation ainsi que la signalétique de sécurité sont visibles (I5222 à I5227) »"
+  reserve: "La visibilité du balisage est signalée. Elle ne dit rien du dégagement des issues ni de l’état du matériel d’extinction (I5227)."
+  question: "Toutes les issues sont-elles balisées, dégagées et ouvrables ? À quand remonte la dernière vérification ?"
+  piece: "Feuille de vérification datée ; plan des issues"
+  ou: "Responsable des infrastructures ; service de sécurité"
+  format: "Bâtiment / issue / état / date"
+  verif: "Parcours d’évacuation dans deux bâtiments"
+  etape: E5
+  kpi: K17
+- code: I5223
+  titre: "Portes coupe-feu"
+  existence: I
+  trace: "Brouillon L1, § 3, I5, points forts : mention globale « visibles (I5222 à I5227) », limitée aux issues d’évacuation et à la signalétique"
+  reserve: "La mention globale ne cite aucune porte coupe-feu. Nombre, emplacement et fermeture des portes restent inconnus."
+  question: "Où se trouvent les portes coupe-feu et se ferment-elles correctement ?"
+  piece: "Plan ; rapport de vérification"
+  ou: "Responsable des infrastructures ; référent HSE"
+  format: "Porte / emplacement / état / date"
+  verif: "Essai de fermeture sur les portes repérées"
+  etape: E5
+  kpi: K17
+- code: I5224
+  titre: "Plan d’intervention affiché"
+  existence: I
+  trace: "Brouillon L1, § 3, I5, points forts : mention globale « visibles (I5222 à I5227) », limitée aux issues d’évacuation et à la signalétique"
+  reserve: "La mention globale ne cite pas le plan d’intervention. Son affichage, son contenu et sa date restent inconnus."
+  question: "Où le plan d’intervention est-il affiché et de quand date-t-il ?"
+  piece: "Plan d’intervention daté"
+  ou: "Référent HSE"
+  format: "Bâtiment / emplacement / date"
+  verif: "Lire le plan affiché et vérifier sa date"
+  etape: E5
+  kpi: K17
+- code: I5225
+  titre: "Plan d’évacuation affiché"
+  existence: I
+  trace: "Brouillon L1, § 3, I5, points forts : mention globale « visibles (I5222 à I5227) », limitée aux issues d’évacuation et à la signalétique"
+  reserve: "La mention globale ne cite pas le plan d’évacuation. Son affichage par étage et la date des exercices restent inconnus."
+  question: "Un plan d’évacuation est-il affiché à chaque étage ? Quand a eu lieu le dernier exercice ?"
+  piece: "Plan affiché ; compte rendu d’exercice"
+  ou: "Référent HSE ; service de sécurité"
+  format: "Bâtiment / étage / date ; date de l’exercice"
+  verif: "Comparer le plan affiché et le parcours réel"
+  etape: E5
+  kpi: K17
+- code: I5226
+  titre: "Conformité des installations électriques"
+  existence: N
+  trace: ""
+  reserve: "Note reçue de 4/5 fondée sur un rapport officiel attendu mais non référencé. La mention globale « I5222 à I5227 » porte sur la signalétique, pas sur l’électricité."
+  question: "Quel est le dernier rapport de vérification électrique et ses réserves sont-elles levées ?"
+  piece: "Rapport de vérification ; preuve de levée des réserves"
+  ou: "Responsable des infrastructures"
+  format: "Organisme / date / réserves / levée"
+  verif: "Lire le rapport et suivre une réserve jusqu’à sa levée"
+  etape: E5
+  kpi: K17
+- code: I5227
+  titre: "Moyens de lutte contre l’incendie"
+  existence: S
+  trace: "Brouillon L1, § 3, I5, points forts : « Les extincteurs font l’objet d’un contrôle »"
+  reserve: "Contrôle cité sans rapport, sans date et sans périmètre. Le balisage (I5222) ne prouve pas l’état du matériel."
+  question: "Combien d’extincteurs et de robinets sont en place, quand ont-ils été contrôlés et par qui ?"
+  piece: "Rapport de contrôle ; étiquettes datées ; inventaire"
+  ou: "Référent HSE ; responsable des infrastructures"
+  format: "Appareil / emplacement / date de contrôle"
+  verif: "Lire l’étiquette de dix appareils et la comparer au rapport"
+  etape: E5
+  kpi: K17
+- code: I5228
+  titre: "Ergonomie des postes de travail"
+  existence: N
+  trace: ""
+  reserve: "Note reçue de 4/5 sans méthode d’évaluation connue."
+  question: "Les postes de travail ont-ils été évalués ? Selon quelle grille et avec quelles suites ?"
+  piece: "Grille d’évaluation ; photographies autorisées"
+  ou: "Référent HSE ; service du personnel"
+  format: "Poste / constat / suite donnée"
+  verif: "Observer trois postes avec la même grille"
+  etape: E5
+  kpi: ""

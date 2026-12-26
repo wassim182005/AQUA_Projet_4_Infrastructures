@@ -1,0 +1,35 @@
+# Paramètres partagés par tous les documents.
+# Après modification : python scripts/generer_tout.py   (voir REGENERER.md)
+
+# Laisser vide tant que le numéro n'est pas communiqué. Exemple : numero_groupe: "7"
+numero_groupe: ""
+
+module: "AQUA — Assurance Qualité"
+projet: "Projet 4 « Infrastructures & Maintenance »"
+domaine: "Domaine I — Infrastructures"
+referentiel: "RNAQES"
+date_version: "2026-12-26"
+date_notes: "2026-10-27"        # dernière modification du classeur de l'équipe
+date_etat_avancement: "2026-11-30"
+date_remise_commune: "2027-01-15"
+date_oral: ""                    # à communiquer par l'enseignant
+cible: 0.70                      # cible fixée par l'équipe
+
+equipe:
+  - {nom: "Belguenbour", prenom: "Mohamed Wassim", champ: "I5", role: "Chef de projet : coordination, consolidation des scores, rédaction du L1 ; audit du champ I5, entretien et HSE"}
+  - {nom: "Bouba", prenom: "Yacine", champ: "I1", role: "Audit du champ I1, infrastructures administratives"}
+  - {nom: "Bohoum", prenom: "Mohamed Anes", champ: "I2", role: "Audit du champ I2, infrastructures pédagogiques"}
+  - {nom: "Bohoum", prenom: "Adlen", champ: "I3", role: "Audit du champ I3, infrastructures scientifiques et de recherche"}
+  - {nom: "Belloul", prenom: "Wassim", champ: "I4", role: "Audit du champ I4, infrastructures médicales, sportives et socioculturelles"}
+
+# L'équipe partenaire (nom, membres, version, relecture) se saisit dans Confrontation_et_matrice_globale.xlsx,
+# ou s'importe avec integrer_partenaire.py. Aucun réglage ne la déclare « reçue ».
+
+validation_processus:            # à renseigner seulement après la revue réelle ; tous les champs sont exigés
+  version_examinee: ""           # version imprimée sur le compte rendu
+  empreinte_examinee: ""         # empreinte imprimée à côté de la version
+  date: ""                       # date de l'accord, format AAAA-MM-JJ
+  signataires: []                # noms et fonctions des signataires réels
+  trace_accord: ""               # chemin relatif du compte rendu signé (scan ou message), jamais le modèle vide
+
+date_approbation_pac: ""         # T0 : date d'approbation du plan, format AAAA-MM-JJ

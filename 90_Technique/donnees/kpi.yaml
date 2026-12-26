@@ -1,0 +1,430 @@
+# Dictionnaire des indicateurs.
+# type : calcul  = calculable maintenant depuis le scoring ou le registre
+#        mesure  = à collecter dans le journal des mesures (numérateur / dénominateur)
+#        extrait = calculé depuis l'extrait anonymisé des demandes
+# format : pct | nb1 (une décimale) | jours
+# cible / alerte : valeurs numériques proposées ; null = à fixer (cible_txt explique comment)
+
+- id: K01
+  nom: "Score pondéré du domaine I"
+  champ: Tous
+  codes: []
+  objectif: "Suivre le niveau global du domaine par rapport à la cible de l’équipe."
+  perimetre: "73 preuves, 22 critères, 5 champs"
+  formule: "Moyenne simple des scores des cinq champs"
+  numerateur: "Somme des cinq scores de champ"
+  denominateur: "5"
+  type: calcul
+  format: pct
+  sens: hausse
+  source: "Scoring_RNAQES.xlsx, feuille Synthèse"
+  frequence: "À chaque correction documentée, puis chaque semestre"
+  responsable: "Chef de projet étudiant ; puis correspondant qualité à désigner"
+  cible: 0.70
+  cible_txt: "≥ 70 % (cible de l’équipe)"
+  alerte: 0.60
+  decision: "Revoir les priorités du plan si l’écart dépasse 10 points."
+  risques: [R13]
+  actions: [PAC-20]
+- id: K02
+  nom: "Critères au niveau de la cible"
+  champ: Tous
+  codes: []
+  objectif: "Savoir si le progrès est général ou concentré sur quelques critères."
+  perimetre: "22 critères"
+  formule: "Critères de score ≥ 70 % / 22"
+  numerateur: "Critères de score ≥ 70 %"
+  denominateur: "22 critères"
+  type: calcul
+  format: pct
+  sens: hausse
+  source: "Scoring_RNAQES.xlsx, feuille Synthèse"
+  frequence: "Chaque semestre"
+  responsable: "Correspondant qualité à désigner"
+  cible: 0.50
+  cible_txt: "≥ 50 % à T0 + 12 mois (proposée)"
+  alerte: 0.25
+  decision: "Cibler les critères les plus éloignés lors de la revue."
+  risques: [R13]
+  actions: [PAC-20]
+- id: K03
+  nom: "Codes de preuve justifiés"
+  champ: Tous
+  codes: []
+  objectif: "Rendre le score défendable, pièce par pièce."
+  perimetre: "73 codes de preuve"
+  formule: "Codes justifiés / 73. Un code justifié a une consultation documentée ou un constat d’absence daté et signé"
+  numerateur: "Codes distincts avec consultation documentée ou constat d’absence daté et signé"
+  denominateur: "73 codes attendus"
+  type: calcul
+  format: pct
+  sens: hausse
+  source: "Registre_preuves.xlsx, feuille Compteurs"
+  frequence: "Chaque mois jusqu’à 100 %"
+  responsable: "Détenteurs des preuves ; suivi par l’équipe étudiante"
+  cible: 1.0
+  cible_txt: "100 % (proposée)"
+  alerte: 0.50
+  decision: "Relancer les services détenteurs ; constater l’absence si la pièce n’existe pas."
+  risques: [R13]
+  actions: [PAC-18, PAC-03]
+- id: K04
+  nom: "Champs au niveau de la cible"
+  champ: Tous
+  codes: []
+  objectif: "Ramener chaque champ à la cible, sans compensation entre champs."
+  perimetre: "5 champs"
+  formule: "Champs de score ≥ 70 % / 5"
+  numerateur: "Champs de score ≥ 70 %"
+  denominateur: "5 champs"
+  type: calcul
+  format: pct
+  sens: hausse
+  source: "Scoring_RNAQES.xlsx, feuille Synthèse"
+  frequence: "Chaque semestre"
+  responsable: "Correspondant qualité à désigner"
+  cible: 1.0
+  cible_txt: "100 % (proposée)"
+  alerte: 0.40
+  decision: "Affecter les moyens en priorité aux champs sous la cible."
+  risques: [R13]
+  actions: [PAC-20]
+- id: K05
+  nom: "Attestations en cours de validité"
+  champ: I1, I2, I3, I4
+  codes: [I1111, I2111, I3111, I3121, I3211, I3221, I4112, I4211, I4221]
+  objectif: "Occuper des locaux dont la conformité est justifiée."
+  perimetre: "Bâtiments et laboratoires soumis à une attestation"
+  formule: "Locaux avec attestation valide / locaux soumis à attestation"
+  numerateur: "Locaux avec attestation en cours de validité"
+  denominateur: "Locaux soumis à attestation"
+  type: mesure
+  format: pct
+  sens: hausse
+  source: "Tableau des attestations visé (PAC-01)"
+  frequence: "Chaque trimestre"
+  responsable: "Responsable des infrastructures"
+  cible: 1.0
+  cible_txt: "100 % (proposée)"
+  alerte: 0.80
+  decision: "Lancer le renouvellement ou restreindre l’usage du local concerné."
+  risques: [R01, R05]
+  actions: [PAC-01, PAC-02]
+- id: K06
+  nom: "Satisfaction des PATS sur les locaux"
+  champ: I1
+  codes: [I1122]
+  objectif: "Connaître l’avis des personnels sur leurs locaux."
+  perimetre: "PATS ayant répondu à l’enquête ; le taux de réponse est publié avec le résultat"
+  formule: "Réponses satisfaites ou très satisfaites / réponses exprimées"
+  numerateur: "Réponses « satisfait » ou « très satisfait »"
+  denominateur: "Réponses exprimées"
+  type: mesure
+  format: pct
+  sens: hausse
+  source: "Synthèse de l’enquête annuelle (PAC-04)"
+  frequence: "Chaque année"
+  responsable: "Secrétariat général"
+  cible: 0.70
+  cible_txt: "≥ 70 % (proposée)"
+  alerte: 0.50
+  decision: "Examiner les locaux ou les services les moins bien notés."
+  risques: [R02]
+  actions: [PAC-03, PAC-04]
+- id: K07
+  nom: "Occupation des locaux administratifs"
+  champ: I1
+  codes: [I1112, I1121]
+  objectif: "Repérer les locaux suroccupés."
+  perimetre: "Locaux administratifs, service par service"
+  formule: "Postes affectés / postes que les locaux peuvent accueillir"
+  numerateur: "Postes de travail affectés"
+  denominateur: "Postes que les locaux peuvent accueillir"
+  type: mesure
+  format: pct
+  sens: baisse
+  source: "Plans et état d’affectation des locaux (PAC-05)"
+  frequence: "Chaque année"
+  responsable: "Secrétariat général"
+  cible: 1.0
+  cible_txt: "≤ 100 % (proposée)"
+  alerte: 1.10
+  decision: "Réaffecter des locaux ou étudier une extension."
+  risques: [R03]
+  actions: [PAC-05, PAC-06]
+- id: K08
+  nom: "Surface pédagogique par étudiant"
+  champ: I2
+  codes: [I2112, I2113]
+  objectif: "Mesurer la saturation des salles."
+  perimetre: "Amphithéâtres, salles de cours et de travaux, par type"
+  formule: "Surface utile pédagogique (m²) / étudiants inscrits"
+  numerateur: "Surface utile pédagogique (m²)"
+  denominateur: "Étudiants inscrits"
+  type: mesure
+  format: nb1
+  unite: "m² par étudiant"
+  sens: hausse
+  source: "Inventaire des salles et effectifs de même date (PAC-05)"
+  frequence: "Chaque rentrée"
+  responsable: "Direction des études"
+  cible: null
+  cible_txt: "À fixer d’après la norme applicable, à obtenir"
+  alerte: null
+  decision: "Réviser l’emploi du temps ou l’affectation des salles."
+  risques: [R03]
+  actions: [PAC-05, PAC-06]
+- id: K09
+  nom: "Essais de continuité réalisés à l’échéance"
+  champ: I2
+  codes: [I2312]
+  objectif: "Démontrer que l’onduleur et la climatisation fonctionnent."
+  perimetre: "Essais de l’onduleur et entretiens de la climatisation des locaux informatiques"
+  formule: "Essais réalisés à la date prévue / essais prévus"
+  numerateur: "Essais réalisés à la date prévue"
+  denominateur: "Essais prévus sur la période"
+  type: mesure
+  format: pct
+  sens: hausse
+  source: "Journal d’essais (PAC-07, PAC-08)"
+  frequence: "Chaque trimestre"
+  responsable: "Service informatique"
+  cible: 1.0
+  cible_txt: "100 % (proposée)"
+  alerte: 1.0
+  decision: "Reprogrammer l’essai manquant sous 15 jours."
+  risques: [R04]
+  actions: [PAC-07, PAC-08]
+- id: K10
+  nom: "Disponibilité de la salle serveurs"
+  champ: I2
+  codes: [I2311]
+  objectif: "Vérifier l’effet des mesures de continuité."
+  perimetre: "Heures de service attendues, hors arrêts planifiés"
+  formule: "Heures de fonctionnement / heures de service attendues"
+  numerateur: "Heures de fonctionnement"
+  denominateur: "Heures de service attendues"
+  type: mesure
+  format: pct
+  sens: hausse
+  source: "Relevé de supervision ou journal d’exploitation"
+  frequence: "Chaque mois"
+  responsable: "Service informatique"
+  cible: 0.99
+  cible_txt: "≥ 99 % (proposée)"
+  alerte: 0.98
+  decision: "Analyser chaque arrêt et trancher la redondance."
+  risques: [R04]
+  actions: [PAC-08]
+- id: K11
+  nom: "Espaces de recherche et d’innovation documentés"
+  champ: I3
+  codes: [I3112, I3212, I3213, I3214, I3215, I3216, I3222, I3223, I3224]
+  objectif: "Distinguer les espaces partagés des affectations formelles et connaître leur capacité."
+  perimetre: "Laboratoires, espaces d’incubation et de start-up recensés"
+  formule: "Espaces avec décision d’affectation et capacité relevée / espaces recensés"
+  numerateur: "Espaces avec décision d’affectation datée et capacité relevée"
+  denominateur: "Espaces recensés"
+  type: mesure
+  format: pct
+  sens: hausse
+  source: "Liste des affectations (PAC-09, PAC-10)"
+  frequence: "Chaque semestre"
+  responsable: "Secrétariat général"
+  cible: 1.0
+  cible_txt: "100 % (proposée)"
+  alerte: 0.80
+  decision: "Écrire la décision ou la convention manquante."
+  risques: [R06]
+  actions: [PAC-09, PAC-10]
+- id: K12
+  nom: "Services sociaux et de santé instruits"
+  champ: I4
+  codes: [I4111, I4113, I4114, I4222, I4311, I4312, I4313, I4321, I4322, I4323]
+  objectif: "Traiter chaque besoin social par une décision fondée."
+  perimetre: "Quatre services : santé, culture, garderie, lieu de culte"
+  formule: "Services avec besoin chiffré, capacité relevée et décision datée / services à instruire"
+  numerateur: "Services avec besoin chiffré, capacité relevée et décision datée"
+  denominateur: "Services à instruire (4)"
+  type: mesure
+  format: pct
+  sens: hausse
+  source: "Dossiers de faisabilité et décisions (PAC-11)"
+  frequence: "Chaque trimestre jusqu’à décision"
+  responsable: "Secrétariat général"
+  cible: 1.0
+  cible_txt: "100 % à T0 + 60 jours (proposée)"
+  alerte: 0.50
+  decision: "Inscrire les dossiers restants à l’ordre du jour de la direction."
+  risques: [R07]
+  actions: [PAC-11]
+- id: K13
+  nom: "Installations sportives accessibles"
+  champ: I4
+  codes: [I4212]
+  objectif: "Permettre à tous les usagers d’accéder aux installations."
+  perimetre: "Installations sportives recensées"
+  formule: "Installations dont l’accès est vérifié / installations recensées"
+  numerateur: "Installations accessibles, vérifiées par un parcours sur place"
+  denominateur: "Installations recensées"
+  type: mesure
+  format: pct
+  sens: hausse
+  source: "Diagnostic d’accessibilité (PAC-13)"
+  frequence: "Chaque semestre"
+  responsable: "Service des sports"
+  cible: 1.0
+  cible_txt: "100 % à T0 + 9 mois (proposée)"
+  alerte: 0.50
+  decision: "Programmer les travaux restants."
+  risques: [R08]
+  actions: [PAC-13]
+- id: K14
+  nom: "Maintenance préventive réalisée à l’échéance"
+  champ: I5
+  codes: [I5111, I5113, I5124]
+  objectif: "Réduire les pannes évitables."
+  perimetre: "Interventions du programme annuel, équipements critiques d’abord"
+  formule: "Interventions préventives réalisées à l’échéance / interventions prévues"
+  numerateur: "Interventions préventives réalisées à l’échéance"
+  denominateur: "Interventions prévues sur la période"
+  type: mesure
+  format: pct
+  sens: hausse
+  source: "Programme annuel et fiches d’intervention (PAC-15)"
+  frequence: "Chaque mois"
+  responsable: "Responsable des infrastructures"
+  cible: 0.90
+  cible_txt: "≥ 90 % (proposée)"
+  alerte: 0.75
+  decision: "Rééquilibrer la charge ou recourir à un prestataire."
+  risques: [R09]
+  actions: [PAC-15]
+- id: K15
+  nom: "Délai médian de clôture des demandes"
+  champ: I5
+  codes: [I5114]
+  objectif: "Connaître le temps réel de traitement."
+  perimetre: "Demandes closes de l’extrait anonymisé"
+  formule: "Médiane (date de clôture − date d’enregistrement)"
+  numerateur: "Délais, en jours, des demandes closes"
+  denominateur: "Sans objet (médiane)"
+  type: extrait
+  format: jours
+  unite: "jours"
+  sens: baisse
+  source: "Registre des demandes (PAC-14)"
+  frequence: "Chaque mois"
+  responsable: "Point d’entrée du processus (à désigner)"
+  cible: null
+  cible_txt: "À fixer après la première mesure"
+  alerte: null
+  decision: "Revoir l’affectation des moyens par type de demande."
+  risques: [R10]
+  actions: [PAC-14, PAC-20]
+- id: K16
+  nom: "Demandes closes avec une trace complète"
+  champ: I5
+  codes: [I5114]
+  objectif: "Prouver que chaque intervention a été vérifiée."
+  perimetre: "Demandes closes de l’extrait anonymisé"
+  formule: "Demandes closes avec date, résultat et visa / demandes closes"
+  numerateur: "Demandes closes avec date, résultat et visa"
+  denominateur: "Demandes closes"
+  type: extrait
+  format: pct
+  sens: hausse
+  source: "Registre des demandes (PAC-14)"
+  frequence: "Chaque mois"
+  responsable: "Responsable des infrastructures"
+  cible: 0.95
+  cible_txt: "≥ 95 % (proposée)"
+  alerte: 0.80
+  decision: "Rouvrir les demandes sans visa et rappeler la règle de clôture."
+  risques: [R10]
+  actions: [PAC-14, PAC-20]
+- id: K17
+  nom: "Contrôles HSE réalisés à l’échéance"
+  champ: I5
+  codes: [I5121, I5122, I5123, I5221, I5222, I5223, I5224, I5225, I5226, I5227]
+  objectif: "Démontrer l’état réel des dispositifs de sécurité et d’hygiène."
+  perimetre: "Évacuation, extinction, électricité, aération, éclairage ; calcul séparé par type"
+  formule: "Contrôles réalisés à la date prévue, avec rapport / contrôles prévus"
+  numerateur: "Contrôles réalisés à la date prévue, avec rapport daté"
+  denominateur: "Contrôles prévus sur la période"
+  type: mesure
+  format: pct
+  sens: hausse
+  source: "Rapports de contrôle et registre de sécurité (PAC-16)"
+  frequence: "Chaque trimestre"
+  responsable: "Référent HSE (à désigner)"
+  cible: 1.0
+  cible_txt: "100 % (proposée)"
+  alerte: 0.90
+  decision: "Traiter sans attendre toute réserve portant sur la sécurité."
+  risques: [R12]
+  actions: [PAC-16]
+- id: K18
+  nom: "Personnes par sanitaire en service"
+  champ: I5
+  codes: [I5125, I5126]
+  objectif: "Dimensionner les sanitaires selon la présence réelle."
+  perimetre: "Par bâtiment, aux heures de plus forte présence"
+  formule: "Effectif présent / sanitaires en service"
+  numerateur: "Effectif présent de référence"
+  denominateur: "Sanitaires en service"
+  type: mesure
+  format: nb1
+  unite: "personnes par sanitaire"
+  sens: baisse
+  source: "Relevé par bâtiment (PAC-17)"
+  frequence: "Chaque semestre"
+  responsable: "Responsable des infrastructures"
+  cible: null
+  cible_txt: "À fixer d’après le texte de référence, à obtenir"
+  alerte: null
+  decision: "Remettre en service, puis ajouter des équipements si le ratio reste élevé."
+  risques: [R11]
+  actions: [PAC-17]
+- id: K19
+  nom: "Pièces critiques localisées au magasin"
+  champ: I5
+  codes: [I5115]
+  objectif: "Trouver sans délai une pièce dont dépend un équipement critique."
+  perimetre: "Pièces critiques distinctes inscrites à l’inventaire daté du magasin ; une même référence compte une fois"
+  formule: "Pièces critiques distinctes vues à leur emplacement / pièces critiques distinctes de l’inventaire daté"
+  numerateur: "Pièces critiques distinctes vues sur place, à l’emplacement indiqué"
+  denominateur: "Pièces critiques distinctes de l’inventaire daté"
+  type: mesure
+  format: pct
+  sens: hausse
+  source: "Inventaire daté et feuille de vérification sur place (PAC-19)"
+  frequence: "Chaque trimestre"
+  responsable: "Responsable du magasin (à identifier)"
+  cible: 1.0
+  cible_txt: "100 % à T0 + 120 jours (proposée)"
+  alerte: 0.90
+  decision: "Rechercher ou commander les pièces introuvables, puis corriger l’inventaire."
+  risques: [R09]
+  actions: [PAC-19]
+- id: K20
+  nom: "Décisions sociales exécutées à la date prévue"
+  champ: I4
+  codes: []
+  objectif: "Vérifier que les solutions retenues pour les services sociaux sont réellement mises en œuvre."
+  perimetre: "Décisions issues de PAC-11 dont l’échéance tombe dans la période"
+  formule: "Décisions exécutées à leur échéance / décisions échues pendant la période"
+  numerateur: "Décisions exécutées au plus tard à leur échéance"
+  denominateur: "Décisions échues pendant la période"
+  type: mesure
+  format: pct
+  sens: hausse
+  source: "Relevé des décisions, conventions et procès-verbaux de mise en service (PAC-12)"
+  frequence: "Chaque trimestre"
+  responsable: "Secrétariat général"
+  cible: 1.0
+  cible_txt: "100 % (proposée)"
+  alerte: 0.75
+  decision: "Reprogrammer ou réaffecter les moyens de chaque décision en retard."
+  risques: [R07]
+  actions: [PAC-12]

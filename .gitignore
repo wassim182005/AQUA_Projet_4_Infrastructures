@@ -1,0 +1,23 @@
+# Environnement et fichiers de travail locaux
+90_Technique/.venv/
+90_Technique/_local/
+90_Technique/_travail/
+90_Technique/versions/
+__pycache__/
+*.pyc
+~$*
+Thumbs.db
+desktop.ini
+
+# Saisies de l'équipe, historique et résultats propres à un poste
+90_Technique/donnees/saisies.json
+90_Technique/donnees/resultats_essais.json
+90_Technique/donnees/historique_partenaire/
+
+# Pièces déposées : seules les consignes du dossier sont suivies
+01_Travail_equipe/01_Premiere_remise/L2_Repertoire_preuves/Pieces/**
+!01_Travail_equipe/01_Premiere_remise/L2_Repertoire_preuves/Pieces/**/
+
+# Contributions reçues et accords signés : seul le modèle vierge est suivi
+02_Consolidation/03_Enquete_et_validation/Contributions_partenaire/*
+!02_Consolidation/03_Enquete_et_validation/Contributions_partenaire/Modele_contribution_partenaire.xlsx

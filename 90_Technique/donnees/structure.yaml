@@ -1,0 +1,200 @@
+# Titres abrégés (lecture seulement ; les libellés d'origine restent dans referentiel_73_preuves.csv),
+# appréciations par niveau et lecture provisoire de la matrice globale.
+# matrice : conforme | partiel | manquant | non vérifiable
+# condition : lecture de la condition qualitative du niveau de maturité
+
+champs:
+  I1:
+    titre: "Infrastructures administratives"
+    exigence: "Le référentiel demande que chaque activité administrative dispose d’un espace adéquat, que les locaux soient suffisants et fonctionnels, que les parkings accueillent et protègent la communauté, et que le parc roulant ait son propre espace."
+    forces: "Le brouillon d’octobre cite le zonage des parkings, une loge de gardiennage, des portails sécurisés et un éclairage extérieur (I1211, I1221). Ces éléments relèvent de la référence I12, dont le score est de {s:I12}."
+    manques: "Les attestations civile et parasismique sont dites périmées ou à actualiser (I1111). L’enquête de satisfaction des PATS est au répertoire (I1122, {n:I1122}), alors que le brouillon indique qu’aucune enquête formalisée n’est conduite. Le taux d’occupation des locaux est noté sans être communiqué (I1121)."
+    causes: "Hypothèses à vérifier : aucun échéancier de renouvellement des attestations ; aucun service désigné pour recueillir l’avis des personnels."
+    consequences: "Des locaux peuvent être occupés sans justificatif valide, et des besoins des personnels rester ignorés."
+    appreciation: "{rang:I1}. Son résultat dépend d’une enquête dont l’existence est contredite."
+  I2:
+    titre: "Infrastructures pédagogiques"
+    exigence: "Le référentiel demande des locaux de formation suffisants, des bureaux pour les enseignants, des locaux documentaires conformes et des espaces numériques climatisés, aérés et alimentés sans interruption."
+    forces: "L’inventaire des salles de cours est signalé comme tenu (I2113) et les espaces de la bibliothèque comme fonctionnels (I2211)."
+    manques: "La salle serveurs n’a, selon le brouillon, ni suivi de l’onduleur ni redondance de la climatisation (I2312). Le ratio étudiants/surface traduirait une saturation, sans valeur ni seuil transmis (I2112). {unif:I2}"
+    causes: "Hypothèses à vérifier : partage imprécis des responsabilités entre le service informatique et les moyens généraux ; effectifs en hausse sans révision de l’affectation des salles."
+    consequences: "Une panne électrique ou thermique peut interrompre les services numériques ; des séances peuvent se tenir dans des salles saturées."
+    appreciation: "{rang:I2}. L’enjeu principal est la continuité informatique, qui appelle une vérification rapide."
+  I3:
+    titre: "Infrastructures scientifiques et de recherche"
+    exigence: "Le référentiel demande des laboratoires et des services communs appropriés et bien aménagés, ainsi que des espaces dédiés aux incubateurs et aux start-up."
+    forces: "Le brouillon signale des espaces départementaux dédiés aux laboratoires (I3112)."
+    manques: "Les certificats d’aménagement des laboratoires seraient à renouveler (I3121). Aucune structure formelle n’existerait pour l’incubation ni pour les start-up, alors que les dix preuves correspondantes sont notées {n:I32} (I3211 à I3224)."
+    causes: "Hypothèses à vérifier : espaces partagés pris en compte comme des espaces dédiés ; absence de décision d’affectation."
+    consequences: "Le score de la référence I32 peut être surestimé. Des projets innovants peuvent manquer d’un espace stable."
+    appreciation: "{rang:I3}, à confirmer : la moitié du champ repose sur des espaces dont l’affectation formelle n’est pas établie."
+  I4:
+    titre: "Infrastructures médicales, sportives et socioculturelles"
+    exigence: "Le référentiel demande une infrastructure de santé conforme, des installations sportives et culturelles dédiées, une garderie et un lieu de culte pour la communauté."
+    forces: "L’unité de médecine préventive est signalée comme opérationnelle (I4111)."
+    manques: "Le brouillon signale l’absence totale de garderie (I431), l’absence de lieu de culte dédié (I432) et une accessibilité seulement partielle des terrains de sport aux personnes à mobilité réduite (I421). {unif:I4} Des équipements dits absents sont pourtant notés {n:I43}."
+    causes: "Hypothèses à vérifier : besoins sociaux non recensés ; absence de décision de principe entre création, partenariat et convention ; accessibilité non prévue à la conception."
+    consequences: "Une partie de la communauté ne trouve pas sur place un service attendu, et des usagers peuvent être exclus des installations sportives."
+    appreciation: "{rang:I4}. {part:I4}."
+  I5:
+    titre: "Entretien, hygiène et sécurité (HSE)"
+    exigence: "Le référentiel demande une maintenance organisée (structure, conventions, programme, suivi, magasin) et des locaux conformes aux normes d’hygiène et de sécurité."
+    forces: "Les issues et la signalétique sont signalées comme visibles et les extincteurs comme contrôlés (I5222, I5227). Le critère de sécurité I522 obtient {s:I522}."
+    manques: "Le programme préventif ne serait pas formalisé (I5113) et les dysfonctionnements seraient consignés de manière informelle (I5114). Le ratio de personnes par sanitaire est dit défavorable (I5126). Aucun rapport de contrôle n’est transmis pour les moyens d’extinction (I5227) ni pour l’électricité (I5226)."
+    causes: "Hypothèses à vérifier : demandes reçues par plusieurs canaux ; équipements non inventoriés ; contrôles réalisés sans trace centralisée."
+    consequences: "Des pannes évitables, des demandes non closes et des dispositifs de sécurité dont l’état réel n’est pas démontré."
+    appreciation: "{rang:I5}. La sécurité (I522, {s:I522}) est notée sur la visibilité des dispositifs plus que sur la preuve de leur contrôle."
+
+references:
+  I11: {titre: "Espaces administratifs", appreciation: "Score lié à la note contestée de l’enquête PATS (I1122)."}
+  I12: {titre: "Parkings et parc roulant", appreciation: "Dispositifs de garde et zonage signalés ; capacités à documenter."}
+  I21: {titre: "Locaux de formation", appreciation: "Saturation évoquée, inventaire signalé ; surfaces à mesurer."}
+  I22: {titre: "Ressources documentaires", appreciation: "Espaces dits fonctionnels ; rapport de conformité à retrouver."}
+  I23: {titre: "Équipements du numérique", appreciation: "Continuité de la salle serveurs à vérifier en premier."}
+  I31: {titre: "Laboratoires de recherche", appreciation: "Espaces signalés ; certificats d’aménagement à renouveler."}
+  I32: {titre: "Innovation et entrepreneuriat", appreciation: "Notes de {n:I32} en contradiction avec l’absence de structure formelle."}
+  I41: {titre: "Santé", appreciation: "Service signalé opérationnel ; note de {n:I41} à expliquer."}
+  I42: {titre: "Sport et culture", appreciation: "Terrains cités, accessibilité dite partielle ; aucune liste transmise."}
+  I43: {titre: "Garderie et lieu de culte", appreciation: "Absence signalée des deux équipements, à confirmer."}
+  I51: {titre: "Entretien et maintenance", appreciation: "Programme et suivi à formaliser ; levier commun à tout le domaine."}
+  I52: {titre: "Hygiène et sécurité des locaux", appreciation: "Extincteurs dits contrôlés ; preuves de contrôle à réunir."}
+
+criteres:
+  I111:
+    titre: "Espace adéquat par activité"
+    appreciation: "Des attestations existent mais leur validité est mise en cause ; le ratio de surface n’est pas communiqué."
+    matrice: partiel
+    justification: "Attestations signalées, dites périmées ou à actualiser ; ratio non transmis."
+    condition: "Non vérifiable"
+  I112:
+    titre: "Locaux suffisants et fonctionnels"
+    appreciation: "Le score dépend d’une enquête (I1122, {n:I1122}) que le brouillon dit inexistante."
+    matrice: non vérifiable
+    justification: "Traces contradictoires sur l’enquête ; taux d’occupation non transmis."
+    condition: "Non vérifiable, trace contraire"
+  I121:
+    titre: "Capacité d’accueil des parkings"
+    appreciation: "Zonage signalé et signalisation notée {n:I1213} ; aucune capacité chiffrée."
+    matrice: partiel
+    justification: "Zonage signalé ; capacités, traçage et badges non documentés."
+    condition: "Non vérifiable"
+  I122:
+    titre: "Sécurité des parkings"
+    appreciation: "Gardiennage, portails et éclairage signalés ; parkings couverts non décrits."
+    matrice: partiel
+    justification: "Dispositifs de garde signalés ; parkings couverts et consignes non documentés."
+    condition: "Non vérifiable"
+  I123:
+    titre: "Espace du parc roulant"
+    appreciation: "Notes de {n:I123}, sans surface ni nombre de véhicules transmis."
+    matrice: non vérifiable
+    justification: "Seules les notes sont connues."
+    condition: "Non vérifiable"
+  I211:
+    titre: "Locaux pédagogiques"
+    appreciation: "Inventaire signalé comme tenu ; saturation évoquée sans mesure."
+    matrice: partiel
+    justification: "Inventaire signalé ; surfaces, effectifs et attestations non transmis."
+    condition: "Non vérifiable"
+  I212:
+    titre: "Bureaux des enseignants"
+    appreciation: "Notes de {n:I212}, sans effectif ni surface de référence."
+    matrice: non vérifiable
+    justification: "Seules les notes sont connues."
+    condition: "Non vérifiable"
+  I221:
+    titre: "Locaux documentaires"
+    appreciation: "Espaces dits fonctionnels ; places, surfaces et conformité à documenter."
+    matrice: partiel
+    justification: "Espaces signalés fonctionnels ; quatre preuves sur cinq non transmises."
+    condition: "Non vérifiable"
+  I231:
+    titre: "Locaux des systèmes et réseaux"
+    appreciation: "Salle serveurs identifiée ; continuité électrique et climatique mise en cause."
+    matrice: partiel
+    justification: "Salle signalée ; suivi de l’onduleur et redondance de la climatisation signalés absents."
+    condition: "Non vérifiable, trace contraire"
+  I232:
+    titre: "Espaces de téléenseignement"
+    appreciation: "Notes de {n:I232}, sans nombre ni capacité de salles."
+    matrice: non vérifiable
+    justification: "Seules les notes sont connues."
+    condition: "Non vérifiable"
+  I311:
+    titre: "Laboratoires et services communs"
+    appreciation: "Espaces départementaux signalés ; capacités et attestations à réunir."
+    matrice: partiel
+    justification: "Espaces signalés ; attestations et capacités non transmises."
+    condition: "Non vérifiable"
+  I312:
+    titre: "Aménagement des laboratoires"
+    appreciation: "Une seule preuve porte ce critère, et ses certificats seraient à renouveler."
+    matrice: partiel
+    justification: "Certificats signalés, dits à renouveler."
+    condition: "Non vérifiable, trace contraire"
+  I321:
+    titre: "Espaces pour les incubateurs"
+    appreciation: "Six preuves notées {n:I321} pour une structure que le brouillon dit formellement absente."
+    matrice: non vérifiable
+    justification: "Traces contradictoires : notes moyennes, structure formelle signalée absente."
+    condition: "Non vérifiable, trace contraire"
+  I322:
+    titre: "Espaces pour les start-up"
+    appreciation: "Quatre preuves notées {n:I322} dans la même contradiction que I321."
+    matrice: non vérifiable
+    justification: "Traces contradictoires : notes moyennes, structure formelle signalée absente."
+    condition: "Non vérifiable, trace contraire"
+  I411:
+    titre: "Infrastructure de santé"
+    appreciation: "Service signalé opérationnel ; la faiblesse de la note n’est pas expliquée."
+    matrice: partiel
+    justification: "Unité de médecine préventive signalée ; capacité, accès et conformité non transmis."
+    condition: "Non vérifiable"
+  I421:
+    titre: "Infrastructures sportives"
+    appreciation: "Terrains cités, dits accessibles en partie seulement aux personnes à mobilité réduite."
+    matrice: partiel
+    justification: "Terrains cités par le brouillon, accessibilité dite partielle ; liste et attestations non transmises."
+    condition: "Non vérifiable"
+  I422:
+    titre: "Infrastructures culturelles"
+    appreciation: "Notes de {n:I422}, sans aucun constat descriptif."
+    matrice: non vérifiable
+    justification: "Seules les notes sont connues."
+    condition: "Non vérifiable"
+  I431:
+    titre: "Garderie"
+    appreciation: "Absence totale signalée ; la note de {n:I431} appelle une explication."
+    matrice: manquant
+    justification: "Absence signalée par le brouillon, à confirmer par un constat daté."
+    condition: "Non vérifiable, trace contraire"
+  I432:
+    titre: "Lieu de culte"
+    appreciation: "Absence d’un lieu dédié signalée ; un usage sans affectation reste possible."
+    matrice: manquant
+    justification: "Absence d’un lieu dédié signalée, à confirmer par un constat daté."
+    condition: "Non vérifiable, trace contraire"
+  I511:
+    titre: "Organisation de la maintenance"
+    appreciation: "Programme préventif non formalisé et suivi informel, selon le brouillon."
+    matrice: partiel
+    justification: "Suivi informel signalé ; programme signalé non formalisé ; conventions non transmises."
+    condition: "Non vérifiable, trace contraire"
+  I512:
+    titre: "Hygiène des locaux"
+    appreciation: "Ratio de sanitaires dit défavorable ; aucune mesure d’aération ni d’éclairage transmise."
+    matrice: partiel
+    justification: "Sanitaires signalés avec un ratio défavorable ; cinq preuves sur six non transmises."
+    condition: "Non vérifiable"
+  I522:
+    titre: "Sécurité des locaux"
+    appreciation: "Critère {pos:I522} ; visibilité signalée, contrôles non démontrés."
+    matrice: partiel
+    justification: "Issues, signalétique et extincteurs signalés ; portes coupe-feu, plans et électricité non décrits ; aucun rapport transmis."
+    condition: "Non vérifiable"
+
+matrice_definitions:
+  conforme: "La consultation d’une pièce est documentée et suffit pour toutes les preuves du critère."
+  partiel: "Au moins un élément du critère est signalé par une trace secondaire ; les pièces restent à réunir."
+  manquant: "Une trace secondaire signale l’absence de l’équipement demandé ; l’absence reste à confirmer par un constat daté."
+  "non vérifiable": "Seules les notes sont connues, ou les traces se contredisent."

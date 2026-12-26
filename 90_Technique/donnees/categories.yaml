@@ -1,0 +1,14 @@
+# Grille des poids : ModeleScoring.pdf, page 3 (proposition de l'enseignant, non officielle).
+# « variantes » associe explicitement les intitulés courts du classeur de l'équipe.
+- {intitule: "Acte officiel", poids: 60, variantes: []}
+- {intitule: "Contrat / Convention", poids: 50, variantes: ["Contrat"]}
+- {intitule: "Procès-verbal / Délibération", poids: 45, variantes: []}
+- {intitule: "Rapport officiel", poids: 40, variantes: []}
+- {intitule: "Données statistiques", poids: 35, variantes: []}
+- {intitule: "Liste / Inventaire", poids: 30, variantes: ["Liste/Inventaire"]}
+- {intitule: "Plan / Programme", poids: 25, variantes: ["Plan/Programme"]}
+- {intitule: "Attestation / Certificat", poids: 25, variantes: ["Attestation/Certificat"]}
+- {intitule: "Enquête / Questionnaire", poids: 20, variantes: ["Enquête"]}
+- {intitule: "Correspondance", poids: 15, variantes: []}
+- {intitule: "Preuve visuelle", poids: 10, variantes: []}
+- {intitule: "Autre document", poids: 8, variantes: ["Autre"]}

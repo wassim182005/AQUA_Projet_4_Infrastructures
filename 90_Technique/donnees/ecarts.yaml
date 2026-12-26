@@ -1,0 +1,344 @@
+# Écarts (EC), règle de priorité, décisions prioritaires et recommandations (REC).
+# Chaque constat cite sa trace. « Hypothèse » introduit toute cause non documentée.
+
+regle_priorite:
+  P1: "Atteinte possible aux personnes ou interruption d’un service essentiel ; ou écart d’au moins 30 points avec une absence ou un accès partiel signalé."
+  P2: "Écart d’au moins 10 points, validité d’un document mise en cause, ou cause commune à plusieurs champs."
+  P3: "Autre écart, à traiter dans le suivi courant."
+
+ecarts:
+  - id: EC-01
+    champ: I1
+    criteres: [I111]
+    codes: [I1111]
+    intitule: "Validité des attestations des bâtiments administratifs"
+    attendu: "Des documents justifiant la conformité des bâtiments : génie civil, parasismique, électricité."
+    constat: "Le brouillon d’octobre indique des attestations « périmées ou à actualiser ». Aucune n’a été transmise."
+    statut: "Signalé, à confirmer"
+    cause: "Hypothèse : aucun échéancier de renouvellement, dossiers répartis entre plusieurs services."
+    consequence: "Locaux occupés sans justificatif valide ; conformité impossible à démontrer."
+    priorite: P2
+    motif: "Validité de documents mise en cause ; critère {pos:I111}."
+    risques: [R01]
+    recommandation: REC-01
+    actions: [PAC-01, PAC-02]
+    kpi: [K05]
+  - id: EC-02
+    champ: I1
+    criteres: [I112]
+    codes: [I1122]
+    intitule: "Enquête de satisfaction des PATS"
+    attendu: "Une enquête de satisfaction auprès des personnels administratifs, techniques et de service (PATS)."
+    constat: "Note reçue de 4/5 dans le classeur, alors que le brouillon indique qu’« aucune enquête de satisfaction formalisée auprès des PATS n’est conduite »."
+    statut: "Traces contradictoires"
+    cause: "Hypothèse : enquête ponctuelle non formalisée, ou note fondée sur un autre élément."
+    consequence: "Le score du critère I112 ({s:I112}) ne peut pas être défendu en l’état."
+    priorite: P3
+    motif: "Critère {pos:I112} ; une recherche documentaire suffit à trancher."
+    risques: [R02]
+    recommandation: REC-02
+    actions: [PAC-03, PAC-04]
+    kpi: [K06]
+  - id: EC-03
+    champ: I2
+    criteres: [I211]
+    codes: [I2112]
+    intitule: "Saturation des locaux pédagogiques"
+    attendu: "La surface disponible par étudiant, pour chaque type de local pédagogique."
+    constat: "Le brouillon évoque « une saturation des espaces d’enseignement ». Ni surface, ni effectif, ni seuil n’ont été transmis."
+    statut: "Signalé, à mesurer"
+    cause: "Hypothèse : effectifs en hausse, affectation des salles non révisée, créneaux concentrés."
+    consequence: "Conditions d’apprentissage dégradées ; besoin de locaux impossible à chiffrer."
+    priorite: P2
+    motif: "Critère {pos:I211}."
+    risques: [R03]
+    recommandation: REC-02
+    actions: [PAC-05, PAC-06]
+    kpi: [K07, K08]
+  - id: EC-04
+    champ: I2
+    criteres: [I231]
+    codes: [I2312]
+    intitule: "Continuité de la salle serveurs"
+    attendu: "Des locaux informatiques climatisés, aérés et alimentés sans interruption."
+    constat: "Le brouillon signale l’absence de suivi de l’onduleur et de redondance de la climatisation. Il ne dit pas si le rapport attendu existe. Aucun relevé, essai ni incident n’est documenté."
+    statut: "Signalé, à vérifier en premier"
+    cause: "Hypothèse : partage imprécis entre le service informatique et les moyens généraux."
+    consequence: "Arrêt possible des services numériques, avec un délai de reprise inconnu."
+    priorite: P1
+    motif: "Interruption possible d’un service essentiel."
+    risques: [R04]
+    recommandation: REC-03
+    actions: [PAC-07, PAC-08]
+    kpi: [K09, K10]
+  - id: EC-05
+    champ: I3
+    criteres: [I312]
+    codes: [I3121]
+    intitule: "Certificats d’aménagement des laboratoires"
+    attendu: "La conformité de l’aménagement des laboratoires et des services communs de recherche."
+    constat: "Le brouillon indique des certificats « à renouveler », sans préciser lesquels ni depuis quand."
+    statut: "Signalé, à confirmer"
+    cause: "Hypothèse : échéances non suivies, responsabilité partagée entre laboratoires et moyens généraux."
+    consequence: "Usage des laboratoires sans justificatif à jour."
+    priorite: P2
+    motif: "Validité de documents mise en cause ; critère {pos:I312}."
+    risques: [R05]
+    recommandation: REC-01
+    actions: [PAC-01, PAC-02]
+    kpi: [K05]
+  - id: EC-06
+    champ: I3
+    criteres: [I321, I322]
+    codes: [I3211, I3212, I3213, I3214, I3215, I3216, I3221, I3222, I3223, I3224]
+    intitule: "Affectation des espaces d’incubation et de start-up"
+    attendu: "Des espaces dédiés aux incubateurs et aux start-up, avec leur surface et leur capacité."
+    constat: "Dix preuves notées 3/5 dans le classeur de départ, alors que le brouillon indique qu’« aucune structure formelle dédiée n’existe »."
+    statut: "Traces contradictoires"
+    cause: "Hypothèse : espaces partagés utilisés sans décision d’affectation."
+    consequence: "Projets sans local stable ; score de la référence I32 ({s:I32}) peut-être surestimé."
+    priorite: P2
+    motif: "Référence I32 {pos:I32}, avec des traces contradictoires."
+    risques: [R06]
+    recommandation: REC-04
+    actions: [PAC-09, PAC-10]
+    kpi: [K11]
+  - id: EC-07
+    champ: I4
+    criteres: [I431]
+    codes: [I4311, I4312, I4313]
+    intitule: "Garderie pour les enfants de la communauté"
+    attendu: "Une garderie, avec sa conformité, sa surface et sa capacité."
+    constat: "Le brouillon signale une « absence totale de garderie sur le campus ». Les trois preuves reçoivent pourtant 2/5 dans le classeur de départ."
+    statut: "Absence signalée, à constater"
+    cause: "Hypothèse : besoin non recensé ; choix entre création, partage et convention non instruit."
+    consequence: "Parents de la communauté sans solution sur place ; critère {pos:I431}."
+    priorite: P1
+    motif: "Critère {pos:I431}, avec une absence signalée."
+    risques: [R07]
+    recommandation: REC-05
+    actions: [PAC-11, PAC-12]
+    kpi: [K12, K20]
+  - id: EC-08
+    champ: I4
+    criteres: [I432]
+    codes: [I4321, I4322, I4323]
+    intitule: "Lieu de culte"
+    attendu: "Un lieu de culte, avec sa conformité, sa surface et sa capacité."
+    constat: "Le brouillon signale une « absence de lieu de culte dédié ». Un usage sans affectation formelle reste possible."
+    statut: "Absence signalée, à constater"
+    cause: "Hypothèse : espace utilisé sans décision d’affectation, ou besoin jamais instruit."
+    consequence: "Usage de locaux non prévus à cet effet ; critère {pos:I432}."
+    priorite: P1
+    motif: "Critère {pos:I432}, avec une absence signalée."
+    risques: [R07]
+    recommandation: REC-05
+    actions: [PAC-11, PAC-12]
+    kpi: [K12, K20]
+  - id: EC-09
+    champ: I4
+    criteres: [I421]
+    codes: [I4211, I4212]
+    intitule: "Accessibilité des terrains de sport"
+    attendu: "Des infrastructures sportives dédiées, listées, localisées et conformes."
+    constat: "Le brouillon signale une « accessibilité PMR seulement partielle sur les terrains de sport ». Aucun code ne porte sur ce point. L’accès à un terrain ne prouve pas non plus que la liste demandée par I4212 existe."
+    statut: "Signalé, à constater sur place"
+    cause: "Hypothèse : accessibilité non prévue à la conception, cheminements non aménagés."
+    consequence: "Exclusion d’une partie des usagers ; critère {pos:I421}."
+    priorite: P1
+    motif: "Critère {pos:I421}, avec un accès partiel signalé."
+    risques: [R08]
+    recommandation: REC-06
+    actions: [PAC-13]
+    kpi: [K13]
+  - id: EC-10
+    champ: I4
+    criteres: [I411, I422]
+    codes: [I4111, I4112, I4113, I4114, I4221, I4222]
+    intitule: "Locaux de santé et espaces culturels"
+    attendu: "Des locaux de santé et des espaces culturels dédiés, conformes et accessibles."
+    constat: "Critères notés 2/5 dans le classeur de départ. L’unité de médecine préventive est dite « opérationnelle » ; rien n’est décrit pour la culture."
+    statut: "Note non expliquée"
+    cause: "Hypothèse : note globale attribuée au champ sans examen séparé de chaque service."
+    consequence: "Impossible de distinguer un manque réel d’un manque d’information."
+    priorite: P2
+    motif: "Critère I411 {pos:I411}, sans absence ni accès partiel signalé."
+    risques: [R07]
+    recommandation: REC-05
+    actions: [PAC-11]
+    kpi: [K12]
+  - id: EC-11
+    champ: I5
+    criteres: [I511]
+    codes: [I5113]
+    intitule: "Programme de maintenance préventive"
+    attendu: "Un programme d’entretien et de maintenance des infrastructures."
+    constat: "Le brouillon indique que « le plan de maintenance préventive n’est pas formalisé ». La preuve reçoit 3/5."
+    statut: "Signalé, à confirmer"
+    cause: "Hypothèse : équipements non inventoriés, échéances suivies sans document partagé."
+    consequence: "Pannes évitables et contrôles périodiques oubliés."
+    priorite: P2
+    motif: "Cause commune à plusieurs champs."
+    risques: [R09]
+    recommandation: REC-07
+    actions: [PAC-15, PAC-19]
+    kpi: [K14, K19]
+  - id: EC-12
+    champ: I5
+    criteres: [I511]
+    codes: [I5114]
+    intitule: "Suivi des dysfonctionnements"
+    attendu: "Un tableau de suivi et de traitement des dysfonctionnements."
+    constat: "Le brouillon indique un suivi « de manière informelle, sans outil de ticketing ». Les modalités de clôture ne sont pas décrites."
+    statut: "Signalé, à confirmer"
+    cause: "Hypothèse : demandes reçues par plusieurs canaux, aucune règle de clôture."
+    consequence: "Demandes perdues, délais inconnus, priorités impossibles à justifier."
+    priorite: P2
+    motif: "Cause commune à plusieurs champs."
+    risques: [R10]
+    recommandation: REC-07
+    actions: [PAC-14, PAC-20]
+    kpi: [K15, K16]
+  - id: EC-13
+    champ: I5
+    criteres: [I512]
+    codes: [I5125, I5126]
+    intitule: "Nombre de sanitaires et ratio par personne"
+    attendu: "Le nombre de locaux sanitaires et le nombre de personnes par sanitaire."
+    constat: "Le brouillon qualifie le ratio de « défavorable », sans valeur ni norme de comparaison."
+    statut: "Signalé, à mesurer"
+    cause: "Hypothèse : équipements hors service non recensés, effectifs en hausse."
+    consequence: "Inconfort et conditions d’hygiène dégradées aux heures d’affluence."
+    priorite: P2
+    motif: "Critère {pos:I512}."
+    risques: [R11]
+    recommandation: REC-08
+    actions: [PAC-17]
+    kpi: [K18]
+  - id: EC-14
+    champ: I5
+    criteres: [I522]
+    codes: [I5222, I5223, I5224, I5225, I5226, I5227]
+    intitule: "Contrôle des dispositifs d’évacuation et d’incendie"
+    attendu: "Des issues balisées, des plans visibles, des portes coupe-feu, une installation électrique conforme et des moyens d’extinction opérationnels."
+    constat: "Issues et signalétique dites « visibles » (I5222), extincteurs dits contrôlés (I5227), sans rapport daté. Portes coupe-feu, plans et électricité (I5223 à I5226) ne sont pas décrits."
+    statut: "Partiellement signalé, non démontré"
+    cause: "Hypothèse : contrôles réalisés sans trace centralisée."
+    consequence: "Un défaut non détecté peut aggraver un sinistre."
+    priorite: P1
+    motif: "Atteinte possible aux personnes, quel que soit le score du critère ({s:I522})."
+    risques: [R12]
+    recommandation: REC-08
+    actions: [PAC-16]
+    kpi: [K17]
+  - id: EC-15
+    champ: Tous
+    criteres: []
+    codes: []
+    intitule: "Justification des notes"
+    attendu: "Pour chaque code, une pièce consultable ou une indication précise sur son existence et son lieu de conservation."
+    constat: "{pieces:constat} Les catégories ont été estimées d’après les libellés."
+    statut: "{pieces:statut}"
+    cause: "Hypothèse : preuves observées ou déclarées pendant l’enquête, sans copie ni localisation."
+    consequence: "Le score du domaine ne peut pas être justifié devant un tiers."
+    priorite: P2
+    motif: "Cause commune aux cinq champs."
+    risques: [R13]
+    recommandation: REC-09
+    actions: [PAC-18]
+    kpi: [K03]
+
+decisions:
+  - id: D1
+    titre: "Vérifier sans délai la salle serveurs et les moyens d’extinction"
+    detail: "Demander les essais de l’onduleur, l’entretien de la climatisation (I2312) et les rapports de contrôle des moyens d’extinction (I5227)."
+    pourquoi: "Une note correcte ne protège ni d’une coupure informatique ni d’un extincteur hors service."
+    actions: [PAC-07, PAC-16]
+    qui: "Responsable des infrastructures"
+  - id: D2
+    titre: "Instruire les besoins sociaux et sportifs du champ I4"
+    detail: "Constater ce qui existe pour la garderie, le lieu de culte, la santé, la culture et l’accès aux terrains de sport, puis choisir entre création, partage et convention."
+    pourquoi: "{part:I4}."
+    actions: [PAC-11, PAC-12, PAC-13]
+    qui: "Secrétariat général"
+  - id: D3
+    titre: "Écrire les règles de la maintenance et constituer le répertoire des preuves"
+    detail: "Ouvrir un registre unique des demandes, établir un programme préventif annuel et désigner un détenteur pour chaque preuve."
+    pourquoi: "Ces règles servent les cinq champs. Sans pièces, aucun progrès ne pourra être démontré."
+    actions: [PAC-14, PAC-15, PAC-18]
+    qui: "Responsable des infrastructures"
+
+recommandations:
+  - id: REC-01
+    intitule: "Tenir un dossier unique des attestations et un échéancier"
+    constat: "Attestations et certificats dits périmés, à actualiser ou à renouveler (I1111, I3121)."
+    resultat: "Chaque bâtiment et chaque laboratoire dispose d’une attestation valide ou d’une date de régularisation."
+    champs: [I1, I2, I3, I4]
+    ecarts: [EC-01, EC-05]
+    actions: [PAC-01, PAC-02]
+  - id: REC-02
+    intitule: "Mesurer la satisfaction des usagers et l’occupation des locaux"
+    constat: "Enquête PATS contredite (I1122), saturation évoquée sans mesure (I2112)."
+    resultat: "Les besoins de locaux sont fondés sur des surfaces, des effectifs et des avis datés."
+    champs: [I1, I2]
+    ecarts: [EC-02, EC-03]
+    actions: [PAC-03, PAC-04, PAC-05, PAC-06]
+  - id: REC-03
+    intitule: "Garantir la continuité de la salle serveurs"
+    constat: "Onduleur sans suivi et climatisation sans secours, selon le brouillon (I2312)."
+    resultat: "Les essais sont planifiés, consignés et suivis d’effet ; le besoin de redondance est tranché."
+    champs: [I2]
+    ecarts: [EC-04]
+    actions: [PAC-07, PAC-08]
+  - id: REC-04
+    intitule: "Clarifier le statut des espaces d’innovation"
+    constat: "Notes de {n:I32} contredites par l’absence signalée de structure formelle (I321, I322)."
+    resultat: "Chaque espace d’incubation ou de start-up fait l’objet d’une affectation, d’un partage ou d’une convention écrite."
+    champs: [I3]
+    ecarts: [EC-06]
+    actions: [PAC-09, PAC-10]
+  - id: REC-05
+    intitule: "Instruire puis traiter les besoins sociaux, de santé et de culture"
+    constat: "Garderie et lieu de culte signalés absents, services de santé et de culture peu décrits (I41, I422, I43)."
+    resultat: "Une décision datée existe pour chaque service, avec un besoin chiffré et une solution retenue."
+    champs: [I4]
+    ecarts: [EC-07, EC-08, EC-10]
+    actions: [PAC-11, PAC-12]
+  - id: REC-06
+    intitule: "Rendre les installations sportives accessibles"
+    constat: "Accessibilité partielle signalée pour les personnes à mobilité réduite (I421)."
+    resultat: "Chaque installation est diagnostiquée ; les aménagements simples sont faits et les travaux programmés."
+    champs: [I4]
+    ecarts: [EC-09]
+    actions: [PAC-13]
+  - id: REC-07
+    intitule: "Organiser la maintenance autour d’un registre et d’un programme"
+    constat: "Programme préventif non formalisé et suivi informel, selon le brouillon (I5113, I5114)."
+    resultat: "Toute demande est enregistrée, priorisée, contrôlée et close avec un visa."
+    champs: [I1, I2, I3, I4, I5]
+    ecarts: [EC-11, EC-12]
+    actions: [PAC-14, PAC-15, PAC-19, PAC-20]
+  - id: REC-08
+    intitule: "Prouver le contrôle des dispositifs de sécurité et d’hygiène"
+    constat: "Contrôle rapporté sans date (I5227), dispositifs non décrits (I5223 à I5226), ratio sanitaire défavorable sans mesure (I5126)."
+    resultat: "Chaque contrôle est daté, rattaché à un bâtiment et suivi jusqu’à la levée des réserves."
+    champs: [I5]
+    ecarts: [EC-13, EC-14]
+    actions: [PAC-16, PAC-17]
+  - id: REC-09
+    intitule: "Constituer le répertoire des preuves"
+    constat: "{pieces:cause}"
+    resultat: "Chaque code dispose d’une consultation documentée, d’un détenteur et d’un lieu de conservation, ou d’un constat d’absence daté."
+    champs: [I1, I2, I3, I4, I5]
+    ecarts: [EC-15]
+    actions: [PAC-18]
+
+ishikawa:
+  effet: "Interventions peu planifiées et suivi difficile à tracer (I511)"
+  note: "« Signalé » : repris du brouillon du 27 octobre 2026. « À vérifier » : hypothèse de l’équipe, sans pièce à ce stade."
+  branches:
+    - {m: "Méthodes", causes: [{t: "Programme préventif non formalisé (I5113)", s: "Signalé"}, {t: "Aucune règle écrite de priorité ni de clôture", s: "À vérifier"}]}
+    - {m: "Matériel", causes: [{t: "Suivi sans outil dédié (I5114)", s: "Signalé"}, {t: "Équipements critiques non inventoriés", s: "À vérifier"}]}
+    - {m: "Main-d’œuvre", causes: [{t: "Rôles d’accueil et de contrôle non écrits", s: "À vérifier"}, {t: "Relève et formation non organisées", s: "À vérifier"}]}
+    - {m: "Matières", causes: [{t: "Stock du magasin non suivi (I5115)", s: "À vérifier"}, {t: "Pièces commandées après la panne", s: "À vérifier"}]}
+    - {m: "Milieu", causes: [{t: "Bâtiments et usages très différents", s: "À vérifier"}, {t: "Arbitrage budgétaire tardif", s: "À vérifier"}]}
